@@ -1,0 +1,40 @@
+{
+  "started_utc": "2026-12-01T19:52:41.2625616Z",
+  "completed": true,
+  "from_stage": "finalize",
+  "stages": [
+    {
+      "stage": "finalize",
+      "started_utc": "2026-12-01T19:52:41.3761300Z",
+      "command": [
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\finalize_full_reproduction.py"
+      ],
+      "status": "complete",
+      "exit_code": 0,
+      "finished_utc": "2026-12-01T19:53:03.4067465Z"
+    },
+    {
+      "stage": "report",
+      "started_utc": "2026-12-01T19:53:03.4160710Z",
+      "command": [
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\write_final_reproduction_report.py"
+      ],
+      "status": "complete",
+      "exit_code": 0,
+      "finished_utc": "2026-12-01T19:53:05.2917859Z"
+    }
+  ],
+  "run_root": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+  "innovation_implemented": false,
+  "resumed_from_state_archive": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\orchestration_history\\orchestration_20261201T1922089255285Z.json",
+  "resumed_from_state_sha256": "790f0bfa41f787db55bf0b3ed1ac9d2fa099101bc97c775c39e6167ad18457fd",
+  "previous_proof_archives": [
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\orchestration_history\\orchestration_20261201T1922089255285Z.native_shutdown_warning.json",
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\orchestration_history\\orchestration_20261201T1922089255285Z.cpu_weight_forward_verification.json",
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\orchestration_history\\orchestration_20261201T1922089255285Z.gpu_weight_forward_verification.json",
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\orchestration_history\\orchestration_20261201T1922089255285Z.native_runtime_diagnosis.json"
+  ],
+  "finished_utc": "2026-12-01T19:53:05.2945219Z"
+}

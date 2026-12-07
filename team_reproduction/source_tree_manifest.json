@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
+  "git_commit_tree_sha": "6981e86a5a83f52f278d48141458116eb72b5c3d",
+  "private_repository": "annandyang/WQ-RAG-project",
+  "canonical_repository": "gulzara3/WQ-RAG",
+  "comparison": {
+    "all_paths_modes_types_and_shas_equal": true,
+    "entry_count": 74,
+    "truncated": false
+  },
+  "entries": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "485e2cd814004a6b8c9f036dc7e2130224fcfa68",
+      "size": 338
+    },
+    {
+      "path": "CITATION.cff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af11c46b3b88dc433dbcba3f9f7ef1fdaa129bba",
+      "size": 1198
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46e733ce0d8ff9d73884afcb898cf723a848ff85",
+      "size": 1083
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9637485672045d4c0b8ef54f3857f231e77d609",
+      "size": 7795
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0490c2e37761a761089b1cf4a2b718e4dd07d0a7"
+    },
+    {
+      "path": "data/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93f88c61d8d61e96a4fecd593a303d7842022d12",
+      "size": 492
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f5af5c9a1c25e88e1337a56e93c9ec89aeace82"
+    },
+    {
+      "path": "docs/PAPER_ALIGNMENT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "742b89246fd6a2a2dc7f16b1f8dda8a0db904ab4",
+      "size": 5114
+    },
+    {
+      "path": "docs/figures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cff04593c6ec3ded7ea81b60e1ca71ca0ebe2e3d"
+    },
+    {
+      "path": "docs/figures/fig01_station_map_published.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed4adec32fe5936ef6c9a19c8e1f2e5cdd5466cc",
+      "size": 280180
+    },
+    {
+      "path": "docs/figures/fig02_system_architecture.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6ae989b4e09911cb1bbdd9d00a08c0856fcf651",
+      "size": 379242
+    },
+    {
+      "path": "docs/figures_from_paper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "029bbb22fe0f15e58d65cb9233fb06d3148a4da7"
+    },
+    {
+      "path": "docs/figures_from_paper/fig01_station_map.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4352f4cd15622a449c9c16ec89c958a0c6ebcc1",
+      "size": 303943
+    },
+    {
+      "path": "docs/figures_from_paper/fig03_detection_performance.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a0f6184e495b7e02b1f48147de2508c3c893af",
+      "size": 295215
+    },
+    {
+      "path": "docs/figures_from_paper/fig07_explanation_quality.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b12029f5077dbe835cc462b003032c2675d131d8",
+      "size": 729507
+    },
+    {
+      "path": "docs/figures_from_paper/fig08_llm_comparison.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31fe34af6fd4ab886a428399ad6c50e1730217aa",
+      "size": 179639
+    },
+    {
+      "path": "docs/figures_from_paper/fig09_confusion_matrices.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eaad098e6e1093f2ad45e3d9d958d2e14f7b825f",
+      "size": 516103
+    },
+    {
+      "path": "docs/figures_from_paper/fig10_best_model.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46f21211ad26ddb94d59d1448be4f0a525f9a63d",
+      "size": 108199
+    },
+    {
+      "path": "knowledge_base",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "901466cb72538fb0159dd5098cc5daaac4033886"
+    },
+    {
+      "path": "knowledge_base/MANIFEST.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02092fc24605bc3e84cf3bbf7e0ba563f54af483",
+      "size": 3648
+    },
+    {
+      "path": "knowledge_base/case_studies",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "854d085cd9b8f239208a76a911a66e6d047e3dd7"
+    },
+    {
+      "path": "knowledge_base/case_studies/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d8399c43ce5295de86635d360214791c7266f9d",
+      "size": 58
+    },
+    {
+      "path": "knowledge_base/regulations",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "854d085cd9b8f239208a76a911a66e6d047e3dd7"
+    },
+    {
+      "path": "knowledge_base/regulations/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d8399c43ce5295de86635d360214791c7266f9d",
+      "size": 58
+    },
+    {
+      "path": "knowledge_base/station_metadata",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6173c530b5835b194b5a6cea16862b92de55fbe8"
+    },
+    {
+      "path": "knowledge_base/station_metadata/regulatory_jurisdictions.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "615b11b084048284be9de64546aabd2a34b57f2c",
+      "size": 719
+    },
+    {
+      "path": "knowledge_base/station_metadata/station_01646500_potomac.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f1987e424a640d4133c295e072eca001c464624",
+      "size": 821
+    },
+    {
+      "path": "knowledge_base/station_metadata/station_03351000_white.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "450ab3b36322712db54dc413bb0f301d470f5803",
+      "size": 741
+    },
+    {
+      "path": "knowledge_base/station_metadata/station_11447650_sacramento.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f4b199c96671a753db35a89b2083c8d61190c74",
+      "size": 852
+    },
+    {
+      "path": "knowledge_base/station_metadata/station_14211010_clackamas.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c28c9302d54f2f2ce15221b763b98e7a1e875574",
+      "size": 873
+    },
+    {
+      "path": "knowledge_base/technical_guides",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "375361131c1644c33ff2c59e53830d451be0efb1"
+    },
+    {
+      "path": "knowledge_base/technical_guides/Enhanced_WQ_Thresholds.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "750b2cf231914ca811e73b978b922b04125dc9b5",
+      "size": 3191
+    },
+    {
+      "path": "paper_results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "993225c2efeacb688657b4660558120e451158d0"
+    },
+    {
+      "path": "paper_results/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72adc7a94e1d3760126bfb004e5d4d7712d26979",
+      "size": 672
+    },
+    {
+      "path": "paper_results/table1_stations.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afa6a15fd37df73f7b74b94b8c4bd686c07b86d3",
+      "size": 309
+    },
+    {
+      "path": "paper_results/table3_detection_performance.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0644df0e521377ee6f61e42ce1872331f3e80a51",
+      "size": 1316
+    },
+    {
+      "path": "paper_results/table4_explanation_quality.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08bb122a58adb856520058a146a94ef5e3d42012",
+      "size": 561
+    },
+    {
+      "path": "paper_results/table5_ablation.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a86bd7910bf7b519f23ff96d9f8ee0b9be6e5768",
+      "size": 206
+    },
+    {
+      "path": "paper_results/table6_llm_comparison.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22b0604d4f16e6d25d86803bf2b3d684f11aee5c",
+      "size": 406
+    },
+    {
+      "path": "paper_results/table7_extreme_events.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "046e1ce719535c2067a5afc13f350754137f1688",
+      "size": 341
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c558f879936043e9fdc6b774b95311a4c4322cf",
+      "size": 1027
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94056129a7f8ef47f02abb8f18317cf55a8deca3",
+      "size": 589
+    },
+    {
+      "path": "run_pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b653437f05a8a35279247577e774caed5747547b",
+      "size": 2030
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3537243a246549707b26ace9fe82b157e8adff50"
+    },
+    {
+      "path": "scripts/01_download_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a22e2e4bc938ec66878050e9339e2d0710378ffc",
+      "size": 559
+    },
+    {
+      "path": "scripts/02_preprocess.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf7c8d6ed6d2ab8434dd0a5fb3a1b87bb0aa0a20",
+      "size": 824
+    },
+    {
+      "path": "scripts/03_train_detectors.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fb7f75c95111758d3f7f0efdae5372db4a5191a",
+      "size": 1375
+    },
+    {
+      "path": "scripts/04_build_knowledge_base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc60d38f43576f517b214cc90c690a04912cd273",
+      "size": 1058
+    },
+    {
+      "path": "scripts/05_generate_explanations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb973b202a56407d996c93144f28b7e5cd7c23c0",
+      "size": 1673
+    },
+    {
+      "path": "scripts/06_run_ablation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2060529cb1212302322a280f6a638555ecad0af",
+      "size": 878
+    },
+    {
+      "path": "scripts/07_run_llm_comparison.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e593553913a3ea5a2ed3a7e1e148b325b392345",
+      "size": 895
+    },
+    {
+      "path": "scripts/08_evaluate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a902e99136135088079d2cac8fb41d8c7cedaeea",
+      "size": 2364
+    },
+    {
+      "path": "scripts/09_make_figures_tables.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21b2a6a9b8edd0efee5ce45c59c6c5b7e94ff9ee",
+      "size": 4121
+    },
+    {
+      "path": "scripts/10_compare_with_paper.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8920d5b5f9047d69cfbb1c22d154b7e7ae253d41",
+      "size": 1063
+    },
+    {
+      "path": "scripts/_common.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55d9611a78f129e35ebd58ea64020a2bd7269251",
+      "size": 229
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c78fb41218cdbbee77058e661b8210e4ee9c0980"
+    },
+    {
+      "path": "tests/_synthetic.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a46974ffa399ddf31e781391356912216c2d5e53",
+      "size": 1114
+    },
+    {
+      "path": "tests/conftest.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0d5c66dcd7a7d52531aa51893b6d3b9e17e3c18",
+      "size": 100
+    },
+    {
+      "path": "tests/test_detection.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c75b9111f73e1f481205b6d6e1745442f4ea333",
+      "size": 2357
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92b316200d3c47df953d57bc9dd94361edb54b33",
+      "size": 2873
+    },
+    {
+      "path": "tests/test_preprocessing.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c5f864dbd51338228bb1c1e1e4aa36e64e080f3",
+      "size": 1494
+    },
+    {
+      "path": "wqrag",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "149d26b60665e1510b6850628274b7dcc95a4398"
+    },
+    {
+      "path": "wqrag/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ac6683dfc28641b3534394d44e95feec92b78ec",
+      "size": 295
+    },
+    {
+      "path": "wqrag/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df650db3631bea9b054d99a2422ceece6c88ebab",
+      "size": 8327
+    },
+    {
+      "path": "wqrag/data_download.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9931ffdcd12e3fc7f21823109f3b9bb13e1476e",
+      "size": 4557
+    },
+    {
+      "path": "wqrag/detection.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5bf1689e64d6189de192953e707c39b9df4d3e3",
+      "size": 10392
+    },
+    {
+      "path": "wqrag/evaluation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a846803f3a0cc6338eb34028fba2a9a4f5a0825",
+      "size": 10778
+    },
+    {
+      "path": "wqrag/explainer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a911a38657962ff6573aab0d01af7155922d2d",
+      "size": 12375
+    },
+    {
+      "path": "wqrag/figures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4605a379c0016b5a3886f8671181f91eedde3e3f",
+      "size": 25775
+    },
+    {
+      "path": "wqrag/knowledge_base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68eac76f0559d192c5b27ca9242fdce912c3af50",
+      "size": 6025
+    },
+    {
+      "path": "wqrag/models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98283261130b85ea1b891c35b4485be72048742d",
+      "size": 4501
+    },
+    {
+      "path": "wqrag/preprocessing.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66831c1adf67388760c77d0fe30014cf44b84b81",
+      "size": 10111
+    },
+    {
+      "path": "wqrag/thresholding.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08c35542e461739b892e523f18caaf2a06f090fb",
+      "size": 2937
+    },
+    {
+      "path": "wqrag/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9318eecdfbdd741b69c4f08b8510d363f7aeeea1",
+      "size": 2056
+    }
+  ]
+}

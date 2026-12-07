@@ -1,0 +1,18 @@
+{
+  "initial_training_exit_code": -1073740791,
+  "hex_code": "0xC0000409",
+  "all_detector_artifacts_persisted_before_exit": true,
+  "native_cause_resolved": false,
+  "checkpoint_replay_exit_code": 0,
+  "initial_log": "provenance/detector_gpu_torch215_run.log",
+  "checkpoint_replay_log": "provenance/detector_checkpoint_replay.log",
+  "independent_cpu_weight_verification_required": false,
+  "gpu_saved_weight_replay_passed": true,
+  "gpu_replay_all_eight_exact_zero_difference": true,
+  "gpu_replay_parent_observed_exit_code": 0,
+  "cpu_independent_classification_exact_models": 8,
+  "cpu_continuous_scores_pass_original_strict_tolerance": false,
+  "cpu_worker_observed_exit_code": 0,
+  "verification_policy_version": 2,
+  "strict_initial_cpu_proof_preserved": true
+}

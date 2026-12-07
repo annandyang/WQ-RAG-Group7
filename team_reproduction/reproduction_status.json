@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "snapshot_at_shanghai": "2026-12-02T03:56:32.218501+08:00",
+  "status": "local_workflow_complete_with_disclosed_shortfalls",
+  "workflow_complete": true,
+  "paper_exact_numerical_reproduction": false,
+  "innovation_implemented": false,
+  "source": {
+    "provided_repository": "https://github.com/annandyang/WQ-RAG-project",
+    "canonical_repository": "https://github.com/gulzara3/WQ-RAG",
+    "ref": "master",
+    "commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
+    "private_canonical_recursive_trees_identical": true,
+    "compared_entries": 74,
+    "local_source": "D:/YXD/研究生/研一上/hrb/reproduction/source/WQ-RAG-master",
+    "manifest": "source_tree_manifest.json",
+    "provenance": "source_provenance.json"
+  },
+  "run_root": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+  "completed_scope": {
+    "author_supplement_station_ids": [
+      "01646500",
+      "03353200",
+      "11447650",
+      "14211010"
+    ],
+    "detector_results": 16,
+    "neural_weight_files": 8,
+    "knowledge_documents": 25,
+    "knowledge_chunks": 6450,
+    "main_explanations": 154,
+    "main_explanations_by_station": [
+      50,
+      50,
+      34,
+      20
+    ],
+    "ablation_outputs": 20,
+    "comparison_per_model": 20,
+    "comparison_outputs": 40,
+    "paper_tables": "1-7",
+    "result_figures": 9
+  },
+  "verification": {
+    "final_checks": 111,
+    "failed_final_checks": 0,
+    "source_blobs": 61,
+    "artifact_hashes": 209,
+    "gpu_test_score_replay_models": 8,
+    "gpu_score_arrays_bitwise_equal": true,
+    "cpu_classification_exact_models": 8,
+    "cpu_continuous_score_strict_equivalence": false,
+    "native_training_shutdown_cause_resolved": false,
+    "upstream_tests_passed": 14,
+    "report_generator_exit_code": 0
+  },
+  "reports": [
+    {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\FINAL_RESULT.zh-CN.md",
+      "sha256_at_closure": "3fadce2e82c8cc6488aab09cd53a7159e4ee51931c401d3847867428dd5f9cc9"
+    },
+    {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\FINAL_REPRODUCTION_REPORT.zh-CN.md",
+      "sha256_at_closure": "157b7fa2e4c54dcfc03bf487260d304907472d9c643a8f13944172ff10c4a5dc"
+    }
+  ],
+  "final_audit": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_audit.json",
+  "important_limits": [
+    "Printed main-text site03351000 has no required historical WQ data; author supplement03353200 is explicitly Eagle Creek, not the same White River gauge.",
+    "Eagle original first-series parser limits effective cleaned coverage to2023-07; no coalescing modification was applied.",
+    "Published labels/windows and exact25-document KB snapshot are unavailable or not aligned;4abstract proxies and1document substitution are explicit.",
+    "Actual explanation154/200 and paired20/50 targets are disclosed; overlapping windows are not independent events; source regex scores are not factual or causal truth.",
+    "GPU trainer had unresolved0xC0000409 after persisting outputs; saved-weight GPU replay and independent CPU decision/metric validation passed. CPU continuous-score strict comparison did not pass."
+  ],
+  "runtime": {
+    "all_project_application_writes_on_drive": "D:",
+    "chroma_ascii_path": "D:\\WQRAG_Runtime\\chroma\\2fad2c1fadda1a76",
+    "local_gpu": "NVIDIA GeForce RTX4060 Laptop8GB",
+    "cloud_llm_api_used": false,
+    "rented_gpu_used": false,
+    "task_created_ollama_processes_remaining_at_closure": 0
+  },
+  "historical_initial_reports": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_closure_history",
+  "replay_entry": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\run_full_reproduction.ps1"
+}

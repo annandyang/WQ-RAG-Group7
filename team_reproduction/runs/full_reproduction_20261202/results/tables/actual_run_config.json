@@ -1,0 +1,257 @@
+{
+  "snapshot_kind": "actual imported runner configuration",
+  "source_commit": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
+  "config_source_sha256": "8f35060de05ffd03f64343826e19331826785ca8956238c9354d1e569d8d9bca",
+  "configuration": {
+    "REPO_ROOT": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\source\\WQ-RAG-master",
+    "PROJECT_ROOT": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+    "DATA_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data",
+    "RAW_DATA_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw",
+    "PROCESSED_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\processed",
+    "KB_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base",
+    "KB_REGULATIONS_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\regulations",
+    "KB_TECHNICAL_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\technical_guides",
+    "KB_CASE_STUDIES_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies",
+    "KB_METADATA_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\station_metadata",
+    "CHROMA_DB_DIR": "D:\\WQRAG_Runtime\\chroma\\2fad2c1fadda1a76",
+    "RESULTS_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results",
+    "MODELS_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models",
+    "EXPLANATIONS_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\explanations",
+    "TABLES_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\tables",
+    "FIGURES_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures",
+    "PAPER_RESULTS_DIR": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\source\\WQ-RAG-master\\paper_results",
+    "START_DATE": "2021-01-01",
+    "END_DATE": "2024-12-31",
+    "STATIONS": {
+      "01646500": {
+        "name": "Potomac River, DC",
+        "short": "Potomac",
+        "label": "Potomac (DC)",
+        "region": "East Coast",
+        "regime": "Mid-Atlantic urban (combined sewer influence)",
+        "sc_range": "200-600",
+        "lat": 38.9497,
+        "lon": -77.1275,
+        "color": "#1f77b4"
+      },
+      "11447650": {
+        "name": "Sacramento River, CA",
+        "short": "Sacramento",
+        "label": "Sacramento (CA)",
+        "region": "West Coast",
+        "regime": "Central Valley tidal / agricultural",
+        "sc_range": "100-300",
+        "lat": 38.4556,
+        "lon": -121.5017,
+        "color": "#ff7f0e"
+      },
+      "14211010": {
+        "name": "Clackamas River, OR",
+        "short": "Clackamas",
+        "label": "Clackamas (OR)",
+        "region": "Pacific NW",
+        "regime": "Pacific NW volcanic drinking-water source",
+        "sc_range": "30-65",
+        "lat": 45.379,
+        "lon": -122.577,
+        "color": "#d62728"
+      },
+      "03353200": {
+        "name": "Eagle Creek at Zionsville, IN (author supplement calls White River)",
+        "short": "Eagle Creek",
+        "label": "Eagle Creek (author White)",
+        "region": "Midwest",
+        "regime": "Midwestern agricultural (glacial till)",
+        "sc_range": "400-1,200",
+        "lat": 39.94642217,
+        "lon": -86.260249,
+        "color": "#2ca02c"
+      }
+    },
+    "STATION_ORDER": [
+      "01646500",
+      "03353200",
+      "11447650",
+      "14211010"
+    ],
+    "PRIMARY_STATION": "14211010",
+    "PARAMETERS": {
+      "00010": "Temperature_C",
+      "00095": "Conductivity_uScm",
+      "00300": "DO_mgL",
+      "00400": "pH",
+      "63680": "Turbidity_FNU"
+    },
+    "PARAM_ORDER": [
+      "Temperature_C",
+      "Conductivity_uScm",
+      "DO_mgL",
+      "pH",
+      "Turbidity_FNU"
+    ],
+    "PARAM_DISPLAY": {
+      "Temperature_C": [
+        "Temperature",
+        "°C"
+      ],
+      "Conductivity_uScm": [
+        "SC",
+        "µS/cm"
+      ],
+      "DO_mgL": [
+        "DO",
+        "mg/L"
+      ],
+      "pH": [
+        "pH",
+        ""
+      ],
+      "Turbidity_FNU": [
+        "Turbidity",
+        "FNU"
+      ]
+    },
+    "USGS_SENTINEL": -999999.0,
+    "PHYSICAL_BOUNDS": {
+      "Temperature_C": [
+        -5.0,
+        45.0
+      ],
+      "pH": [
+        2.0,
+        14.0
+      ],
+      "DO_mgL": [
+        0.0,
+        25.0
+      ],
+      "Turbidity_FNU": [
+        0.0,
+        5000.0
+      ],
+      "Conductivity_uScm": [
+        0.0,
+        100000.0
+      ]
+    },
+    "SAMPLING_MINUTES": 15,
+    "MAX_GAP_STEPS": 4,
+    "TRAIN_RATIO": 0.7,
+    "VAL_RATIO": 0.15,
+    "TEST_RATIO": 0.15,
+    "WINDOW_SIZE": 96,
+    "WINDOW_STRIDE": 24,
+    "LABEL_SIGMA": 3.0,
+    "EXTREME_EVENT_SIGMA": 4.0,
+    "SEED": 42,
+    "PATCHTST": {
+      "patch_len": 16,
+      "d_model": 128,
+      "n_heads": 8,
+      "n_encoder_layers": 3,
+      "n_decoder_layers": 2,
+      "bottleneck_dim": 64,
+      "dropout": 0.2
+    },
+    "LSTM_AE": {
+      "hidden_dim": 128,
+      "n_layers": 2,
+      "dropout": 0.2
+    },
+    "TRAINING": {
+      "optimizer": "AdamW",
+      "lr": 0.0001,
+      "weight_decay": 1e-05,
+      "batch_size": 64,
+      "epochs": 100,
+      "patience": 10,
+      "scheduler": "ReduceLROnPlateau",
+      "scheduler_patience": 5,
+      "scheduler_factor": 0.5,
+      "grad_clip": 1.0
+    },
+    "ISOLATION_FOREST": {
+      "n_estimators": 200,
+      "contamination": 0.05,
+      "random_state": 42,
+      "n_jobs": -1
+    },
+    "ONE_CLASS_SVM": {
+      "kernel": "rbf",
+      "nu": 0.05,
+      "gamma": "scale"
+    },
+    "OCSVM_MAX_TRAIN": 10000,
+    "THRESHOLD_ALPHAS": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+    ],
+    "THRESHOLD_PERCENTILES": [
+      90,
+      92,
+      95,
+      97,
+      99
+    ],
+    "THRESHOLD_MIN_PRECISION": 0.65,
+    "FIXED_ALPHA": 2.5,
+    "EMBEDDING_MODEL": "sentence-transformers/all-MiniLM-L6-v2",
+    "CHROMA_COLLECTION": "wq_rag_knowledge_base",
+    "CHUNK_SIZE": 1000,
+    "CHUNK_OVERLAP": 200,
+    "RETRIEVER_K": 6,
+    "RETRIEVER_FETCH_K": 20,
+    "RETRIEVER_LAMBDA": 0.7,
+    "KB_CATEGORIES": {
+      "regulations": [
+        "Regulatory Standards",
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\regulations"
+      ],
+      "technical_guides": [
+        "Technical Guides",
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\technical_guides"
+      ],
+      "case_studies": [
+        "Case Studies",
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies"
+      ],
+      "station_metadata": [
+        "Station Metadata",
+        "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\station_metadata"
+      ]
+    },
+    "OLLAMA_BASE_URL": "http://127.0.0.1:11434",
+    "LLM_PRIMARY": "llama3:8b",
+    "LLM_COMPARISON": "mistral:7b",
+    "LLM_TEMPERATURE": 0.1,
+    "LLM_MAX_TOKENS": 1024,
+    "N_EXPLANATIONS_PER_STATION": 50,
+    "N_LLM_COMPARISON": 50,
+    "N_ABLATION": 5,
+    "ABLATION_CONFIGS": [
+      "Full Pipeline",
+      "LLM Only",
+      "LLM + RAG",
+      "LLM + Context"
+    ],
+    "MODEL_ORDER": [
+      "PatchTST",
+      "LSTM-AE",
+      "IF",
+      "OC-SVM"
+    ],
+    "MODEL_COLORS": {
+      "PatchTST": "#1f77b4",
+      "LSTM-AE": "#2ca02c",
+      "IF": "#d62728",
+      "OC-SVM": "#ff7f0e"
+    }
+  },
+  "runtime_overrides_note": "Explicit author-supplement Eagle mapping and D-only ASCII Chroma path are runtime compatibility overrides; source config is unchanged.",
+  "paper_results_read": false
+}

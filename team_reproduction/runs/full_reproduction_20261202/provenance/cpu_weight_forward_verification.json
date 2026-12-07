@@ -1,0 +1,765 @@
+{
+  "status": "completed_with_numerical_differences",
+  "run_root": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+  "device": "cpu",
+  "python": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+  "torch": "2.15.0+cpu",
+  "cuda_version": null,
+  "rtol": 0.0001,
+  "atol": 1e-06,
+  "model_records": [
+    {
+      "station_id": "01646500",
+      "model": "PatchTST",
+      "N": 838,
+      "allclose": false,
+      "max_abs_difference": 0.00031103938817977905,
+      "max_relative_difference": 0.015848068681584872,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 0.7,
+        "Recall": 0.5620437956204379,
+        "F1": 0.6234817813765182,
+        "CSI": 0.45294117647058824,
+        "TP": 77,
+        "FP": 33,
+        "FN": 60,
+        "TN": 668,
+        "Accuracy": 0.8890214797136038,
+        "AUC": 0.937326238845445
+      },
+      "stored_gpu_metrics": {
+        "Precision": 0.7,
+        "Recall": 0.5620437956204379,
+        "F1": 0.6234817813765182,
+        "CSI": 0.45294117647058824,
+        "TP": 77,
+        "FP": 33,
+        "FN": 60,
+        "TN": 668,
+        "Accuracy": 0.8890214797136038,
+        "AUC": 0.9374720159938357
+      },
+      "auc_absolute_difference": 0.00014577714839070222,
+      "weight_path": "results\\models\\PatchTST_01646500.pt",
+      "weight_sha256": "87d1c820edafa04b3180c11e8daadf8ba5583a9a57ab666d11903a30ada6cc26",
+      "weights_only": true,
+      "map_location": "cpu"
+    },
+    {
+      "station_id": "01646500",
+      "model": "LSTM-AE",
+      "N": 838,
+      "allclose": false,
+      "max_abs_difference": 0.0007928013801574707,
+      "max_relative_difference": 0.0034526022943511987,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 0.5714285714285714,
+        "Recall": 0.11678832116788321,
+        "F1": 0.1939393939393939,
+        "CSI": 0.10738255033557047,
+        "TP": 16,
+        "FP": 12,
+        "FN": 121,
+        "TN": 689,
+        "Accuracy": 0.8412887828162291,
+        "AUC": 0.8799525183002385
+      },
+      "stored_gpu_metrics": {
+        "Precision": 0.5714285714285714,
+        "Recall": 0.11678832116788321,
+        "F1": 0.1939393939393939,
+        "CSI": 0.10738255033557047,
+        "TP": 16,
+        "FP": 12,
+        "FN": 121,
+        "TN": 689,
+        "Accuracy": 0.8412887828162291,
+        "AUC": 0.8799525183002385
+      },
+      "auc_absolute_difference": 0.0,
+      "weight_path": "results\\models\\LSTM-AE_01646500.pt",
+      "weight_sha256": "5672ac92183170d1ab28b869bb2c79a8de9f55806aa6e15ed429f0b2cc9a3e65",
+      "weights_only": true,
+      "map_location": "cpu"
+    },
+    {
+      "station_id": "03353200",
+      "model": "PatchTST",
+      "N": 493,
+      "allclose": false,
+      "max_abs_difference": 0.0001901686191558838,
+      "max_relative_difference": 0.022474005445719793,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 0.5882352941176471,
+        "Recall": 0.7142857142857143,
+        "F1": 0.6451612903225806,
+        "CSI": 0.47619047619047616,
+        "TP": 50,
+        "FP": 35,
+        "FN": 20,
+        "TN": 388,
+        "Accuracy": 0.8884381338742393,
+        "AUC": 0.926578858493752
+      },
+      "stored_gpu_metrics": {
+        "Precision": 0.5882352941176471,
+        "Recall": 0.7142857142857143,
+        "F1": 0.6451612903225806,
+        "CSI": 0.47619047619047616,
+        "TP": 50,
+        "FP": 35,
+        "FN": 20,
+        "TN": 388,
+        "Accuracy": 0.8884381338742393,
+        "AUC": 0.9271192164809186
+      },
+      "auc_absolute_difference": 0.000540357987166562,
+      "weight_path": "results\\models\\PatchTST_03353200.pt",
+      "weight_sha256": "2033b84cafff277e19bcb207ae166e8dfb452349f19c2a16e7a2ba6283ef0d1a",
+      "weights_only": true,
+      "map_location": "cpu"
+    },
+    {
+      "station_id": "03353200",
+      "model": "LSTM-AE",
+      "N": 493,
+      "allclose": false,
+      "max_abs_difference": 0.0007800161838531494,
+      "max_relative_difference": 0.0019002004528884892,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 0.4842105263157895,
+        "Recall": 0.6571428571428571,
+        "F1": 0.5575757575757576,
+        "CSI": 0.3865546218487395,
+        "TP": 46,
+        "FP": 49,
+        "FN": 24,
+        "TN": 374,
+        "Accuracy": 0.8519269776876268,
+        "AUC": 0.8942924687605538
+      },
+      "stored_gpu_metrics": {
+        "Precision": 0.4842105263157895,
+        "Recall": 0.6571428571428571,
+        "F1": 0.5575757575757576,
+        "CSI": 0.3865546218487395,
+        "TP": 46,
+        "FP": 49,
+        "FN": 24,
+        "TN": 374,
+        "Accuracy": 0.8519269776876268,
+        "AUC": 0.8943600135089497
+      },
+      "auc_absolute_difference": 6.754474839587576e-05,
+      "weight_path": "results\\models\\LSTM-AE_03353200.pt",
+      "weight_sha256": "ff61c5efd80c1153de27a40965c97a490df313fe6621a61ef5173bb5cb3fcdec",
+      "weights_only": true,
+      "map_location": "cpu"
+    },
+    {
+      "station_id": "11447650",
+      "model": "PatchTST",
+      "N": 862,
+      "allclose": false,
+      "max_abs_difference": 3.886222839355469e-05,
+      "max_relative_difference": 0.019102100545930336,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 1.0,
+        "Recall": 0.5483870967741935,
+        "F1": 0.7083333333333333,
+        "CSI": 0.5483870967741935,
+        "TP": 34,
+        "FP": 0,
+        "FN": 28,
+        "TN": 800,
+        "Accuracy": 0.9675174013921114,
+        "AUC": 0.9748387096774194
+      },
+      "stored_gpu_metrics": {
+        "Precision": 1.0,
+        "Recall": 0.5483870967741935,
+        "F1": 0.7083333333333333,
+        "CSI": 0.5483870967741935,
+        "TP": 34,
+        "FP": 0,
+        "FN": 28,
+        "TN": 800,
+        "Accuracy": 0.9675174013921114,
+        "AUC": 0.9750201612903227
+      },
+      "auc_absolute_difference": 0.00018145161290328282,
+      "weight_path": "results\\models\\PatchTST_11447650.pt",
+      "weight_sha256": "a8162730aed1899ca2cd6539439a7c7d4f9939e6ac0e511f56389b3173433884",
+      "weights_only": true,
+      "map_location": "cpu"
+    },
+    {
+      "station_id": "11447650",
+      "model": "LSTM-AE",
+      "N": 862,
+      "allclose": false,
+      "max_abs_difference": 0.0012698173522949219,
+      "max_relative_difference": 0.002967996810068917,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 0.512396694214876,
+        "Recall": 1.0,
+        "F1": 0.6775956284153004,
+        "CSI": 0.512396694214876,
+        "TP": 62,
+        "FP": 59,
+        "FN": 0,
+        "TN": 741,
+        "Accuracy": 0.931554524361949,
+        "AUC": 0.9944153225806452
+      },
+      "stored_gpu_metrics": {
+        "Precision": 0.512396694214876,
+        "Recall": 1.0,
+        "F1": 0.6775956284153004,
+        "CSI": 0.512396694214876,
+        "TP": 62,
+        "FP": 59,
+        "FN": 0,
+        "TN": 741,
+        "Accuracy": 0.931554524361949,
+        "AUC": 0.9944153225806452
+      },
+      "auc_absolute_difference": 0.0,
+      "weight_path": "results\\models\\LSTM-AE_11447650.pt",
+      "weight_sha256": "ec3403b692cf510cead52cc01f8b178c553be55b93e18fa56c52e905cb88283b",
+      "weights_only": true,
+      "map_location": "cpu"
+    },
+    {
+      "station_id": "14211010",
+      "model": "PatchTST",
+      "N": 870,
+      "allclose": false,
+      "max_abs_difference": 9.122118353843689e-05,
+      "max_relative_difference": 0.013449305281000756,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 1.0,
+        "Recall": 0.7407407407407407,
+        "F1": 0.851063829787234,
+        "CSI": 0.7407407407407407,
+        "TP": 20,
+        "FP": 0,
+        "FN": 7,
+        "TN": 843,
+        "Accuracy": 0.9919540229885058,
+        "AUC": 0.9925750186722904
+      },
+      "stored_gpu_metrics": {
+        "Precision": 1.0,
+        "Recall": 0.7407407407407407,
+        "F1": 0.851063829787234,
+        "CSI": 0.7407407407407407,
+        "TP": 20,
+        "FP": 0,
+        "FN": 7,
+        "TN": 843,
+        "Accuracy": 0.9919540229885058,
+        "AUC": 0.992618953473046
+      },
+      "auc_absolute_difference": 4.393480075559619e-05,
+      "weight_path": "results\\models\\PatchTST_14211010.pt",
+      "weight_sha256": "487a2e5549e1cd998d4a9e1ec4fcd4c304573ebf53f67c9a6207f222e0e5d997",
+      "weights_only": true,
+      "map_location": "cpu"
+    },
+    {
+      "station_id": "14211010",
+      "model": "LSTM-AE",
+      "N": 870,
+      "allclose": false,
+      "max_abs_difference": 0.0001954585313796997,
+      "max_relative_difference": 0.0027576929479326048,
+      "relative_denominator_floor": 1e-12,
+      "cpu_predictions_with_saved_threshold_equal": true,
+      "cpu_prediction_disagreements": 0,
+      "cpu_metrics_with_saved_threshold": {
+        "Precision": 0.5,
+        "Recall": 0.2962962962962963,
+        "F1": 0.37209302325581395,
+        "CSI": 0.22857142857142856,
+        "TP": 8,
+        "FP": 8,
+        "FN": 19,
+        "TN": 835,
+        "Accuracy": 0.9689655172413794,
+        "AUC": 0.8935020429682351
+      },
+      "stored_gpu_metrics": {
+        "Precision": 0.5,
+        "Recall": 0.2962962962962963,
+        "F1": 0.37209302325581395,
+        "CSI": 0.22857142857142856,
+        "TP": 8,
+        "FP": 8,
+        "FN": 19,
+        "TN": 835,
+        "Accuracy": 0.9689655172413794,
+        "AUC": 0.8936777821712578
+      },
+      "auc_absolute_difference": 0.00017573920302271784,
+      "weight_path": "results\\models\\LSTM-AE_14211010.pt",
+      "weight_sha256": "b6fd29398b6ec072505d99796973824539c937e30a2a703bb0ec0fbe84682a7b",
+      "weights_only": true,
+      "map_location": "cpu"
+    }
+  ],
+  "metrics": [
+    {
+      "station_id": "01646500",
+      "model": "PatchTST",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.7,
+        "Recall": 0.5620437956204379,
+        "F1": 0.6234817813765182,
+        "CSI": 0.45294117647058824,
+        "TP": 77,
+        "FP": 33,
+        "FN": 60,
+        "TN": 668,
+        "Accuracy": 0.8890214797136038,
+        "AUC": 0.9374720159938357
+      }
+    },
+    {
+      "station_id": "01646500",
+      "model": "LSTM-AE",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.5714285714285714,
+        "Recall": 0.11678832116788321,
+        "F1": 0.1939393939393939,
+        "CSI": 0.10738255033557047,
+        "TP": 16,
+        "FP": 12,
+        "FN": 121,
+        "TN": 689,
+        "Accuracy": 0.8412887828162291,
+        "AUC": 0.8799525183002385
+      }
+    },
+    {
+      "station_id": "01646500",
+      "model": "IF",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.8,
+        "Recall": 0.35036496350364965,
+        "F1": 0.4873096446700508,
+        "CSI": 0.3221476510067114,
+        "TP": 48,
+        "FP": 12,
+        "FN": 89,
+        "TN": 689,
+        "Accuracy": 0.8794749403341289,
+        "AUC": null
+      }
+    },
+    {
+      "station_id": "01646500",
+      "model": "OC-SVM",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.6447368421052632,
+        "Recall": 0.7153284671532847,
+        "F1": 0.6782006920415226,
+        "CSI": 0.5130890052356021,
+        "TP": 98,
+        "FP": 54,
+        "FN": 39,
+        "TN": 647,
+        "Accuracy": 0.8890214797136038,
+        "AUC": null
+      }
+    },
+    {
+      "station_id": "03353200",
+      "model": "PatchTST",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.5882352941176471,
+        "Recall": 0.7142857142857143,
+        "F1": 0.6451612903225806,
+        "CSI": 0.47619047619047616,
+        "TP": 50,
+        "FP": 35,
+        "FN": 20,
+        "TN": 388,
+        "Accuracy": 0.8884381338742393,
+        "AUC": 0.9271192164809186
+      }
+    },
+    {
+      "station_id": "03353200",
+      "model": "LSTM-AE",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.4842105263157895,
+        "Recall": 0.6571428571428571,
+        "F1": 0.5575757575757576,
+        "CSI": 0.3865546218487395,
+        "TP": 46,
+        "FP": 49,
+        "FN": 24,
+        "TN": 374,
+        "Accuracy": 0.8519269776876268,
+        "AUC": 0.8943600135089497
+      }
+    },
+    {
+      "station_id": "03353200",
+      "model": "IF",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.5411764705882353,
+        "Recall": 0.6571428571428571,
+        "F1": 0.5935483870967742,
+        "CSI": 0.42201834862385323,
+        "TP": 46,
+        "FP": 39,
+        "FN": 24,
+        "TN": 384,
+        "Accuracy": 0.8722109533468559,
+        "AUC": null
+      }
+    },
+    {
+      "station_id": "03353200",
+      "model": "OC-SVM",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.4536082474226804,
+        "Recall": 0.6285714285714286,
+        "F1": 0.5269461077844312,
+        "CSI": 0.35772357723577236,
+        "TP": 44,
+        "FP": 53,
+        "FN": 26,
+        "TN": 370,
+        "Accuracy": 0.8397565922920892,
+        "AUC": null
+      }
+    },
+    {
+      "station_id": "11447650",
+      "model": "PatchTST",
+      "passed": true,
+      "recomputed": {
+        "Precision": 1.0,
+        "Recall": 0.5483870967741935,
+        "F1": 0.7083333333333333,
+        "CSI": 0.5483870967741935,
+        "TP": 34,
+        "FP": 0,
+        "FN": 28,
+        "TN": 800,
+        "Accuracy": 0.9675174013921114,
+        "AUC": 0.9750201612903227
+      }
+    },
+    {
+      "station_id": "11447650",
+      "model": "LSTM-AE",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.512396694214876,
+        "Recall": 1.0,
+        "F1": 0.6775956284153004,
+        "CSI": 0.512396694214876,
+        "TP": 62,
+        "FP": 59,
+        "FN": 0,
+        "TN": 741,
+        "Accuracy": 0.931554524361949,
+        "AUC": 0.9944153225806452
+      }
+    },
+    {
+      "station_id": "11447650",
+      "model": "IF",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.8378378378378378,
+        "Recall": 1.0,
+        "F1": 0.911764705882353,
+        "CSI": 0.8378378378378378,
+        "TP": 62,
+        "FP": 12,
+        "FN": 0,
+        "TN": 788,
+        "Accuracy": 0.9860788863109049,
+        "AUC": null
+      }
+    },
+    {
+      "station_id": "11447650",
+      "model": "OC-SVM",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.5486725663716814,
+        "Recall": 1.0,
+        "F1": 0.7085714285714285,
+        "CSI": 0.5486725663716814,
+        "TP": 62,
+        "FP": 51,
+        "FN": 0,
+        "TN": 749,
+        "Accuracy": 0.9408352668213457,
+        "AUC": null
+      }
+    },
+    {
+      "station_id": "14211010",
+      "model": "PatchTST",
+      "passed": true,
+      "recomputed": {
+        "Precision": 1.0,
+        "Recall": 0.7407407407407407,
+        "F1": 0.851063829787234,
+        "CSI": 0.7407407407407407,
+        "TP": 20,
+        "FP": 0,
+        "FN": 7,
+        "TN": 843,
+        "Accuracy": 0.9919540229885058,
+        "AUC": 0.992618953473046
+      }
+    },
+    {
+      "station_id": "14211010",
+      "model": "LSTM-AE",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.5,
+        "Recall": 0.2962962962962963,
+        "F1": 0.37209302325581395,
+        "CSI": 0.22857142857142856,
+        "TP": 8,
+        "FP": 8,
+        "FN": 19,
+        "TN": 835,
+        "Accuracy": 0.9689655172413794,
+        "AUC": 0.8936777821712578
+      }
+    },
+    {
+      "station_id": "14211010",
+      "model": "IF",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.6774193548387096,
+        "Recall": 0.7777777777777778,
+        "F1": 0.7241379310344828,
+        "CSI": 0.5675675675675675,
+        "TP": 21,
+        "FP": 10,
+        "FN": 6,
+        "TN": 833,
+        "Accuracy": 0.9816091954022989,
+        "AUC": null
+      }
+    },
+    {
+      "station_id": "14211010",
+      "model": "OC-SVM",
+      "passed": true,
+      "recomputed": {
+        "Precision": 0.5454545454545454,
+        "Recall": 0.4444444444444444,
+        "F1": 0.4897959183673469,
+        "CSI": 0.32432432432432434,
+        "TP": 12,
+        "FP": 10,
+        "FN": 15,
+        "TN": 833,
+        "Accuracy": 0.9712643678160919,
+        "AUC": null
+      }
+    }
+  ],
+  "artifact_hashes": [
+    {
+      "path": "data\\processed\\station_01646500.npz",
+      "bytes": 939341,
+      "sha256": "6037066cab6338bc15937950a9b02d2aa77e5f13233f6afc9334fb04426ada49"
+    },
+    {
+      "path": "results\\scores_01646500.npz",
+      "bytes": 43122,
+      "sha256": "0969c029922eda363cdc67dec472b6f22228a3d3013e2badf38e83cfd55fd3dc"
+    },
+    {
+      "path": "results\\detection_01646500.json",
+      "bytes": 17951,
+      "sha256": "74cdf749b4fc1b50e10ec49d99bb4e6ab4cb5d6a23969edc94e1c02fb5f5f876"
+    },
+    {
+      "path": "data\\raw\\station_01646500.csv",
+      "bytes": 7563517,
+      "sha256": "d2e1bc4b686e02fc9e98a54eead670909376283f1404bbaf73939ad144a67f22"
+    },
+    {
+      "path": "results\\models\\PatchTST_01646500.pt",
+      "bytes": 4142228,
+      "sha256": "87d1c820edafa04b3180c11e8daadf8ba5583a9a57ab666d11903a30ada6cc26"
+    },
+    {
+      "path": "results\\models\\LSTM-AE_01646500.pt",
+      "bytes": 1867805,
+      "sha256": "5672ac92183170d1ab28b869bb2c79a8de9f55806aa6e15ed429f0b2cc9a3e65"
+    },
+    {
+      "path": "data\\processed\\station_03353200.npz",
+      "bytes": 699331,
+      "sha256": "c1d239f7dbde09d440eed620c5049d44c431b96bcce287de2ec0cd67df47ca24"
+    },
+    {
+      "path": "results\\scores_03353200.npz",
+      "bytes": 26483,
+      "sha256": "6659fafc601c3850abfafc3bfd9598e544c037b09e49f5370f5277dafc8ecf41"
+    },
+    {
+      "path": "results\\detection_03353200.json",
+      "bytes": 14357,
+      "sha256": "ee921e213788a1a85d242a324e50c8306dcf669c02ec46462840346275d9ad39"
+    },
+    {
+      "path": "data\\raw\\station_03353200.csv",
+      "bytes": 7361973,
+      "sha256": "27f5d5bfe11d7adb3a0dc9ff9e77e52f25972c9c1f1cc6fbccd4d44e592a48c2"
+    },
+    {
+      "path": "results\\models\\PatchTST_03353200.pt",
+      "bytes": 4142228,
+      "sha256": "2033b84cafff277e19bcb207ae166e8dfb452349f19c2a16e7a2ba6283ef0d1a"
+    },
+    {
+      "path": "results\\models\\LSTM-AE_03353200.pt",
+      "bytes": 1867805,
+      "sha256": "ff61c5efd80c1153de27a40965c97a490df313fe6621a61ef5173bb5cb3fcdec"
+    },
+    {
+      "path": "data\\processed\\station_11447650.npz",
+      "bytes": 783774,
+      "sha256": "af326a1c845f9ecd284f2a8a3dec08c203a4ad1b215fc36cfe182951cf47eb24"
+    },
+    {
+      "path": "results\\scores_11447650.npz",
+      "bytes": 43842,
+      "sha256": "497e2055813e66f4ac1e5031a2cb6baa663e4c3a581238933253953f891cd4f8"
+    },
+    {
+      "path": "results\\detection_11447650.json",
+      "bytes": 14356,
+      "sha256": "6aa92e330d603f5a306fd9acfa33991c02597dac614cd75b82f7dcfc1a8aa348"
+    },
+    {
+      "path": "data\\raw\\station_11447650.csv",
+      "bytes": 7612153,
+      "sha256": "8476640093793c541c548e2115154b4a67e8a30fc63155d84c92ed8ae4d676af"
+    },
+    {
+      "path": "results\\models\\PatchTST_11447650.pt",
+      "bytes": 4142228,
+      "sha256": "a8162730aed1899ca2cd6539439a7c7d4f9939e6ac0e511f56389b3173433884"
+    },
+    {
+      "path": "results\\models\\LSTM-AE_11447650.pt",
+      "bytes": 1867805,
+      "sha256": "ec3403b692cf510cead52cc01f8b178c553be55b93e18fa56c52e905cb88283b"
+    },
+    {
+      "path": "data\\processed\\station_14211010.npz",
+      "bytes": 766938,
+      "sha256": "aacb202f6abc1ec553ffbe5ad4ff03e91babdda282a947a0eea02233b76317ee"
+    },
+    {
+      "path": "results\\scores_14211010.npz",
+      "bytes": 44135,
+      "sha256": "8ed5b2f5b5a04a097b5bf6222b05e170a37546a2aacea02f2d178861f7f4e099"
+    },
+    {
+      "path": "results\\detection_14211010.json",
+      "bytes": 16666,
+      "sha256": "c1b14f8158e4a777db651079dc2758db2ffe6ae56fa27813a211d38cbb8c1719"
+    },
+    {
+      "path": "data\\raw\\station_14211010.csv",
+      "bytes": 7445613,
+      "sha256": "ab351e2e87d5e0d2060cb395d86c75070e83b9964ed13c2174f81e96bfbe86c1"
+    },
+    {
+      "path": "results\\models\\PatchTST_14211010.pt",
+      "bytes": 4142228,
+      "sha256": "487a2e5549e1cd998d4a9e1ec4fcd4c304573ebf53f67c9a6207f222e0e5d997"
+    },
+    {
+      "path": "results\\models\\LSTM-AE_14211010.pt",
+      "bytes": 1867805,
+      "sha256": "b6fd29398b6ec072505d99796973824539c937e30a2a703bb0ec0fbe84682a7b"
+    }
+  ],
+  "helper_sha256": "1ac6d43fea8b58b065e1965203cac8661c3e5077b7f34432b2d36cbd9da94a75",
+  "source_manifest_sha256": "10a07c94db1a42bedb58151efb3f4cc8c71d229ad09d0a1511a968604a590c26",
+  "metrics_basis": "Saved labels/predictions and saved continuous-score AUC; CPU score equivalence is checked separately",
+  "native_shutdown_cause_fixed": false,
+  "cpu_threads": 4,
+  "source_files_verified": 61,
+  "source_commit": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
+  "models_tested": 8,
+  "models_verified": 0,
+  "metrics_verified": 16,
+  "sanity_checks_passed": true,
+  "strict_numeric_tolerance_passed": false,
+  "classification_exact_models": 8,
+  "classification_disagreement_windows": 0,
+  "numerical_equivalence_claim": "Original strict np.allclose tolerance results reported; no bitwise or cross-device equality claim",
+  "finished_at_utc": "2026-12-01T19:07:22.263486+00:00",
+  "command": [
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\verify_detector_artifacts.py",
+    "--run-root",
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+    "--worker",
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.worker.json"
+  ],
+  "outer_command": [
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+    ".\\verify_detector_artifacts.py"
+  ],
+  "started_at_utc": "2026-12-01T19:07:10.200863+00:00",
+  "elapsed_seconds": 12.60130359994946,
+  "exit_code": 0,
+  "observed_worker_exit_code": 0,
+  "observed_worker_exit_hex": "0x00000000",
+  "process_exit_observed_by": "stdlib-only parent after subprocess.run returned",
+  "worker_evidence": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.worker.json",
+  "stdout_log": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.stdout.log",
+  "stderr_log": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.stderr.log"
+}

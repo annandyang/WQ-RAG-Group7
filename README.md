@@ -1,3 +1,17 @@
+# Group 7：WQ-RAG 复现与后续改进
+
+本分支在作者源码上添加本组复现材料，尚未实现创新模块。作者master版本保持不变，原README正文保留在下面。
+
+- [小组复现入口：报告、实测表格和九张图](team_reproduction/README.md)
+- [Git分支、标签与如何找回版本](docs/VERSION_CONTROL.zh-CN.md)
+- [传感器相关内容为何不能笼统算创新](docs/SENSOR_SCOPE.zh-CN.md)
+
+本组结果在team_reproduction/runs/；作者转录的论文参考数在paper_results/。不要混作一组实验。完整环境、数据与模型仍保存在本机D盘。
+
+---
+
+## 以下为作者原README
+
 # WQ-RAG: AI-enabled root-cause diagnosis of water quality anomalies in continuous monitoring networks using a retrieval-augmented generation (RAG) approach
 
 Reference implementation for

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-01T18:09:54.973089+00:00",
+  "station_id": "14211010",
+  "station_name": "Clackamas River, OR",
+  "period": [
+    "2021-01-01",
+    "2024-12-31"
+  ],
+  "source_commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
+  "source_blob_count_verified": 61,
+  "run_root": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100",
+  "counts": {
+    "raw_rows": 139851,
+    "clean_rows": 139793,
+    "windows": {
+      "train": 4074,
+      "val": 870,
+      "test": 870
+    },
+    "positive_windows": {
+      "train": 371,
+      "val": 158,
+      "test": 27
+    },
+    "negative_windows": {
+      "train": 3703,
+      "val": 712,
+      "test": 843
+    }
+  },
+  "label_sigma": 3.0,
+  "models": {
+    "PatchTST": {
+      "metrics": {
+        "Precision": 1.0,
+        "Recall": 0.7407407407407407,
+        "F1": 0.851063829787234,
+        "CSI": 0.7407407407407407,
+        "TP": 20,
+        "FP": 0,
+        "FN": 7,
+        "TN": 843,
+        "Accuracy": 0.9919540229885058,
+        "AUC": 0.9811959052765695
+      },
+      "epochs_recorded": 100,
+      "best_epoch": 95,
+      "train_seconds": 429.34108209609985
+    },
+    "LSTM-AE": {
+      "metrics": {
+        "Precision": 0.5909090909090909,
+        "Recall": 0.48148148148148145,
+        "F1": 0.5306122448979591,
+        "CSI": 0.3611111111111111,
+        "TP": 13,
+        "FP": 9,
+        "FN": 14,
+        "TN": 834,
+        "Accuracy": 0.9735632183908046,
+        "AUC": 0.9294846447871359
+      },
+      "epochs_recorded": 100,
+      "best_epoch": 98,
+      "train_seconds": 1031.7162749767303
+    },
+    "IF": {
+      "metrics": {
+        "Precision": 0.6774193548387096,
+        "Recall": 0.7777777777777778,
+        "F1": 0.7241379310344828,
+        "CSI": 0.5675675675675675,
+        "TP": 21,
+        "FP": 10,
+        "FN": 6,
+        "TN": 833,
+        "Accuracy": 0.9816091954022989,
+        "AUC": null
+      },
+      "epochs_recorded": null,
+      "best_epoch": null,
+      "train_seconds": null
+    },
+    "OC-SVM": {
+      "metrics": {
+        "Precision": 0.5454545454545454,
+        "Recall": 0.4444444444444444,
+        "F1": 0.4897959183673469,
+        "CSI": 0.32432432432432434,
+        "TP": 12,
+        "FP": 10,
+        "FN": 15,
+        "TN": 833,
+        "Accuracy": 0.9712643678160919,
+        "AUC": null
+      },
+      "epochs_recorded": null,
+      "best_epoch": null,
+      "train_seconds": null
+    }
+  },
+  "validation": {
+    "processed_labels_recomputed_from_windows": true,
+    "scores_labels_match_processed": true,
+    "test_length_verified": 870,
+    "test_positive_count_derived_from_labels": 27,
+    "all_four_model_metrics_match_detection_json": true,
+    "all_confusion_totals_and_positive_counts_match_labels": true,
+    "loss_curves_use_only_recorded_train_and_validation_losses": true
+  },
+  "paper_comparison": {
+    "reference_file": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\source\\WQ-RAG-master\\paper_results\\table3_detection_performance.csv",
+    "labels_not_aligned": true,
+    "performance_improvement_claim_permitted": false,
+    "interpretation": "Different test-label counts; metrics are descriptive, not evidence of improvement."
+  },
+  "artifacts": {
+    "comparison_csv": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\results\\tables\\comparison_with_paper.csv",
+    "training_curves_png": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\results\\figures\\training_curves_14211010.png"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "requested_per_model": 50,
+  "actual_per_model": 20,
+  "unique_peak_timestamps": 6,
+  "same_ranked_windows": true,
+  "no_padding": true
+}

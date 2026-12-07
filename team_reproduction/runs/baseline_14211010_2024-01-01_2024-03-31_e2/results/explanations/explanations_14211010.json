@@ -1,0 +1,31 @@
+[
+  {
+    "station_id": "USGS-14211010",
+    "station_name": "Clackamas River, OR",
+    "detector": "PatchTST",
+    "window_index": 50,
+    "peak_step": 85,
+    "timestamp": "2024-03-31 18:15:00",
+    "severity_score": 0.9999999403953552,
+    "reconstruction_error": 7.337441921234131,
+    "threshold": 1.6207430362701416,
+    "parameters": {
+      "Temperature_C": 9.200000036586745,
+      "Conductivity_uScm": 40.99999989544836,
+      "DO_mgL": 13.299999985932775,
+      "pH": 8.600000008387475,
+      "Turbidity_FNU": 1.6999999011647198
+    },
+    "deviations": {
+      "Temperature_C": 2.4539530277252197,
+      "Conductivity_uScm": -0.9307529330253601,
+      "DO_mgL": 1.325631856918335,
+      "pH": 12.200724601745605,
+      "Turbidity_FNU": -0.7938998341560364
+    },
+    "rank": 1,
+    "retrieval_query": "water quality anomaly: pH above normal, Temperature_C above normal, DO_mgL above normal",
+    "explanation": "Here is the diagnosis:\n\n1. PROBABLE ROOT CAUSE:\nThe probable root cause of this anomaly is a pH excursion above the EPA Aquatic Life criteria (9.0) and the Oregon DEQ OAR 340-041 (9.0) for salmonid species, likely due to algal supersaturation or a sensor fault.\n\n2. SEVERITY ASSESSMENT:\nI rate the severity as HIGH. The pH value exceeds the EPA Aquatic Life criteria and the Oregon DEQ OAR 340-041, which may impact aquatic life and water quality.\n\n3. REGULATORY CONTEXT:\nThe relevant regulations are EPA Aquatic Life criteria (pH 6.5-9.0) and Oregon DEQ OAR 340-041 (pH 8.0 mg/L for salmonid species). The WHO GDWQ does not provide a health-based value for pH, but the EPA Secondary Standard (pH 6.5-8.5) is relevant.\n\n4. RECOMMENDED ACTIONS:\nImmediate actions:\n\n* Verify the pH sensor calibration and performance.\n* Check for any algal blooms or other physical-chemical processes that may be contributing to the pH excursion.\n\nWithin 24 hours:\n\n* Conduct a thorough inspection of the waterbody to identify any potential sources of the pH excursion, such as agricultural runoff or wastewater discharges.\n* Consider collecting additional water quality samples to confirm the pH excursion and identify any other potential anomalies.\n\n5. CONFIDENCE LEVEL:\nI rate my confidence level as 8 out of 10. While I am confident in the probable root cause and severity assessment, I would like to see additional data and verification of the pH sensor performance to increase certainty.",
+    "llm_model": "llama3:8b"
+  }
+]

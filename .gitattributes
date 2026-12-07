@@ -1,0 +1,3 @@
+# Normalize source text; preserve archived scientific snapshot bytes exactly.
+* text=auto
+team_reproduction/** -text

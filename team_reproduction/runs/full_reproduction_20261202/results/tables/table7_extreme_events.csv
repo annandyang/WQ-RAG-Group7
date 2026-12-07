@@ -1,0 +1,6 @@
+Station,Events,Dominant Parameter,Max |z|,Mean |z|,Median |z|
+"Potomac River, DC",36,"Turbidity (27), pH (9)",9.879721641540527,6.3426822026570635,5.890760898590088
+"Eagle Creek at Zionsville, IN (author supplement calls White River)",26,"Turbidity (18), pH (8)",11.98015308380127,6.86128044128418,5.296377658843994
+"Sacramento River, CA",54,Turbidity (54),18.485925674438477,9.257238997353447,8.03512191772461
+"Clackamas River, OR",17,Turbidity (17),9.0048828125,5.708988610435934,4.871345043182373
+Total,133,,18.485925674438477,7.54641776694391,5.994726657867432

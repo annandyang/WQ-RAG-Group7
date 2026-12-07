@@ -21,3 +21,18 @@ knowledge_base/**/*.pdf
 Thumbs.db
 .vscode/
 .idea/
+
+# Team lightweight reproducibility snapshots
+!team_reproduction/runs/**/results/
+!team_reproduction/runs/**/results/**
+**/.venv-gpu/
+**/ollama-home/
+**/cache/
+**/tmp/
+**/models/
+**/raw_responses/
+**/chroma_db/
+*.pt
+*.rdb
+team_reproduction/**/*.pdf
+team_reproduction/**/*.docx

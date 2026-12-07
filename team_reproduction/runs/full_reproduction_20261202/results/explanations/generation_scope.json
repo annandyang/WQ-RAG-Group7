@@ -1,0 +1,30 @@
+{
+  "stations": [
+    {
+      "station": "01646500",
+      "requested": 50,
+      "actual": 50,
+      "unique_peak_timestamps": 25
+    },
+    {
+      "station": "03353200",
+      "requested": 50,
+      "actual": 50,
+      "unique_peak_timestamps": 16
+    },
+    {
+      "station": "11447650",
+      "requested": 50,
+      "actual": 34,
+      "unique_peak_timestamps": 23
+    },
+    {
+      "station": "14211010",
+      "requested": 50,
+      "actual": 20,
+      "unique_peak_timestamps": 6
+    }
+  ],
+  "no_padding_or_threshold_change": true,
+  "knowledge_snapshot": "37c30bc6898aef4bee1bd33ef69507fb4a46e330ab7b0a66bb1cdcf86dc9836e"
+}

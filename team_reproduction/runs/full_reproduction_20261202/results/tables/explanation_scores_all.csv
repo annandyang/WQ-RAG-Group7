@@ -1,0 +1,155 @@
+station_id,station,rank,severity_score,llm_model,completeness,regulatory_accuracy,actionability,overall,word_count,valid
+01646500,"Potomac River, DC",1,0.9999998807907104,llama3:8b,1.0,1.0,0.75,0.9166666666666666,286,True
+01646500,"Potomac River, DC",2,0.7983174920082092,llama3:8b,1.0,1.0,0.75,0.9166666666666666,292,True
+01646500,"Potomac River, DC",3,0.6981620788574219,llama3:8b,1.0,1.0,0.75,0.9166666666666666,272,True
+01646500,"Potomac River, DC",4,0.6529834270477295,llama3:8b,1.0,0.8,0.75,0.85,258,True
+01646500,"Potomac River, DC",5,0.6490638256072998,llama3:8b,1.0,1.0,0.75,0.9166666666666666,304,True
+01646500,"Potomac River, DC",6,0.5534683465957642,llama3:8b,1.0,1.0,0.75,0.9166666666666666,273,True
+01646500,"Potomac River, DC",7,0.4775041937828064,llama3:8b,1.0,1.0,0.75,0.9166666666666666,269,True
+01646500,"Potomac River, DC",8,0.45200487971305847,llama3:8b,1.0,1.0,0.75,0.9166666666666666,295,True
+01646500,"Potomac River, DC",9,0.3768175542354584,llama3:8b,1.0,0.8,0.75,0.85,262,True
+01646500,"Potomac River, DC",10,0.3712293803691864,llama3:8b,1.0,1.0,1.0,1.0,268,True
+01646500,"Potomac River, DC",11,0.3600856065750122,llama3:8b,1.0,0.8,0.75,0.85,260,True
+01646500,"Potomac River, DC",12,0.35644930601119995,llama3:8b,1.0,1.0,0.75,0.9166666666666666,313,True
+01646500,"Potomac River, DC",13,0.3451358377933502,llama3:8b,1.0,1.0,0.75,0.9166666666666666,306,True
+01646500,"Potomac River, DC",14,0.34060466289520264,llama3:8b,1.0,0.8,0.75,0.85,280,True
+01646500,"Potomac River, DC",15,0.3344969153404236,llama3:8b,1.0,1.0,0.75,0.9166666666666666,300,True
+01646500,"Potomac River, DC",16,0.32756343483924866,llama3:8b,1.0,0.8,1.0,0.9333333333333332,290,True
+01646500,"Potomac River, DC",17,0.3247077465057373,llama3:8b,1.0,1.0,0.75,0.9166666666666666,292,True
+01646500,"Potomac River, DC",18,0.30403614044189453,llama3:8b,1.0,1.0,0.75,0.9166666666666666,313,True
+01646500,"Potomac River, DC",19,0.30394381284713745,llama3:8b,1.0,1.0,0.75,0.9166666666666666,304,True
+01646500,"Potomac River, DC",20,0.26699137687683105,llama3:8b,1.0,1.0,1.0,1.0,303,True
+01646500,"Potomac River, DC",21,0.2625267803668976,llama3:8b,1.0,1.0,1.0,1.0,295,True
+01646500,"Potomac River, DC",22,0.2552518844604492,llama3:8b,1.0,0.8,0.75,0.85,325,True
+01646500,"Potomac River, DC",23,0.2473582625389099,llama3:8b,1.0,1.0,0.75,0.9166666666666666,310,True
+01646500,"Potomac River, DC",24,0.23120060563087463,llama3:8b,1.0,0.8,0.75,0.85,275,True
+01646500,"Potomac River, DC",25,0.22199909389019012,llama3:8b,1.0,1.0,1.0,1.0,318,True
+01646500,"Potomac River, DC",26,0.20900949835777283,llama3:8b,1.0,0.8,1.0,0.9333333333333332,359,True
+01646500,"Potomac River, DC",27,0.20619922876358032,llama3:8b,1.0,0.8,0.75,0.85,288,True
+01646500,"Potomac River, DC",28,0.19753682613372803,llama3:8b,1.0,1.0,0.75,0.9166666666666666,292,True
+01646500,"Potomac River, DC",29,0.1614130139350891,llama3:8b,1.0,1.0,0.75,0.9166666666666666,320,True
+01646500,"Potomac River, DC",30,0.1274145096540451,llama3:8b,1.0,0.8,0.75,0.85,297,True
+01646500,"Potomac River, DC",31,0.11168976873159409,llama3:8b,1.0,1.0,0.75,0.9166666666666666,290,True
+01646500,"Potomac River, DC",32,0.10280991345643997,llama3:8b,1.0,1.0,0.75,0.9166666666666666,275,True
+01646500,"Potomac River, DC",33,0.10274004191160202,llama3:8b,1.0,0.6,0.75,0.7833333333333333,300,True
+01646500,"Potomac River, DC",34,0.08642814308404922,llama3:8b,1.0,0.6,0.75,0.7833333333333333,322,True
+01646500,"Potomac River, DC",35,0.08193250000476837,llama3:8b,1.0,0.6,0.75,0.7833333333333333,242,True
+01646500,"Potomac River, DC",36,0.07495018094778061,llama3:8b,1.0,1.0,0.75,0.9166666666666666,281,True
+01646500,"Potomac River, DC",37,0.0700269341468811,llama3:8b,1.0,0.8,0.75,0.85,311,True
+01646500,"Potomac River, DC",38,0.06861160695552826,llama3:8b,1.0,0.8,1.0,0.9333333333333332,277,True
+01646500,"Potomac River, DC",39,0.06733281165361404,llama3:8b,1.0,0.6,0.75,0.7833333333333333,247,True
+01646500,"Potomac River, DC",40,0.05783199891448021,llama3:8b,1.0,0.6,0.75,0.7833333333333333,235,True
+01646500,"Potomac River, DC",41,0.053452786058187485,llama3:8b,1.0,1.0,0.75,0.9166666666666666,301,True
+01646500,"Potomac River, DC",42,0.05270509794354439,llama3:8b,1.0,1.0,0.75,0.9166666666666666,310,True
+01646500,"Potomac River, DC",43,0.05114294961094856,llama3:8b,1.0,1.0,0.75,0.9166666666666666,312,True
+01646500,"Potomac River, DC",44,0.04787425324320793,llama3:8b,1.0,0.8,0.75,0.85,276,True
+01646500,"Potomac River, DC",45,0.0448569692671299,llama3:8b,1.0,0.6,0.75,0.7833333333333333,308,True
+01646500,"Potomac River, DC",46,0.04405037313699722,llama3:8b,1.0,0.6,0.75,0.7833333333333333,260,True
+01646500,"Potomac River, DC",47,0.038874655961990356,llama3:8b,1.0,0.8,0.75,0.85,242,True
+01646500,"Potomac River, DC",48,0.03804539889097214,llama3:8b,1.0,1.0,0.75,0.9166666666666666,328,True
+01646500,"Potomac River, DC",49,0.037653375416994095,llama3:8b,1.0,0.6,0.75,0.7833333333333333,279,True
+01646500,"Potomac River, DC",50,0.037138182669878006,llama3:8b,1.0,1.0,0.75,0.9166666666666666,354,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",1,0.9999999403953552,llama3:8b,1.0,1.0,0.75,0.9166666666666666,294,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",2,0.9913662075996399,llama3:8b,1.0,1.0,0.75,0.9166666666666666,288,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",3,0.9713072776794434,llama3:8b,1.0,1.0,0.75,0.9166666666666666,290,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",4,0.9008224010467529,llama3:8b,1.0,1.0,0.75,0.9166666666666666,288,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",5,0.8660229444503784,llama3:8b,1.0,1.0,1.0,1.0,292,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",6,0.8449588418006897,llama3:8b,1.0,1.0,0.75,0.9166666666666666,289,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",7,0.650780975818634,llama3:8b,1.0,1.0,1.0,1.0,281,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",8,0.6354290246963501,llama3:8b,1.0,1.0,0.75,0.9166666666666666,257,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",9,0.549343466758728,llama3:8b,1.0,1.0,0.75,0.9166666666666666,302,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",10,0.5488827228546143,llama3:8b,1.0,1.0,1.0,1.0,289,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",11,0.47994789481163025,llama3:8b,1.0,1.0,1.0,1.0,298,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",12,0.4725188612937927,llama3:8b,1.0,1.0,1.0,1.0,340,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",13,0.4630012810230255,llama3:8b,1.0,0.6,0.75,0.7833333333333333,283,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",14,0.45747771859169006,llama3:8b,1.0,1.0,0.75,0.9166666666666666,298,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",15,0.45495375990867615,llama3:8b,1.0,0.8,0.75,0.85,277,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",16,0.44180211424827576,llama3:8b,1.0,1.0,0.75,0.9166666666666666,293,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",17,0.3798343539237976,llama3:8b,1.0,1.0,0.75,0.9166666666666666,294,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",18,0.36717918515205383,llama3:8b,1.0,1.0,0.75,0.9166666666666666,286,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",19,0.35715609788894653,llama3:8b,1.0,1.0,0.75,0.9166666666666666,332,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",20,0.3569205701351166,llama3:8b,1.0,1.0,0.75,0.9166666666666666,319,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",21,0.35293635725975037,llama3:8b,1.0,1.0,1.0,1.0,285,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",22,0.31741318106651306,llama3:8b,1.0,1.0,0.75,0.9166666666666666,313,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",23,0.3082670569419861,llama3:8b,1.0,0.8,0.75,0.85,279,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",24,0.304386705160141,llama3:8b,1.0,1.0,0.75,0.9166666666666666,291,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",25,0.30281689763069153,llama3:8b,1.0,1.0,0.75,0.9166666666666666,307,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",26,0.29989519715309143,llama3:8b,1.0,1.0,0.75,0.9166666666666666,314,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",27,0.29808831214904785,llama3:8b,1.0,1.0,0.75,0.9166666666666666,295,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",28,0.2762703597545624,llama3:8b,1.0,1.0,0.75,0.9166666666666666,313,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",29,0.27419567108154297,llama3:8b,1.0,1.0,0.75,0.9166666666666666,307,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",30,0.2644180357456207,llama3:8b,1.0,1.0,1.0,1.0,292,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",31,0.2452283650636673,llama3:8b,1.0,1.0,0.75,0.9166666666666666,274,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",32,0.23074570298194885,llama3:8b,1.0,1.0,0.75,0.9166666666666666,294,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",33,0.22244058549404144,llama3:8b,1.0,1.0,0.75,0.9166666666666666,241,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",34,0.19335100054740906,llama3:8b,1.0,1.0,0.75,0.9166666666666666,305,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",35,0.18296216428279877,llama3:8b,1.0,1.0,0.75,0.9166666666666666,281,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",36,0.17693059146404266,llama3:8b,1.0,1.0,0.75,0.9166666666666666,322,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",37,0.1566276252269745,llama3:8b,1.0,1.0,1.0,1.0,320,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",38,0.1560714840888977,llama3:8b,1.0,1.0,0.75,0.9166666666666666,313,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",39,0.1400834321975708,llama3:8b,1.0,1.0,0.75,0.9166666666666666,287,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",40,0.13976027071475983,llama3:8b,1.0,0.8,0.75,0.85,290,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",41,0.11639613658189774,llama3:8b,1.0,1.0,0.75,0.9166666666666666,279,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",42,0.10468318313360214,llama3:8b,1.0,1.0,0.75,0.9166666666666666,272,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",43,0.0975966602563858,llama3:8b,1.0,1.0,0.75,0.9166666666666666,284,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",44,0.09653427451848984,llama3:8b,1.0,1.0,1.0,1.0,314,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",45,0.09432123601436615,llama3:8b,1.0,1.0,0.75,0.9166666666666666,304,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",46,0.07098962366580963,llama3:8b,1.0,1.0,0.75,0.9166666666666666,291,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",47,0.0618894100189209,llama3:8b,1.0,0.8,0.75,0.85,275,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",48,0.05827011168003082,llama3:8b,1.0,1.0,0.75,0.9166666666666666,297,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",49,0.05507877096533775,llama3:8b,1.0,1.0,1.0,1.0,325,True
+03353200,"Eagle Creek at Zionsville, IN (author supplement calls White River)",50,0.05459365248680115,llama3:8b,1.0,1.0,1.0,1.0,283,True
+11447650,"Sacramento River, CA",1,1.0,llama3:8b,1.0,0.8,0.75,0.85,262,True
+11447650,"Sacramento River, CA",2,0.9821790456771851,llama3:8b,1.0,1.0,0.75,0.9166666666666666,315,True
+11447650,"Sacramento River, CA",3,0.9496302008628845,llama3:8b,1.0,1.0,0.75,0.9166666666666666,275,True
+11447650,"Sacramento River, CA",4,0.6444190144538879,llama3:8b,1.0,1.0,0.75,0.9166666666666666,289,True
+11447650,"Sacramento River, CA",5,0.3702833354473114,llama3:8b,1.0,1.0,0.75,0.9166666666666666,283,True
+11447650,"Sacramento River, CA",6,0.36953243613243103,llama3:8b,1.0,1.0,0.75,0.9166666666666666,289,True
+11447650,"Sacramento River, CA",7,0.3632180988788605,llama3:8b,1.0,1.0,0.75,0.9166666666666666,328,True
+11447650,"Sacramento River, CA",8,0.30734556913375854,llama3:8b,1.0,1.0,0.75,0.9166666666666666,285,True
+11447650,"Sacramento River, CA",9,0.2968325614929199,llama3:8b,1.0,1.0,0.75,0.9166666666666666,289,True
+11447650,"Sacramento River, CA",10,0.0755506083369255,llama3:8b,1.0,1.0,0.75,0.9166666666666666,307,True
+11447650,"Sacramento River, CA",11,0.06447235494852066,llama3:8b,1.0,1.0,0.75,0.9166666666666666,334,True
+11447650,"Sacramento River, CA",12,0.03940170630812645,llama3:8b,1.0,1.0,0.75,0.9166666666666666,304,True
+11447650,"Sacramento River, CA",13,0.028342055156826973,llama3:8b,1.0,1.0,1.0,1.0,298,True
+11447650,"Sacramento River, CA",14,0.027789240702986717,llama3:8b,1.0,1.0,0.75,0.9166666666666666,292,True
+11447650,"Sacramento River, CA",15,0.02348342165350914,llama3:8b,1.0,1.0,0.75,0.9166666666666666,304,True
+11447650,"Sacramento River, CA",16,0.022525833919644356,llama3:8b,1.0,1.0,0.75,0.9166666666666666,276,True
+11447650,"Sacramento River, CA",17,0.022427618503570557,llama3:8b,1.0,1.0,0.75,0.9166666666666666,291,True
+11447650,"Sacramento River, CA",18,0.021132610738277435,llama3:8b,1.0,1.0,0.75,0.9166666666666666,286,True
+11447650,"Sacramento River, CA",19,0.017585499212145805,llama3:8b,1.0,1.0,1.0,1.0,307,True
+11447650,"Sacramento River, CA",20,0.013134701177477837,llama3:8b,1.0,1.0,0.75,0.9166666666666666,292,True
+11447650,"Sacramento River, CA",21,0.011251202784478664,llama3:8b,1.0,1.0,1.0,1.0,316,True
+11447650,"Sacramento River, CA",22,0.006218638736754656,llama3:8b,1.0,1.0,0.75,0.9166666666666666,293,True
+11447650,"Sacramento River, CA",23,0.002644816879183054,llama3:8b,1.0,1.0,0.75,0.9166666666666666,306,True
+11447650,"Sacramento River, CA",24,0.0020665908232331276,llama3:8b,1.0,1.0,0.75,0.9166666666666666,296,True
+11447650,"Sacramento River, CA",25,0.001387738506309688,llama3:8b,1.0,1.0,0.75,0.9166666666666666,313,True
+11447650,"Sacramento River, CA",26,0.0013875681906938553,llama3:8b,1.0,1.0,0.75,0.9166666666666666,278,True
+11447650,"Sacramento River, CA",27,0.0010655290680006146,llama3:8b,1.0,1.0,0.75,0.9166666666666666,320,True
+11447650,"Sacramento River, CA",28,0.0008456752402707934,llama3:8b,1.0,1.0,1.0,1.0,303,True
+11447650,"Sacramento River, CA",29,0.0008273181156255305,llama3:8b,1.0,0.8,0.75,0.85,294,True
+11447650,"Sacramento River, CA",30,0.0008000689558684826,llama3:8b,1.0,1.0,0.75,0.9166666666666666,315,True
+11447650,"Sacramento River, CA",31,0.0007169406162574887,llama3:8b,1.0,1.0,1.0,1.0,276,True
+11447650,"Sacramento River, CA",32,0.0005379802896641195,llama3:8b,1.0,1.0,0.75,0.9166666666666666,288,True
+11447650,"Sacramento River, CA",33,0.0003290231106802821,llama3:8b,1.0,0.8,0.75,0.85,349,True
+11447650,"Sacramento River, CA",34,8.016264473553747e-05,llama3:8b,1.0,1.0,1.0,1.0,316,True
+14211010,"Clackamas River, OR",1,0.9999998807907104,llama3:8b,1.0,0.8,0.75,0.85,279,True
+14211010,"Clackamas River, OR",2,0.9929587244987488,llama3:8b,1.0,1.0,0.75,0.9166666666666666,283,True
+14211010,"Clackamas River, OR",3,0.8298561573028564,llama3:8b,1.0,1.0,0.75,0.9166666666666666,268,True
+14211010,"Clackamas River, OR",4,0.8245791792869568,llama3:8b,1.0,1.0,0.75,0.9166666666666666,294,True
+14211010,"Clackamas River, OR",5,0.15959906578063965,llama3:8b,1.0,1.0,0.75,0.9166666666666666,287,True
+14211010,"Clackamas River, OR",6,0.1575191169977188,llama3:8b,1.0,1.0,0.75,0.9166666666666666,280,True
+14211010,"Clackamas River, OR",7,0.13288691639900208,llama3:8b,1.0,1.0,1.0,1.0,320,True
+14211010,"Clackamas River, OR",8,0.12350548058748245,llama3:8b,1.0,1.0,0.75,0.9166666666666666,292,True
+14211010,"Clackamas River, OR",9,0.07467901706695557,llama3:8b,1.0,1.0,0.75,0.9166666666666666,287,True
+14211010,"Clackamas River, OR",10,0.055098868906497955,llama3:8b,1.0,0.8,0.75,0.85,284,True
+14211010,"Clackamas River, OR",11,0.05222651734948158,llama3:8b,1.0,0.8,0.75,0.85,278,True
+14211010,"Clackamas River, OR",12,0.04994932934641838,llama3:8b,1.0,1.0,0.75,0.9166666666666666,320,True
+14211010,"Clackamas River, OR",13,0.0478210486471653,llama3:8b,1.0,1.0,1.0,1.0,354,True
+14211010,"Clackamas River, OR",14,0.046615246683359146,llama3:8b,1.0,1.0,0.75,0.9166666666666666,297,True
+14211010,"Clackamas River, OR",15,0.0458005852997303,llama3:8b,1.0,1.0,0.75,0.9166666666666666,285,True
+14211010,"Clackamas River, OR",16,0.04232170060276985,llama3:8b,1.0,0.8,0.75,0.85,281,True
+14211010,"Clackamas River, OR",17,0.037900447845458984,llama3:8b,1.0,0.8,0.75,0.85,298,True
+14211010,"Clackamas River, OR",18,0.023072997108101845,llama3:8b,1.0,1.0,0.75,0.9166666666666666,326,True
+14211010,"Clackamas River, OR",19,0.020143933594226837,llama3:8b,1.0,1.0,1.0,1.0,329,True
+14211010,"Clackamas River, OR",20,0.015768911689519882,llama3:8b,1.0,1.0,0.75,0.9166666666666666,304,True

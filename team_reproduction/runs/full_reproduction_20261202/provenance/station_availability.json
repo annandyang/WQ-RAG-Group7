@@ -1,0 +1,12 @@
+{
+  "available_author_supplement_stations": [
+    "01646500",
+    "03353200",
+    "11447650",
+    "14211010"
+  ],
+  "unavailable_original_stations": [],
+  "printed_main_text_unavailable_site": "03351000",
+  "supplement_author_site": "03353200",
+  "explicit_supplement_mapping": true
+}

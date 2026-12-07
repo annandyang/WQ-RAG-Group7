@@ -1,0 +1,660 @@
+{
+  "schema_version": 1,
+  "audit_type": "read-only independent reproducibility audit; only audit outputs written",
+  "created_at_utc": "2026-12-01T18:46:07.743151+00:00",
+  "upstream_commit": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
+  "sources": {
+    "official_supplement": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\supplement_mmc1_docx.docx",
+      "sha256": "5d0b313f8634aea3a626e5d0d57f5df27e471900879436d5802507a7f8b43624",
+      "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0301479726022139-mmc1.docx",
+      "bytes": 57481
+    },
+    "main_paper": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\1-s2.0-S0301479726022139-main.pdf",
+      "sha256": "20702e0d873884c484ac8cfd76651a469c769e904d60ad527f46ae22afef4bf0",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.130753",
+      "bytes": 10164160
+    },
+    "upstream_archive": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\upstream-master.zip",
+      "sha256": "3d2cb26d3c787bf2ba09c7d31add62ef1b3eaa59ea80a4f4a98b86267b1799dd",
+      "url": "https://github.com/gulzara3/WQ-RAG/tree/a844eeac24de096ee065ec682b517ebb1e2cd82d",
+      "bytes": 2534849
+    },
+    "config": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\source\\WQ-RAG-master\\wqrag\\config.py",
+      "sha256": "8f35060de05ffd03f64343826e19331826785ca8956238c9354d1e569d8d9bca",
+      "url": "https://github.com/gulzara3/WQ-RAG/blob/a844eeac24de096ee065ec682b517ebb1e2cd82d/wqrag/config.py",
+      "bytes": 8327
+    },
+    "preprocessing": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\source\\WQ-RAG-master\\wqrag\\preprocessing.py",
+      "sha256": "5088e7ed85379e18f0d6d0134515795b83c7a847a1d09b66b083cf937bb2b707",
+      "url": "https://github.com/gulzara3/WQ-RAG/blob/a844eeac24de096ee065ec682b517ebb1e2cd82d/wqrag/preprocessing.py",
+      "bytes": 10111
+    },
+    "current_processed_clackamas": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\processed\\station_14211010.npz",
+      "sha256": "aacb202f6abc1ec553ffbe5ad4ff03e91babdda282a947a0eea02233b76317ee",
+      "url": null,
+      "bytes": 766938
+    },
+    "current_full_data_audit": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\logs\\full_data_audit.json",
+      "sha256": "127441b954503bcf8d3c2c1d0ef98022411a475aae007dc1853b736a2e76f343",
+      "url": null,
+      "bytes": 1455
+    },
+    "official_station_metadata": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\station_metadata_03353200.json",
+      "sha256": "5b6d97c8aee60727558015de91b11698cda7cd45b4f51940a5b3ddddcf047a40",
+      "url": "https://waterservices.usgs.gov/nwis/site/?format=rdb&sites=03353200",
+      "bytes": 488
+    },
+    "official_station_raw_response": {
+      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\station_metadata_response.txt",
+      "sha256": "e4bd5b5a21a7205dfca280b760ea0a15a7ee6a231ea625c03819c3556c4984f7",
+      "url": "https://waterservices.usgs.gov/nwis/site/?format=rdb&sites=01646500,03351000,03353200,11447650",
+      "bytes": 1604
+    }
+  },
+  "xml_inspection": {
+    "top_level_paragraphs": 398,
+    "tables": 13,
+    "method": "Direct OOXML table cells, paragraphs and relationships; all XML text parts searched. No page numbers inferred from DOCX without rendering.",
+    "captured_tables": [
+      {
+        "table_id": "S5",
+        "xml_table_1based": 5,
+        "caption": "Table S5. White River, IN-Severity: 0.780",
+        "caption_paragraph_1based": 114,
+        "body_block_0based": 118,
+        "rows": [
+          [
+            "Parameter",
+            "Value",
+            "Z-score"
+          ],
+          [
+            "Temperature_C",
+            "21.500",
+            "+1.05"
+          ],
+          [
+            "Conductivity_uScm",
+            "1060.000",
+            "+1.63"
+          ],
+          [
+            "DO_mgL",
+            "32.897",
+            "+8.29 "
+          ],
+          [
+            "pH",
+            "8.600",
+            "+2.79 "
+          ],
+          [
+            "Turbidity_FNU",
+            "2.100",
+            "-0.37"
+          ]
+        ],
+        "xpath": "/w:document/w:body/w:tbl[5]"
+      },
+      {
+        "table_id": "S7",
+        "xml_table_1based": 7,
+        "caption": "Table S7. Clackamas River, OR-Severity: 1.000",
+        "caption_paragraph_1based": 163,
+        "body_block_0based": 169,
+        "rows": [
+          [
+            "Parameter",
+            "Value",
+            "Z-score"
+          ],
+          [
+            "Temperature_C",
+            "29.33",
+            "+4.11 "
+          ],
+          [
+            "Conductivity_uScm",
+            "68.000",
+            "+1.11"
+          ],
+          [
+            "DO_mgL",
+            "9.400",
+            "-1.12"
+          ],
+          [
+            "pH",
+            "8.400",
+            "+2.05 "
+          ],
+          [
+            "Turbidity_FNU",
+            "0.500",
+            "-0.47"
+          ]
+        ],
+        "xpath": "/w:document/w:body/w:tbl[7]"
+      },
+      {
+        "table_id": "S8",
+        "xml_table_1based": 8,
+        "caption": "Table S8. Clackamas River, OR-Severity: 0.715",
+        "caption_paragraph_1based": 182,
+        "body_block_0based": 189,
+        "rows": [
+          [
+            "Parameter",
+            "Value",
+            "Z-score"
+          ],
+          [
+            "Temperature_C",
+            "25.773",
+            "+4.27 "
+          ],
+          [
+            "Conductivity_uScm",
+            "65.000",
+            "+0.84"
+          ],
+          [
+            "DO_mgL",
+            "8.800",
+            "-1.51"
+          ],
+          [
+            "pH",
+            "8.300",
+            "+1.80"
+          ],
+          [
+            "Turbidity_FNU",
+            "1.300",
+            "-0.30"
+          ]
+        ],
+        "xpath": "/w:document/w:body/w:tbl[8]"
+      },
+      {
+        "table_id": "S13",
+        "xml_table_1based": 13,
+        "caption": "Table S13. Summary of USGS monitoring station data characteristics. Conductance range reported in µS/cm.",
+        "caption_paragraph_1based": 391,
+        "body_block_0based": 403,
+        "rows": [
+          [
+            "Station",
+            "Region",
+            "Raw Rows",
+            "Clean Rows",
+            "Params",
+            "Cond. Range",
+            "Period"
+          ],
+          [
+            "Potomac River, DC",
+            "East Coast",
+            "139,523",
+            "134,391",
+            "5",
+            "200–600",
+            "2021–2024"
+          ],
+          [
+            "White River, IN",
+            "Midwest",
+            "139,584",
+            "114,702",
+            "5",
+            "400–1,200",
+            "2021–2024"
+          ],
+          [
+            "Clackamas River, OR",
+            "Pacific NW",
+            "139,851",
+            "~135,000",
+            "5",
+            "30–65",
+            "2021–2024"
+          ],
+          [
+            "Sacramento River, CA",
+            "West Coast",
+            "140,240",
+            "~138,000",
+            "5",
+            "100–300",
+            "2021–2024"
+          ]
+        ],
+        "xpath": "/w:document/w:body/w:tbl[13]"
+      }
+    ]
+  },
+  "source_integrity": {
+    "config_equals_archive": true,
+    "preprocessing_equals_archive": true
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "strength": "strong_direct_identity_discrepancy",
+      "topic": "White station ID and official name",
+      "evidence": {
+        "supplement_section": {
+          "paragraph_1based": 94,
+          "body_block_0based": 96,
+          "text": "S1.2. White River, IN (USGS-03353200)",
+          "xpath": "/w:document/w:body/w:p[94]"
+        },
+        "main_paper_locator": "p3 Table1 and p16 Data availability: 03351000",
+        "official_metadata": {
+          "station_id": "03353200",
+          "official_name": "EAGLE CREEK AT ZIONSVILLE, IN",
+          "lat": 39.94642217,
+          "lon": -86.260249,
+          "datum": "NAD83",
+          "source_url": "https://waterservices.usgs.gov/nwis/site/?format=rdb&sites=03353200",
+          "raw_evidence": "audit_evidence/station_metadata_response.txt",
+          "author_label": "White River, IN",
+          "author_evidence": "audit_evidence/supplement_mmc1_docx.docx S1.2",
+          "printed_main_text_id": "03351000",
+          "mapping_is_explicit": true
+        }
+      },
+      "conclusion": "The supplement explicitly uses 03353200 under the White label, whereas the main paper uses 03351000. The official 03353200 site is EAGLE CREEK AT ZIONSVILLE, IN; this is not a synonym for White River near Nora.",
+      "reproduction_impact": "Use the actual USGS ID and explicit author-label mapping. The supplement justifies testing 03353200 as a supplement-based reproduction choice, not relabeling Eagle Creek as the same physical White River site. It does not resolve the Clackamas mismatch."
+    },
+    {
+      "id": "F2",
+      "strength": "strong_conditional_pipeline_incompatibility",
+      "topic": "Table S5 DO value exceeds stated cleaning bound",
+      "evidence": {
+        "table": "S5",
+        "caption": "Table S5. White River, IN-Severity: 0.780",
+        "row_label": "DO_mgL",
+        "header": [
+          "Parameter",
+          "Value",
+          "Z-score"
+        ],
+        "row_1based_including_header": 4,
+        "value": "32.897",
+        "z_score": "+8.29",
+        "value_xpath": "/w:document/w:body/w:tbl[5]/w:tr[4]/w:tc[2]",
+        "main_paper_locator": "p3 Section2.3: remove DO outside0..25 mg/L",
+        "code_bound": "config.py PHYSICAL_BOUNDS[DO_mgL]=(0.0,25.0)",
+        "code_action": "clean_series sets values above hi to NaN; ffill/dropna occurs before standardisation/windowing"
+      },
+      "conclusion": "A retained downstream physical DO value of32.897 cannot result from the stated0..25 cleaning rule, if the example is the post-cleaning pipeline input.",
+      "limits": [
+        "This is not a claim that natural DO above25 is universally physically impossible.",
+        "The table may show a pre-cleaning reading, different pipeline/data version, different measurement context or a transcription error; these alternatives are not specified or resolved by the supplied material."
+      ]
+    },
+    {
+      "id": "F3",
+      "strength": "strong_conditional_algebraic_inconsistency",
+      "topic": "Clackamas temperature and z-score order",
+      "evidence": {
+        "table_S7": {
+          "caption": "Table S7. Clackamas River, OR-Severity: 1.000",
+          "row_label": "Temperature_C",
+          "row_1based_including_header": 2,
+          "value": "29.33",
+          "z_score": "+4.11",
+          "value_xpath": "/w:document/w:body/w:tbl[7]/w:tr[2]/w:tc[2]"
+        },
+        "table_S8": {
+          "caption": "Table S8. Clackamas River, OR-Severity: 0.715",
+          "row_label": "Temperature_C",
+          "row_1based_including_header": 2,
+          "value": "25.773",
+          "z_score": "+4.27",
+          "value_xpath": "/w:document/w:body/w:tbl[8]/w:tr[2]/w:tc[2]"
+        },
+        "definition": "Supplement S1 paragraph27: deviation from training-period mean in standard deviations; main p3 and code use fixed per-station training statistics",
+        "algebra": {
+          "formula": "z=(x-mu)/sigma; sigma>0 implies x7>x8 => z7>z8",
+          "x_difference": 3.5569999999999986,
+          "z_difference": -0.15999999999999925,
+          "implied_sigma_from_two_pairs": -22.231250000000095,
+          "rounding_cannot_reverse_orders": true
+        }
+      },
+      "conclusion": "The two printed pairs cannot both use one fixed positive station/parameter standard deviation with one mean.",
+      "limits": [
+        "Different event windows alone do not remove monotonicity under fixed station statistics.",
+        "Different training partitions/statistic versions, mislabeled value/z fields, sensor contexts or transcription/rounding conventions beyond those printed could be explanations, but are not documented.",
+        "The negative implied sigma is a contradiction check, not a replacement statistic or a value to put into the pipeline."
+      ]
+    },
+    {
+      "id": "F4",
+      "strength": "strong_observed_reproduction_gap",
+      "topic": "Deterministic test-label distribution differs",
+      "evidence": {
+        "current_stats": {
+          "station_id": "14211010",
+          "raw_rows": 139851,
+          "clean_rows": 139793,
+          "feature_order": [
+            "Temperature_C",
+            "Conductivity_uScm",
+            "DO_mgL",
+            "pH",
+            "Turbidity_FNU"
+          ],
+          "training_mean": [
+            11.764784630320214,
+            56.031189004138774,
+            11.048120177814363,
+            7.575772316183907,
+            2.5694987481477045
+          ],
+          "training_std": [
+            5.963872368064633,
+            11.241141402875407,
+            1.5776967036894471,
+            0.39706605009057505,
+            5.056201267008873
+          ],
+          "windows": {
+            "train": 4074,
+            "val": 870,
+            "test": 870
+          },
+          "positive_windows": {
+            "train": 371,
+            "val": 158,
+            "test": 27
+          },
+          "independent_3sigma_relabel_equals_saved_labels": true,
+          "test_first_local_wall_clock": "2024-05-26T21:00:00.000000000",
+          "test_last_local_wall_clock": "2024-12-31T23:45:00.000000000",
+          "time_note": "Naive datetime values are local wall-clock, not proven UTC; source downloader retains raw tz_cd separately."
+        },
+        "paper_table3_locator": "main paper p7 Table3: every Clackamas model TP+FN=479",
+        "author_reference_csv_member": "WQ-RAG-master/paper_results/table3_detection_performance.csv",
+        "author_reference_csv_sha256": "0fe5b4fb4711341d512a12b7c90fb47797b9fcaa55a362ad2ffe05f42aec6e7c",
+        "paper_reference_rows": [
+          {
+            "Station": "Clackamas River, OR",
+            "station_id": "14211010",
+            "Model": "PatchTST",
+            "Precision": "0.629",
+            "Recall": "1.000",
+            "F1": "0.773",
+            "CSI": "0.629",
+            "TP": "479",
+            "FP": "282",
+            "FN": "0",
+            "TN": "113",
+            "AUC": "0.892"
+          },
+          {
+            "Station": "Clackamas River, OR",
+            "station_id": "14211010",
+            "Model": "LSTM-AE",
+            "Precision": "0.672",
+            "Recall": "0.985",
+            "F1": "0.799",
+            "CSI": "0.666",
+            "TP": "472",
+            "FP": "230",
+            "FN": "7",
+            "TN": "165",
+            "AUC": "0.953"
+          },
+          {
+            "Station": "Clackamas River, OR",
+            "station_id": "14211010",
+            "Model": "IF",
+            "Precision": "0.767",
+            "Recall": "0.701",
+            "F1": "0.733",
+            "CSI": "0.578",
+            "TP": "336",
+            "FP": "102",
+            "FN": "143",
+            "TN": "293",
+            "AUC": ""
+          },
+          {
+            "Station": "Clackamas River, OR",
+            "station_id": "14211010",
+            "Model": "OC-SVM",
+            "Precision": "0.653",
+            "Recall": "0.919",
+            "F1": "0.763",
+            "CSI": "0.617",
+            "TP": "440",
+            "FP": "234",
+            "FN": "39",
+            "TN": "161",
+            "AUC": ""
+          }
+        ],
+        "published_reference_positive_rate": 0.5480549199084668,
+        "current_positive_rate": 0.03103448275862069,
+        "supplement_table_S13": {
+          "table_id": "S13",
+          "xml_table_1based": 13,
+          "caption": "Table S13. Summary of USGS monitoring station data characteristics. Conductance range reported in µS/cm.",
+          "caption_paragraph_1based": 391,
+          "body_block_0based": 403,
+          "rows": [
+            [
+              "Station",
+              "Region",
+              "Raw Rows",
+              "Clean Rows",
+              "Params",
+              "Cond. Range",
+              "Period"
+            ],
+            [
+              "Potomac River, DC",
+              "East Coast",
+              "139,523",
+              "134,391",
+              "5",
+              "200–600",
+              "2021–2024"
+            ],
+            [
+              "White River, IN",
+              "Midwest",
+              "139,584",
+              "114,702",
+              "5",
+              "400–1,200",
+              "2021–2024"
+            ],
+            [
+              "Clackamas River, OR",
+              "Pacific NW",
+              "139,851",
+              "~135,000",
+              "5",
+              "30–65",
+              "2021–2024"
+            ],
+            [
+              "Sacramento River, CA",
+              "West Coast",
+              "140,240",
+              "~138,000",
+              "5",
+              "100–300",
+              "2021–2024"
+            ]
+          ],
+          "xpath": "/w:document/w:body/w:tbl[13]"
+        }
+      },
+      "conclusion": "The current input and unchanged label code deterministically produce27 positive test windows, whereas the published reference requires479. More epochs or different detector thresholds cannot change these fixed evaluation labels.",
+      "limits": [
+        "Raw row139851 matches the paper/S13, but cleaned rows and sample identities do not all match: current139793 vs supplement approximately135000, current870 test windows vs reference874.",
+        "Equal raw-row count does not prove equal historical values, missingness, sensor-series choice, split boundaries or training statistics.",
+        "The material inspected does not identify the unique historical cause; current USGS data revision, undocumented preprocessing/statistic differences or table transcription remain possible, not demonstrated explanations."
+      ]
+    },
+    {
+      "id": "F5",
+      "strength": "strong_missing_artifacts_in_inspected_scope",
+      "topic": "Supplement does not supply alignment artifacts",
+      "evidence": {
+        "described_training_statistics_only": {
+          "paragraph_1based": 27,
+          "body_block_0based": 26,
+          "text": "For each station, three representative anomalies are presented, spanning high, medium, and moderate severity. Each example includes the measured parameter values, z-scores (deviation from training-period mean in standard deviations), and the complete LLM-generated diagnosis produced by Llama-3-8B with RAG. ",
+          "xpath": "/w:document/w:body/w:p[27]"
+        },
+        "S4_file_statements": [
+          {
+            "paragraph_1based": 393,
+            "body_block_0based": 405,
+            "text": "The following data files are available on GitHub: https://github.com/gulzara3/WQ-RAG and released as open source.",
+            "xpath": "/w:document/w:body/w:p[393]"
+          },
+          {
+            "paragraph_1based": 394,
+            "body_block_0based": 406,
+            "text": "anomaly_detection_results_{station_id}.csv — Anomaly detection metrics (Precision, Recall, F1, CSI, AUC-ROC, confusion matrix values) for all four models per station.",
+            "xpath": "/w:document/w:body/w:p[394]"
+          },
+          {
+            "paragraph_1based": 395,
+            "body_block_0based": 407,
+            "text": "explanation_eval_{station_id}.csv — Per-anomaly explanation quality scores (completeness, regulatory accuracy, actionability, overall quality) for all 50 anomalies per station.",
+            "xpath": "/w:document/w:body/w:p[395]"
+          },
+          {
+            "paragraph_1based": 396,
+            "body_block_0based": 408,
+            "text": "ablation_study_14211010.csv — Ablation study results for four pipeline configurations on the Clackamas River station.",
+            "xpath": "/w:document/w:body/w:p[396]"
+          },
+          {
+            "paragraph_1based": 397,
+            "body_block_0based": 409,
+            "text": "llm_eval_{llama3|mistral}.csv — Evaluation scores for the multi-LLM comparison.",
+            "xpath": "/w:document/w:body/w:p[397]"
+          }
+        ],
+        "external_relationship_targets": [
+          "https://orcid.org/0000-0002-8169-0386",
+          "https://github.com/gulzara3/WQ-RAG",
+          "https://www.scopus.com/authid/detail.uri?authorId=57213347289",
+          "https://orcid.org/0000-0003-1249-6210",
+          "mailto:engr.ihsan.dir@gmail.com",
+          "mailto:ihsanullah@sharjah.ac.ae",
+          "https://github.com/gulzara3/WQ-RAG"
+        ],
+        "embedded_objects": [],
+        "legacy_filename_patterns": {
+          "anomaly_detection_results_*.csv": [],
+          "explanation_eval_*.csv": [],
+          "ablation_study_14211010.csv": [],
+          "llm_eval_*.csv": []
+        },
+        "csv_files_in_author_archive": [
+          "WQ-RAG-master/paper_results/table1_stations.csv",
+          "WQ-RAG-master/paper_results/table3_detection_performance.csv",
+          "WQ-RAG-master/paper_results/table4_explanation_quality.csv",
+          "WQ-RAG-master/paper_results/table5_ablation.csv",
+          "WQ-RAG-master/paper_results/table6_llm_comparison.csv",
+          "WQ-RAG-master/paper_results/table7_extreme_events.csv"
+        ],
+        "checkpoint_npz_files_in_author_archive": []
+      },
+      "conclusion": "The supplement supplies representative explanations and file-name claims, but no numeric training mean/std vectors, exact split row indices/timestamps, event timestamps/IDs, historical score/label arrays, checkpoint files or detector reconstruction-error thresholds sufficient to reconstruct the original runs. Named S4 CSV files are not present under those names in the pinned archive; aggregate paper_results tables are present.",
+      "limits": [
+        "This is an absence statement limited to this official DOCX and the fixed local author archive, not proof that no files exist elsewhere or ever existed.",
+        "Numbers described as thresholds inside LLM regulatory prose are not detector MSE decision thresholds.",
+        "Severity scores alone cannot identify theta, reconstruction-error arrays or the exact selected events."
+      ]
+    }
+  ],
+  "search_results": {
+    "training_mean_or_std_description": {
+      "pattern": "(?i)training.{0,30}mean|standard deviation",
+      "hits": [
+        {
+          "part": "word/document.xml",
+          "text": "For each station, three representative anomalies are presented, spanning high, medium, and moderate severity. Each example includes the measured parameter values, z-scores (deviation from training-period mean in standard deviations), and the complete LLM-generated diagnosis produced by Llama-3-8B with RAG. "
+        }
+      ]
+    },
+    "split_or_validation": {
+      "pattern": "(?i)\\bsplit\\b|\\bvalidation\\b|70/15|70%",
+      "hits": []
+    },
+    "checkpoint_or_preprocessed_file": {
+      "pattern": "(?i)checkpoint|weights|\\.pth|\\.ckpt|\\.pt\\b|\\.npz",
+      "hits": []
+    },
+    "csv_names": {
+      "pattern": "(?i)\\.csv",
+      "hits": [
+        {
+          "part": "word/document.xml",
+          "text": "anomaly_detection_results_{station_id}.csv — Anomaly detection metrics (Precision, Recall, F1, CSI, AUC-ROC, confusion matrix values) for all four models per station."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "explanation_eval_{station_id}.csv — Per-anomaly explanation quality scores (completeness, regulatory accuracy, actionability, overall quality) for all 50 anomalies per station."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "ablation_study_14211010.csv — Ablation study results for four pipeline configurations on the Clackamas River station."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "llm_eval_{llama3|mistral}.csv — Evaluation scores for the multi-LLM comparison."
+        }
+      ]
+    },
+    "detector_error_or_threshold_context": {
+      "pattern": "(?i)reconstruction error|\\bMSE\\b|threshold",
+      "hits": [
+        {
+          "part": "word/document.xml",
+          "text": "The relevant regulatory context is the EPA Secondary Standard for TDS, which sets a threshold of 500 mg/L. The WHO Guideline for TDS recommends a maximum value of 1000 mg/L."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "The probable root cause of this anomaly is an industrial contamination or saltwater intrusion, likely due to the high conductivity value (2404.544 µS/cm) exceeding the typical freshwater range and approaching the threshold for possible contamination indicators (> 25% above seasonal baseline)."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "I rate the severity as HIGH. The turbidity value (381 FNU) exceeds the EPA NPDWR Treatment Technique threshold of 4 NTU/FNU and is above the WHO guideline range of ≤ 1 NTU."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "I rate the severity as HIGH. The turbidity value (379 FNU) exceeds the EPA NPDWR Regulation's threshold of 1 NTU/FNU for conventional filtration systems, which may compromise treatment effectiveness and pose a risk to public health."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "The severity of this anomaly is HIGH due to the high temperature exceeding the cold-water species stress threshold (> 20°C), low dissolved oxygen level falling below the maximum dissolved oxygen concentrates at 37°C (6.71 mg/L), and the pH value being above the typical freshwater range (pH 6.5 - 8.5)."
+        },
+        {
+          "part": "word/document.xml",
+          "text": "MEDIUM. The high temperature reading exceeds the cold-water species stress threshold of > 20°C (Document 4), which could potentially impact aquatic life. However, it is below the Warm-water limit of typically <= 32°C, indicating a moderate severity level."
+        }
+      ]
+    }
+  },
+  "overall_assessment": "The official supplement clarifies the alternate White/Eagle Creek USGS ID, but does not resolve the numerical preprocessing/normalisation and test-label mismatches. Preserve the unchanged pipeline and report gaps; do not retune to recover published numbers. No fraud, fabricated data or causal misconduct conclusion is supported by this audit."
+}

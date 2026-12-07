@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-01T19:29:39.932727+00:00",
+  "scope": "Read-only inspection of existing original-preprocessing test timestamps and selected real anomaly windows; no data/model/KB writes",
+  "source_commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
+  "criterion": {
+    "expected_sampling_seconds": 900,
+    "samples_per_window": 96,
+    "adjacent_intervals_per_window": 95,
+    "ordinary_first_to_last_span_hours": 23.75,
+    "window_start_stride_samples": 24,
+    "affected_window_definition": "Any of its 95 adjacent stored test_index intervals differs from 900 seconds",
+    "timestamp_interpretation": "Original stored NPZ representation only. Original USGS wall-time/time-zone limitation is unchanged; no timezone correction was applied."
+  },
+  "original_source_behavior": {
+    "clean_series": "asfreq(15min), ffill(limit=4), dropna(any)",
+    "windowing": "make_windows groups surviving array positions; no per-window timestamp-continuity test",
+    "source_files": [
+      {
+        "path": "wqrag/preprocessing.py",
+        "clean_series_line": 128,
+        "make_windows_line": 163,
+        "prepare_station_line": 190
+      }
+    ]
+  },
+  "stations": [
+    {
+      "station_id": "01646500",
+      "test_window_count": 838,
+      "test_timestamp_count": 20195,
+      "non_15_minute_adjacent_intervals": 4,
+      "forward_intervals_longer_than_15_minutes": 4,
+      "nonpositive_intervals": 0,
+      "windows_crossing_non_15_minute_interval": 16,
+      "maximum_actual_window_span_hours": 26.5,
+      "longest_window_index": 8,
+      "longest_window_start": "2024-06-06T11:15:00.000000000",
+      "longest_window_end": "2024-06-07T13:45:00.000000000",
+      "flagged_PatchTST_test_windows": 110,
+      "selected_explanation_windows": 50,
+      "selected_explanation_windows_crossing_non_15_minute_interval": 0,
+      "selected_window_indices_crossing_gap": [],
+      "maximum_selected_explanation_window_span_hours": 23.75,
+      "input_hashes": [
+        {
+          "path": "data\\processed\\station_01646500.npz",
+          "bytes": 939341,
+          "sha256": "6037066cab6338bc15937950a9b02d2aa77e5f13233f6afc9334fb04426ada49"
+        },
+        {
+          "path": "results\\scores_01646500.npz",
+          "bytes": 43122,
+          "sha256": "0969c029922eda363cdc67dec472b6f22228a3d3013e2badf38e83cfd55fd3dc"
+        },
+        {
+          "path": "results\\detection_01646500.json",
+          "bytes": 17951,
+          "sha256": "74cdf749b4fc1b50e10ec49d99bb4e6ab4cb5d6a23969edc94e1c02fb5f5f876"
+        }
+      ]
+    },
+    {
+      "station_id": "03353200",
+      "test_window_count": 493,
+      "test_timestamp_count": 11916,
+      "non_15_minute_adjacent_intervals": 11,
+      "forward_intervals_longer_than_15_minutes": 11,
+      "nonpositive_intervals": 0,
+      "windows_crossing_non_15_minute_interval": 37,
+      "maximum_actual_window_span_hours": 833.5,
+      "longest_window_index": 358,
+      "longest_window_start": "2023-05-11T20:30:00.000000000",
+      "longest_window_end": "2023-06-15T14:00:00.000000000",
+      "flagged_PatchTST_test_windows": 85,
+      "selected_explanation_windows": 50,
+      "selected_explanation_windows_crossing_non_15_minute_interval": 8,
+      "selected_window_indices_crossing_gap": [
+        380,
+        379,
+        377,
+        378,
+        360,
+        361,
+        359,
+        358
+      ],
+      "maximum_selected_explanation_window_span_hours": 833.5,
+      "input_hashes": [
+        {
+          "path": "data\\processed\\station_03353200.npz",
+          "bytes": 699331,
+          "sha256": "c1d239f7dbde09d440eed620c5049d44c431b96bcce287de2ec0cd67df47ca24"
+        },
+        {
+          "path": "results\\scores_03353200.npz",
+          "bytes": 26483,
+          "sha256": "6659fafc601c3850abfafc3bfd9598e544c037b09e49f5370f5277dafc8ecf41"
+        },
+        {
+          "path": "results\\detection_03353200.json",
+          "bytes": 14357,
+          "sha256": "ee921e213788a1a85d242a324e50c8306dcf669c02ec46462840346275d9ad39"
+        }
+      ]
+    },
+    {
+      "station_id": "11447650",
+      "test_window_count": 862,
+      "test_timestamp_count": 20774,
+      "non_15_minute_adjacent_intervals": 1,
+      "forward_intervals_longer_than_15_minutes": 1,
+      "nonpositive_intervals": 0,
+      "windows_crossing_non_15_minute_interval": 4,
+      "maximum_actual_window_span_hours": 24.0,
+      "longest_window_index": 644,
+      "longest_window_start": "2024-11-06T14:15:00.000000000",
+      "longest_window_end": "2024-11-07T14:15:00.000000000",
+      "flagged_PatchTST_test_windows": 34,
+      "selected_explanation_windows": 34,
+      "selected_explanation_windows_crossing_non_15_minute_interval": 0,
+      "selected_window_indices_crossing_gap": [],
+      "maximum_selected_explanation_window_span_hours": 23.75,
+      "input_hashes": [
+        {
+          "path": "data\\processed\\station_11447650.npz",
+          "bytes": 783774,
+          "sha256": "af326a1c845f9ecd284f2a8a3dec08c203a4ad1b215fc36cfe182951cf47eb24"
+        },
+        {
+          "path": "results\\scores_11447650.npz",
+          "bytes": 43842,
+          "sha256": "497e2055813e66f4ac1e5031a2cb6baa663e4c3a581238933253953f891cd4f8"
+        },
+        {
+          "path": "results\\detection_11447650.json",
+          "bytes": 14356,
+          "sha256": "6aa92e330d603f5a306fd9acfa33991c02597dac614cd75b82f7dcfc1a8aa348"
+        }
+      ]
+    },
+    {
+      "station_id": "14211010",
+      "test_window_count": 870,
+      "test_timestamp_count": 20970,
+      "non_15_minute_adjacent_intervals": 19,
+      "forward_intervals_longer_than_15_minutes": 19,
+      "nonpositive_intervals": 0,
+      "windows_crossing_non_15_minute_interval": 25,
+      "maximum_actual_window_span_hours": 27.75,
+      "longest_window_index": 780,
+      "longest_window_start": "2024-12-08T05:45:00.000000000",
+      "longest_window_end": "2024-12-09T09:30:00.000000000",
+      "flagged_PatchTST_test_windows": 20,
+      "selected_explanation_windows": 20,
+      "selected_explanation_windows_crossing_non_15_minute_interval": 4,
+      "selected_window_indices_crossing_gap": [
+        13,
+        11,
+        14,
+        12
+      ],
+      "maximum_selected_explanation_window_span_hours": 27.0,
+      "input_hashes": [
+        {
+          "path": "data\\processed\\station_14211010.npz",
+          "bytes": 766938,
+          "sha256": "aacb202f6abc1ec553ffbe5ad4ff03e91babdda282a947a0eea02233b76317ee"
+        },
+        {
+          "path": "results\\scores_14211010.npz",
+          "bytes": 44135,
+          "sha256": "8ed5b2f5b5a04a097b5bf6222b05e170a37546a2aacea02f2d178861f7f4e099"
+        },
+        {
+          "path": "results\\detection_14211010.json",
+          "bytes": 16666,
+          "sha256": "c1b14f8158e4a777db651079dc2758db2ffe6ae56fa27813a211d38cbb8c1719"
+        }
+      ]
+    }
+  ],
+  "conclusion": "Some source-defined 96-sample windows bridge excluded time intervals; nominal 24-hour wording does not imply contiguous 24-hour coverage. This is preserved original behavior, not a wrapper parameter change.",
+  "limitations": [
+    "NPZ serialization preserves the original timestamp representation; actual civil/UTC time correctness is a separate unresolved upstream limitation.",
+    "This audit does not alter window formation, labels, detector thresholds, trained artifacts, anomaly selection, or the frozen knowledge base."
+  ],
+  "probe_command": [
+    "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import hashlib,json,pathlib,numpy as np\nroot=pathlib.Path(r'D:/YXD/研究生/研一上/hrb/reproduction')\nrun=root/'runs/full_reproduction_20261202'\nrecords=[]\nfor sid in ('01646500','03353200','11447650','14211010'):\n    pp=run/'data/processed'/f'station_{sid}.npz'\n    sp=run/'results'/f'scores_{sid}.npz'\n    dp=run/'results'/f'detection_{sid}.json'\n    with np.load(pp,allow_pickle=False) as z:\n        times=z['test_index'].astype('datetime64[ns]')\n        window_count=len(z['test'])\n    differences=np.diff(times).astype('timedelta64[s]').astype(np.int64)\n    starts=24*np.arange(window_count)\n    spans=(times[starts+95]-times[starts]).astype('timedelta64[s]').astype(np.int64)\n    affected=np.array([np.any(differences[i:i+95]!=900) for i in starts])\n    det=json.loads(dp.read_text(encoding='utf8'))\n    with np.load(sp,allow_pickle=False) as z:\n        scores=z['PatchTST_test'].copy()\n    flags=np.flatnonzero(scores>det['models']['PatchTST']['threshold'])\n    selected=flags[np.argsort(scores[flags])[::-1]][:50]\n    longest=int(np.argmax(spans))\n    records.append({\n        'station_id':sid,'test_window_count':window_count,'test_timestamp_count':len(times),\n        'non_15_minute_adjacent_intervals':int(np.count_nonzero(differences!=900)),\n        'forward_intervals_longer_than_15_minutes':int(np.count_nonzero(differences>900)),\n        'nonpositive_intervals':int(np.count_nonzero(differences<=0)),\n        'windows_crossing_non_15_minute_interval':int(affected.sum()),\n        'maximum_actual_window_span_hours':float(spans.max()/3600),\n        'longest_window_index':longest,'longest_window_start':str(times[starts[longest]]),\n        'longest_window_end':str(times[starts[longest]+95]),\n        'flagged_PatchTST_test_windows':len(flags),'selected_explanation_windows':len(selected),\n        'selected_explanation_windows_crossing_non_15_minute_interval':int(affected[selected].sum()),\n        'selected_window_indices_crossing_gap':[int(x) for x in selected if affected[x]],\n        'maximum_selected_explanation_window_span_hours':float(spans[selected].max()/3600) if len(selected) else None,\n        'input_hashes':[{'path':str(p.relative_to(run)),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in (pp,sp,dp)]\n    })\n\nprint(json.dumps(records,indent=2))"
+  ],
+  "actual_execution": "CPU Python stdin script; numpy/read-only artifact access and this provenance JSON output only"
+}

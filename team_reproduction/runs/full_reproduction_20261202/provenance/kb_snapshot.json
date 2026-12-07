@@ -1,0 +1,167 @@
+{
+  "document_count": 25,
+  "inventory": {
+    "Regulatory Standards": [
+      "01_EPA_National_Primary_Drinking_Water_Regulations.pdf",
+      "02_EPA_Secondary_Drinking_Water_Standards.pdf",
+      "03_WHO_GDWQ_4th_Ed_First_Second_Addenda_2022.pdf"
+    ],
+    "Technical Guides": [
+      "04_USGS_TM_1D3_Wagner_2006.pdf",
+      "05_USGS_Parameter_Code_Reference_00010_00095_00300_00400_63680.txt",
+      "06_EPA_Drinking_Water_Standards_Health_Advisories_2018.pdf",
+      "07_EPA_Region8_Stage2_DBPR_Compliance_Monitoring_Plan_2013.pdf",
+      "08_EPA_Quality_Criteria_Water_Gold_Book_1986.pdf",
+      "09_USGS_TM1D3_Sensor_Calibration_QA_Protocols_Derived_Excerpt.pdf",
+      "Enhanced_WQ_Thresholds.txt"
+    ],
+    "Case Studies": [
+      "Bonet_2026.pdf",
+      "El-Shafeiy_2023.pdf",
+      "Hou_2013.pdf",
+      "Leigh_2019_preprint.pdf",
+      "Liao_2024.summary_proxy.txt",
+      "Liu_2020.summary_proxy.txt",
+      "Mao_2017.pdf",
+      "Perelman_2012.summary_proxy.txt",
+      "Santos-Fernandez_2024.pdf",
+      "Wang_2023.summary_proxy.txt"
+    ],
+    "Station Metadata": [
+      "regulatory_jurisdictions.txt",
+      "station_01646500_potomac.txt",
+      "station_03351000_white.txt",
+      "station_11447650_sacramento.txt",
+      "station_14211010_clackamas.txt"
+    ]
+  },
+  "files": [
+    {
+      "path": "knowledge_base\\regulations\\01_EPA_National_Primary_Drinking_Water_Regulations.pdf",
+      "bytes": 1463237,
+      "sha256": "b0a243b0bdab2ca7e99192a7202cd3918d776aff8377b4bc4bc757e0fa4eddb2"
+    },
+    {
+      "path": "knowledge_base\\regulations\\02_EPA_Secondary_Drinking_Water_Standards.pdf",
+      "bytes": 284628,
+      "sha256": "e43b8c9af25866a46b4756b23238e0aed0d97921fddf36346c4dee39342bf06b"
+    },
+    {
+      "path": "knowledge_base\\regulations\\03_WHO_GDWQ_4th_Ed_First_Second_Addenda_2022.pdf",
+      "bytes": 5321705,
+      "sha256": "a0ac96fa5eac13e4a14f9fd77ea86440eda9349e04fb58e5a86bee9c06db93d0"
+    },
+    {
+      "path": "knowledge_base\\technical_guides\\04_USGS_TM_1D3_Wagner_2006.pdf",
+      "bytes": 2651912,
+      "sha256": "416a167dcafd1596c6d30a33abd3007c83fa0b52abefa32fc8a5c5f98bc5a805"
+    },
+    {
+      "path": "knowledge_base\\technical_guides\\05_USGS_Parameter_Code_Reference_00010_00095_00300_00400_63680.txt",
+      "bytes": 2853,
+      "sha256": "187e3e74d63974c58f9ccc02ecb57737db3dc0ad048f2121a57ddbbec330fe26"
+    },
+    {
+      "path": "knowledge_base\\technical_guides\\06_EPA_Drinking_Water_Standards_Health_Advisories_2018.pdf",
+      "bytes": 795756,
+      "sha256": "e5a6fe30f3d01956f28cac4b8b5ab609e3c1ddd7d90419c2f0a7850ecf613973"
+    },
+    {
+      "path": "knowledge_base\\technical_guides\\07_EPA_Region8_Stage2_DBPR_Compliance_Monitoring_Plan_2013.pdf",
+      "bytes": 60636,
+      "sha256": "816bdc66d9245720ae58f03eca77c56e993d68e4425af1bcc5b4654de5b37b88"
+    },
+    {
+      "path": "knowledge_base\\technical_guides\\08_EPA_Quality_Criteria_Water_Gold_Book_1986.pdf",
+      "bytes": 14413983,
+      "sha256": "3e62812e9c882d848acaf5b790390ac4b183bea9cacd7128c774d3827ff54252"
+    },
+    {
+      "path": "knowledge_base\\technical_guides\\09_USGS_TM1D3_Sensor_Calibration_QA_Protocols_Derived_Excerpt.pdf",
+      "bytes": 795967,
+      "sha256": "08af892522e61adde174b00add8cdab59f7cae0044cbbdc88ff3bfbd196d2a70"
+    },
+    {
+      "path": "knowledge_base\\technical_guides\\Enhanced_WQ_Thresholds.txt",
+      "bytes": 3191,
+      "sha256": "1e343f0fecb4340273ae10d0727b458c45bdea6a17577e5537752ad5bc92d7ac"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Bonet_2026.pdf",
+      "bytes": 2235534,
+      "sha256": "d657385aab7bcb2867da6ec289f51b3d48f6bd810f7599153f91f327b991182f"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\El-Shafeiy_2023.pdf",
+      "bytes": 2040444,
+      "sha256": "4784451982789c28e32380885f44600f4f31bad2c14d1d173bfc4c0c5d32ee59"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Hou_2013.pdf",
+      "bytes": 3830345,
+      "sha256": "67a5287f5c89a137dbecae85f6a517b88aa35b3cf3075b444043c0e0180cc2c6"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Leigh_2019_preprint.pdf",
+      "bytes": 5767181,
+      "sha256": "cbb6c4795befbaf8121da63939ca8300380d14c813369ef603ec1dafbeb33657"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Liao_2024.summary_proxy.txt",
+      "bytes": 1669,
+      "sha256": "fa169dd23106f6b84f3d0781cbbb8859cdb4b436281431ccb2f45bced3da5a90"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Liu_2020.summary_proxy.txt",
+      "bytes": 1757,
+      "sha256": "1f6f3ebafff31402d0435b1c5402b6c9ba981d4db72ce30d8b76c4afea1f4043"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Mao_2017.pdf",
+      "bytes": 5421337,
+      "sha256": "f7f683214f91a293feb76ae34f45eae060325310150c2463d44616bf2b58be80"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Perelman_2012.summary_proxy.txt",
+      "bytes": 1538,
+      "sha256": "c75f6e69c502c0b2c184bb6904fe7fceb896215fa80717bef0a46fa989d87b5b"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Santos-Fernandez_2024.pdf",
+      "bytes": 5205515,
+      "sha256": "a2878d284440b0952eb66add000aa51d25e08b7c9f47d5c8b3e7620d5420e9b2"
+    },
+    {
+      "path": "knowledge_base\\case_studies\\Wang_2023.summary_proxy.txt",
+      "bytes": 1640,
+      "sha256": "13e4f17b84e10d75626119e53dd7faba4163f36b2036036f158bca20ee8d5e6e"
+    },
+    {
+      "path": "knowledge_base\\station_metadata\\regulatory_jurisdictions.txt",
+      "bytes": 719,
+      "sha256": "d546c8cfe594ece85044463375e3f348224d772cf96e93a8e690bd9b37eee497"
+    },
+    {
+      "path": "knowledge_base\\station_metadata\\station_01646500_potomac.txt",
+      "bytes": 821,
+      "sha256": "2ea8c8b275aa67fecd38201305b816edfe585a62c359802d051ae82489a74061"
+    },
+    {
+      "path": "knowledge_base\\station_metadata\\station_03351000_white.txt",
+      "bytes": 741,
+      "sha256": "a1bd4ebb4d0c50f25d40067d16e7869bf36381b7201fc5489e7e3cb95b522a77"
+    },
+    {
+      "path": "knowledge_base\\station_metadata\\station_11447650_sacramento.txt",
+      "bytes": 852,
+      "sha256": "a0e4c1e14728db9e6708dd791d05433702360bfd02aff5c5071b9ee8d1275859"
+    },
+    {
+      "path": "knowledge_base\\station_metadata\\station_14211010_clackamas.txt",
+      "bytes": 873,
+      "sha256": "eac4a395e779735ab64cca771560b7e983072cf4997df122df347ce4d1e7fbb9"
+    }
+  ],
+  "snapshot_sha256": "37c30bc6898aef4bee1bd33ef69507fb4a46e330ab7b0a66bb1cdcf86dc9836e",
+  "exact_author_original_files_verified": false
+}

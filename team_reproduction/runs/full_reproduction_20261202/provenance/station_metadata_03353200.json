@@ -1,0 +1,13 @@
+{
+  "station_id": "03353200",
+  "official_name": "EAGLE CREEK AT ZIONSVILLE, IN",
+  "lat": 39.94642217,
+  "lon": -86.260249,
+  "datum": "NAD83",
+  "source_url": "https://waterservices.usgs.gov/nwis/site/?format=rdb&sites=03353200",
+  "raw_evidence": "audit_evidence/station_metadata_response.txt",
+  "author_label": "White River, IN",
+  "author_evidence": "audit_evidence/supplement_mmc1_docx.docx S1.2",
+  "printed_main_text_id": "03351000",
+  "mapping_is_explicit": true
+}

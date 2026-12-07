@@ -1,0 +1,7 @@
+{
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "source_commit": "a844eeac24de096ee065ec682b517ebb1e2cd82d"
+}

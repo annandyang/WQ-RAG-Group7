@@ -1,0 +1,5 @@
+station_id,Model,paper_N,run_N,paper_positive_count,run_positive_count,labels_not_aligned,comparison_scope,paper_Precision,run_Precision,paper_Recall,run_Recall,paper_F1,run_F1,paper_AUC,run_AUC
+14211010,PatchTST,874,870,479,27,True,descriptive_only; ground_truth_labels_not_aligned,0.629,1.0,1.0,0.7407407407407407,0.773,0.851063829787234,0.892,0.9811959052765695
+14211010,LSTM-AE,874,870,479,27,True,descriptive_only; ground_truth_labels_not_aligned,0.672,0.5909090909090909,0.985,0.48148148148148145,0.799,0.5306122448979591,0.953,0.9294846447871359
+14211010,IF,874,870,479,27,True,descriptive_only; ground_truth_labels_not_aligned,0.767,0.6774193548387096,0.701,0.7777777777777778,0.733,0.7241379310344828,,
+14211010,OC-SVM,874,870,479,27,True,descriptive_only; ground_truth_labels_not_aligned,0.653,0.5454545454545454,0.919,0.4444444444444444,0.763,0.4897959183673469,,
