@@ -36,6 +36,10 @@ Git不是每次保存文件就自动生成一个版本。
 
 已推送的改动默认用git revert新增一条撤销提交，保留先前历史；不会默认使用强制推送或删除历史的reset方式。上述命令只是说明，之后可以由我操作。
 
+## 切分支与运行入口是两件事
+
+切换Git分支改变开发副本中的文件，但不会改变另一个D盘冻结目录。team_reproduction/replay-local-baseline.ps1默认调用冻结基线（可用WQRAG_LOCAL_BASELINE_HOME指定另一个D盘目录，但不根据分支自动切换）；未来运行改进代码必须使用当前分支的入口。详见[组员入门说明](../START_HERE.zh-CN.md)。
+
 ## 两个不同的D盘位置
 
 - Git开发副本：D:/YXD/研究生/研一上/hrb/WQ-RAG-project

@@ -2,6 +2,7 @@
 
 本分支在作者源码上添加本组复现材料，尚未实现创新模块。作者master版本保持不变，原README正文保留在下面。
 
+- **[组员第一次进入：版本、目录与运行入口](START_HERE.zh-CN.md)**
 - [小组复现入口：报告、实测表格和九张图](team_reproduction/README.md)
 - [Git分支、标签与如何找回版本](docs/VERSION_CONTROL.zh-CN.md)
 - [传感器相关内容为何不能笼统算创新](docs/SENSOR_SCOPE.zh-CN.md)
