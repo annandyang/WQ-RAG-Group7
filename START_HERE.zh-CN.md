@@ -2,7 +2,7 @@
 
 这份说明回答三件事：版本如何保留、运行时用哪份代码、组员从哪里开始。
 
-当前进度：原方法复现已归档。田同学提供的[解释可靠性改进原型](team_improvement/README.md)已收入本分支，正式数据接入、模型实验和人工标注待验证。[改进范围与评价协议](docs/superpowers/specs/2026-12-09-wqrag-reliability-scope.md)记录了待确认的研究设计。
+当前进度：原方法复现已归档。本分支已收入田同学提供的[解释可靠性改进原型](team_improvement/README.md)，并完成[冻结数据接入和本地开发集试跑](team_improvement/dev_study/README.md)。双人试标和正式效果评估仍待完成。[改进范围与评价协议](docs/superpowers/specs/2026-12-09-wqrag-reliability-scope.md)记录了待确认的研究设计。
 
 ## 1. 一个仓库保留历史，工作区一次展开一版
 

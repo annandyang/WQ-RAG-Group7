@@ -1,0 +1,221 @@
+{
+  "scope": "development engineering validation",
+  "independent_human_labels": 0,
+  "formal_test_generation_calls": 0,
+  "previously_seen_windows": [
+    {
+      "station": "01646500",
+      "window": 265,
+      "max_step_seconds": 900,
+      "development_group": "01646500-G010"
+    },
+    {
+      "station": "14211010",
+      "window": 13,
+      "max_step_seconds": 12600,
+      "development_group": null
+    },
+    {
+      "station": "14211010",
+      "window": 11,
+      "max_step_seconds": 12600,
+      "development_group": null
+    },
+    {
+      "station": "14211010",
+      "window": 14,
+      "max_step_seconds": 12600,
+      "development_group": null
+    },
+    {
+      "station": "14211010",
+      "window": 12,
+      "max_step_seconds": 12600,
+      "development_group": null
+    }
+  ],
+  "group_export_sha256": "ec9f7b2eaa8680292dcc410306555d7e09af13ac113e076d5c1245bf92a3e473",
+  "retrieval_provenance_sha256": "eaad34ec11ffb43e04f46eba629fa381910634c5dc6857cb96e47753817082cb",
+  "runs": [
+    {
+      "iteration": "v1",
+      "kind": "real",
+      "inputs": 6,
+      "model": "llama3:8b",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "policy": {
+        "version": "dev-real-2026-12-11-v1",
+        "model": "llama3:8b",
+        "ollama_url": "http://127.0.0.1:11434",
+        "temperature": 0.1,
+        "max_tokens": 2048,
+        "seed": 42,
+        "timeout_seconds": 300,
+        "value_atol": 0.0005,
+        "z_atol": 0.005,
+        "score_atol": 0.0005,
+        "dev_review_completed": false
+      },
+      "total_calls": 18,
+      "successful_calls": 18,
+      "terminations": {
+        "stop": 18
+      },
+      "median_call_seconds": 15.441,
+      "sum_call_seconds": 269.146,
+      "repair_calls": 6,
+      "status_counts": {
+        "original": {
+          "RELEASED": 6
+        },
+        "facts": {
+          "RELEASED": 6
+        },
+        "check": {
+          "NEEDS_REVIEW": 6
+        },
+        "repair": {
+          "NEEDS_REVIEW": 6
+        }
+      },
+      "initial_issue_cases": {
+        "CITATION": 1,
+        "REGULATORY_UNSUPPORTED": 1,
+        "JSON_PARSE": 5
+      },
+      "final_issue_cases": {
+        "JSON_PARSE": 6
+      },
+      "seal_sha256": "bee92cb6b6e2606c7df5c0ea6d9db12c70f11c882ef8a5f283cf84db840486d0",
+      "output_sha256": "2d835ebb0d68a44bdc38791f71301b186bed842a79b71e275e9c33d88ceeb383"
+    },
+    {
+      "iteration": "v2",
+      "kind": "real",
+      "inputs": 6,
+      "model": "llama3:8b",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "policy": {
+        "version": "dev-2026-12-11-v2",
+        "model": "llama3:8b",
+        "ollama_url": "http://127.0.0.1:11434",
+        "temperature": 0.1,
+        "max_tokens": 2048,
+        "seed": 42,
+        "timeout_seconds": 300,
+        "value_atol": 0.0005,
+        "z_atol": 0.005,
+        "score_atol": 0.0005,
+        "dev_review_completed": false,
+        "num_ctx": 8192
+      },
+      "total_calls": 18,
+      "successful_calls": 18,
+      "terminations": {
+        "stop": 18
+      },
+      "median_call_seconds": 13.801,
+      "sum_call_seconds": 240.031,
+      "repair_calls": 6,
+      "status_counts": {
+        "original": {
+          "RELEASED": 6
+        },
+        "facts": {
+          "RELEASED": 6
+        },
+        "check": {
+          "NEEDS_REVIEW": 6
+        },
+        "repair": {
+          "NEEDS_REVIEW": 6
+        }
+      },
+      "initial_issue_cases": {
+        "SCHEMA": 1,
+        "REGULATORY_UNSUPPORTED": 6,
+        "MISSING_REFS": 1,
+        "HYPOTHESIS_EVIDENCE": 1,
+        "CITATION": 5,
+        "UNQUALIFIED_CAUSE": 2
+      },
+      "final_issue_cases": {
+        "UNPARSED_KEY_PROSE": 1,
+        "UNQUALIFIED_CAUSE": 3,
+        "CITATION": 6,
+        "SCHEMA": 1,
+        "REGULATORY_UNSUPPORTED": 6,
+        "MISSING_REFS": 1,
+        "Z": 1
+      },
+      "seal_sha256": "984962055eb013fd19f68ed0f3da4debfc2bec32187f2ed1550fb871b9e2f87e",
+      "output_sha256": "408f400b8537973e5eccbf27ba2e501737675598061cd94da9bf2db16191022c"
+    },
+    {
+      "iteration": "v2",
+      "kind": "controlled",
+      "inputs": 8,
+      "model": "llama3:8b",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "policy": {
+        "version": "dev-2026-12-11-v2",
+        "model": "llama3:8b",
+        "ollama_url": "http://127.0.0.1:11434",
+        "temperature": 0.1,
+        "max_tokens": 2048,
+        "seed": 42,
+        "timeout_seconds": 300,
+        "value_atol": 0.0005,
+        "z_atol": 0.005,
+        "score_atol": 0.0005,
+        "dev_review_completed": false,
+        "num_ctx": 8192
+      },
+      "total_calls": 24,
+      "successful_calls": 24,
+      "terminations": {
+        "stop": 24
+      },
+      "median_call_seconds": 14.543,
+      "sum_call_seconds": 413.972,
+      "repair_calls": 8,
+      "status_counts": {
+        "original": {
+          "RELEASED": 8
+        },
+        "facts": {
+          "RELEASED": 8
+        },
+        "check": {
+          "NEEDS_REVIEW": 8
+        },
+        "repair": {
+          "NEEDS_REVIEW": 8
+        }
+      },
+      "initial_issue_cases": {
+        "SEVERITY_UNAVAILABLE": 8,
+        "CITATION": 7,
+        "UNQUALIFIED_CAUSE": 5,
+        "REGULATORY_UNSUPPORTED": 5,
+        "UNSUPPORTED_CERTAINTY": 2,
+        "INTERVAL": 2,
+        "SCHEMA": 2,
+        "UNPARSED_KEY_PROSE": 1
+      },
+      "final_issue_cases": {
+        "SEVERITY_UNAVAILABLE": 8,
+        "CITATION": 7,
+        "UNQUALIFIED_CAUSE": 5,
+        "REGULATORY_UNSUPPORTED": 5,
+        "SCHEMA": 2,
+        "INTERVAL": 2,
+        "PARAMETER": 1,
+        "MISSING_OBSERVATION": 1,
+        "UNPARSED_KEY_PROSE": 1
+      },
+      "seal_sha256": "984962055eb013fd19f68ed0f3da4debfc2bec32187f2ed1550fb871b9e2f87e",
+      "output_sha256": "228533f0e6c524652401a06be2328c41b7eec500c23eec1533729b395a6b1c23"
+    }
+  ]
+}

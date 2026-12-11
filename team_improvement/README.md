@@ -1,11 +1,11 @@
 # 解释可靠性改进实施包 v1.0
 
-本目录收录田同学提供的 WQ-RAG 改进原型，基于 2026 年 12 月 9 日的小组研究方案。原包的 29 个文件按原字节保留。本页介绍它如何接入团队仓库。
+本目录收录田同学提供的 WQ-RAG 改进原型，基于 2026 年 12 月 9 日的小组研究方案。原包的 29 个文件原样保留在导入提交 `80ad122`。当前分支在该提交上继续本机接入与验证。
 
 - [实施包原说明](README.zh-CN.md)覆盖数据、检索、实验、标注和分析。
 - [第一阶段操作指南](FIRST_STEPS.zh-CN.md)介绍如何从原复现导出窗口和分组。
 - [实施状态](IMPLEMENTATION_STATUS.json)和[原离线日志](TEST_LOG.txt)记录交付时的验证范围。
-- [原包文件校验表](SHA256SUMS.txt)列出 28 个成员文件的 SHA-256。收到的整个 ZIP 的 SHA-256 为 `018247b0db9fe338b66ddf752aaf4a08347b4dbd72aa6e0bc6102e1c4c2064e2`。
+- [原包文件校验表](SHA256SUMS.txt)对应导入提交，列出 28 个成员文件的 SHA-256。收到的整个 ZIP 的 SHA-256 为 `018247b0db9fe338b66ddf752aaf4a08347b4dbd72aa6e0bc6102e1c4c2064e2`。
 
 ## 从哪个目录运行
 
@@ -30,4 +30,4 @@ python -m unittest discover -s tests -v
 
 真实流程需要原复现环境、已有数据和索引，以及本地 Ollama 模型。原说明里的路径是示例。原复现电脑上的有效 Chroma 索引是 `D:\WQRAG_Runtime\chroma\2fad2c1fadda1a76`，证据输出路径宜使用 D 盘纯英文目录，以便工作副本能正常打开。冻结运行目录中同名的 `chroma_db` 曾创建失败，即使有 SQLite 文件也不应拿来运行。详情见[冻结复现报告](../team_reproduction/runs/full_reproduction_20261202/FINAL_REPRODUCTION_REPORT.zh-CN.md)。
 
-当前交付包含离线代码、测试和合成演示。真实分组导出、Llama 推理、人工标注和效果对照仍待本机验证。
+[开发集接入和试跑说明](dev_study/README.md)记录实际分组、本地 Llama 试跑、正式实验的准备状态及两位组员的试标入口。

@@ -51,6 +51,38 @@ def spec(typ,**kw):
          expected_A="independent fixture expectation",expected_B="independent fixture expectation",
          expected_relation="test relation",oracle_basis="manual test fixture",reviewer="test fixture",**kw)
 class WorkflowTests(unittest.TestCase):
+    def test_development_real_only_with_explicit_empty_spec(self):
+        from wqverify.protocol import build_split_pairs
+        self.assertEqual(build_split_pairs([], [], "dev", real_only=True), ([], []))
+        with self.assertRaisesRegex(ValueError, "development"):
+            build_split_pairs([], [], "test", real_only=True)
+        with self.assertRaisesRegex(ValueError, "empty"):
+            build_split_pairs([], [{"split": "dev"}], "dev", real_only=True)
+        with self.assertRaisesRegex(ValueError, "count"):
+            build_split_pairs([], [], "dev")
+    def test_dev_descriptive_reference_isolated_from_real_and_test(self):
+        c = case()
+        c["kind"] = "real"
+        rule = c["rules"].pop()
+        c["evidence"].clear()
+        rule.update(rule_id="SITE_REFERENCE", source_id="station_notes.txt", purpose="station descriptive reference")
+        rule.pop("chunk_id")
+        evidence = {"source_id":"station_notes.txt","chunk_id":"C1","text":rule["exact_quote"]}
+        row = spec("boundary", new_value=9.0, dev_reference={"evidence":evidence,"rule":rule})
+        paired, _ = build_pairs([c], [row], formal=False)
+        self.assertEqual([x["rules"][0]["chunk_id"] for x in paired], ["C1", "C1"])
+        self.assertEqual(c["rules"], [])
+        self.assertEqual(c["evidence"], [])
+        c["split"] = row["split"] = "test"
+        with self.assertRaisesRegex(ValueError, "development"):
+            build_pairs([c], [row], formal=False)
+    def test_verify_accepts_only_a_narrow_json_wrapper(self):
+        c = case()
+        payload = enc(report(c))
+        wrapped = "Here is the corrected JSON object:\n\n```json\n" + payload + "\n```"
+        self.assertFalse(verify(wrapped, c, POL))
+        self.assertEqual(verify(wrapped + "\nThis station has definitely violated a rule.", c, POL)[0]["code"], "JSON_PARSE")
+        self.assertEqual(verify('```json\n{"x": 1, "x": 2}\n```', c, POL)[0]["code"], "JSON_PARSE")
     def test_valid(self):
         c=case();validate_case(c);self.assertFalse(issues(report(c),c))
     def test_ph_counterexample(self):

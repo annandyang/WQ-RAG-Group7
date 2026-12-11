@@ -1,0 +1,5 @@
+﻿station_id,alerts,continuous,groups,expected_alerts,expected_continuous,expected_groups,dev_quota,dev_count,test_count
+01646500,110,108,12,110,108,12,2,2,10
+03353200,85,68,9,85,68,9,2,2,7
+11447650,34,34,3,34,34,3,1,1,2
+14211010,20,16,3,20,16,3,1,1,2

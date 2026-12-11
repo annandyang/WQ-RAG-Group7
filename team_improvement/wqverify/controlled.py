@@ -2,7 +2,7 @@
 from copy import deepcopy
 from collections import Counter
 from .common import TYPES, finite, key_unique, index_cases, sha
-from .facts import convert, validate_case, PARAMS
+from .facts import convert, select_rules, validate_case, PARAMS
 
 def build_pairs(bases,spec,formal=True):
     ix=index_cases(bases); cases=[]; oracle=[]
@@ -11,10 +11,26 @@ def build_pairs(bases,spec,formal=True):
         pid=s["pair_id"]; typ=s["type"]; split=s["split"]
         if pid in seen_ids or typ not in TYPES or split not in ("dev","test"):raise ValueError("Invalid pair")
         seen_ids.add(pid)
-        a=deepcopy(ix[s["base_id"]]); b=deepcopy(a)
+        a=deepcopy(ix[s["base_id"]])
         if a["split"]!=split:raise ValueError("Pair crosses Dev/Test source group")
         if formal and a["kind"]!="real":raise ValueError("Formal pairs require genuine frozen context")
-        p=s["parameter"]; o=next(x for x in b["observations"] if x["parameter"]==p)
+        p=s["parameter"]
+        if "dev_reference" in s:
+            if split != "dev" or typ not in ("boundary", "evidence"):
+                raise ValueError("Supplemental reference is only for development boundary or evidence pairs")
+            extra=s["dev_reference"]
+            source=extra["evidence"]
+            rule=extra["rule"]
+            if rule["parameter"] != p or not rule["purpose"].startswith("station descriptive reference"):
+                raise ValueError("Development supplement must describe the target parameter at the station")
+            a["evidence"].append(deepcopy(source))
+            matched=select_rules(a,[rule])
+            if len(matched)!=1 or matched[0]["chunk_id"]!=source["chunk_id"]:
+                raise ValueError("Development supplement does not match its cited excerpt")
+            a["rules"].extend(matched)
+            validate_case(a)
+        b=deepcopy(a)
+        o=next(x for x in b["observations"] if x["parameter"]==p)
         before=deepcopy(o)
         if typ in ("numeric","boundary"):
             if not finite(s["new_value"]) or s["new_value"]==o["value"]:raise ValueError("Value must change")

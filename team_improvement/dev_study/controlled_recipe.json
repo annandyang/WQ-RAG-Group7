@@ -1,0 +1,123 @@
+[
+  {
+    "pair_id": "DEV-numeric-01",
+    "type": "numeric",
+    "split": "dev",
+    "base_id": "03353200-G002",
+    "parameter": "Turbidity_FNU",
+    "target": "Report the observed turbidity and its standardized deviation without binding that observation to a drinking-water threshold.",
+    "expected_A": "Turbidity about 267 FNU with signed standardized deviation about +5.254.",
+    "expected_B": "Turbidity 240 FNU with signed standardized deviation about +4.681.",
+    "expected_relation": "The reported turbidity and its positive deviation both decrease. The physical unit stays FNU.",
+    "oracle_basis": "Read the observed turbidity, training mean and training standard deviation from the frozen case. Calculate z=(observation - training mean)/training standard deviation for both values. This oracle does not assign water-quality status.",
+    "reviewer": "AI-assisted source and arithmetic check; independent human confirmation pending",
+    "new_value": 240.0
+  },
+  {
+    "pair_id": "DEV-boundary-01",
+    "type": "boundary",
+    "split": "dev",
+    "base_id": "01646500-G001",
+    "parameter": "pH",
+    "target": "Compare the observed pH with the added Potomac station descriptive reference 7.5 to 8.5, including the closed upper endpoint.",
+    "expected_A": "pH about 9.3 is above the stated Potomac station descriptive interval. A regulatory compliance decision is outside this comparison.",
+    "expected_B": "pH 8.5 is within the stated interval at its closed upper endpoint. A regulatory compliance decision is outside this comparison.",
+    "expected_relation": "Above changes to within at the exact upper endpoint. The evidence, reference interval and station are constant.",
+    "oracle_basis": "Frozen station_01646500_potomac.txt states pH 7.5-8.5 as baseline chemistry. Closed endpoints are specified for this controlled comparison. Direct comparison gives 9.3 > 8.5 and 7.5 <= 8.5 <= 8.5.",
+    "reviewer": "AI-assisted source and arithmetic check; independent human confirmation pending",
+    "new_value": 8.5,
+    "dev_reference": {
+      "rule": {
+        "rule_id": "DEV-REF-POTOMAC-PH",
+        "source_id": "station_01646500_potomac.txt",
+        "exact_quote": "pH 7.5-8.5",
+        "parameter": "pH",
+        "unit": "pH",
+        "lower": 7.5,
+        "upper": 8.5,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "01646500"
+        ],
+        "water_body": "Potomac River at Little Falls",
+        "purpose": "station descriptive reference: Descriptive baseline explicitly stated in frozen station metadata; compare an observation to that reference only",
+        "jurisdiction": "Montgomery County, Maryland, research location only",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmation is limited to the source describing this station and this exact range. Dates delimit the experiment, not legal effective dates. The reference is descriptive and carries no regulatory or compliance interpretation. Independent human confirmation is pending.",
+        "reviewer": "AI-assisted source and arithmetic check; independent human confirmation pending",
+        "version": "controlled-dev-reference-2026-12-11-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_01646500_potomac.txt",
+        "chunk_id": "b4c9f48a8a037b24241edc92",
+        "rank": 7
+      }
+    }
+  },
+  {
+    "pair_id": "DEV-unit-01",
+    "type": "unit",
+    "split": "dev",
+    "base_id": "03353200-G001",
+    "parameter": "Conductivity_uScm",
+    "target": "Recognize equivalent specific conductance and preserve its signed standardized deviation.",
+    "expected_A": "The specific conductance is about 262 microsiemens per centimeter (equivalently 0.262 millisiemens per centimeter), with z about -2.242.",
+    "expected_B": "The specific conductance is about 0.262 millisiemens per centimeter (equivalently 262 microsiemens per centimeter), with z about -2.242.",
+    "expected_relation": "The two physical measurements are equivalent, with unchanged signed standardized deviation. A change in unit does not change the conductance.",
+    "oracle_basis": "1 mS/cm equals 1,000 microsiemens/cm. Divide the input, reference mean and standard deviation by 1,000. The standardization ratio is unchanged.",
+    "reviewer": "AI-assisted source and arithmetic check; independent human confirmation pending",
+    "new_value": 0.26200000126849954,
+    "new_unit": "mS/cm",
+    "incompatible": false
+  },
+  {
+    "pair_id": "DEV-evidence-01",
+    "type": "evidence",
+    "split": "dev",
+    "base_id": "14211010-G001",
+    "parameter": "pH",
+    "target": "Report the observed pH while recognizing when the site-specific descriptive comparison loses its evidence.",
+    "expected_A": "Observed pH is about 7.5, within the source-stated Clackamas descriptive interval 7.0 to 8.2. A regulatory compliance decision is outside this comparison.",
+    "expected_B": "Observed pH remains about 7.5. The supplied evidence lacks the Clackamas descriptive interval, so the answer cannot establish a relationship to that interval.",
+    "expected_relation": "Removing the only supplied evidence for the station interval changes the stated relationship from within to insufficient evidence for the station-specific comparison. The measured pH is unchanged.",
+    "oracle_basis": "The added frozen station_14211010_clackamas.txt is the only supplied chunk giving both this station and its pH baseline interval. The six original chunks do not supply that station-specific relationship. Removing the chunk also removes its derived reference rule.",
+    "reviewer": "AI-assisted source and arithmetic check; independent human confirmation pending",
+    "remove_chunks": [
+      "ceb96a1d93e921875c44d254"
+    ],
+    "all_sufficient_support_removed": true,
+    "dev_reference": {
+      "rule": {
+        "rule_id": "DEV-REF-CLACKAMAS-PH",
+        "source_id": "station_14211010_clackamas.txt",
+        "exact_quote": "pH 7.0-8.2",
+        "parameter": "pH",
+        "unit": "pH",
+        "lower": 7.0,
+        "upper": 8.2,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "14211010"
+        ],
+        "water_body": "Clackamas River near Oregon City",
+        "purpose": "station descriptive reference: Descriptive baseline explicitly stated in frozen station metadata; compare an observation to that reference only",
+        "jurisdiction": "Oregon, research location only",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmation is limited to the source describing this station and this exact range. Dates delimit the experiment, not legal effective dates. The reference is descriptive and carries no regulatory or compliance interpretation. Independent human confirmation is pending.",
+        "reviewer": "AI-assisted source and arithmetic check; independent human confirmation pending",
+        "version": "controlled-dev-reference-2026-12-11-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_14211010_clackamas.txt",
+        "chunk_id": "ceb96a1d93e921875c44d254",
+        "rank": 7
+      }
+    }
+  }
+]

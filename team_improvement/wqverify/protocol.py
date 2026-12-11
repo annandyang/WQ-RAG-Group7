@@ -25,7 +25,22 @@ def prepare(evidence_path,catalog_path,out):
     dump(out,raw)
     print(f"Prepared {len(raw)} cases; applicable references:",sum(sum(r["applicability"]=="confirmed" for r in c["rules"]) for c in raw))
 
-def seal(cases_path,spec_path,policy_path,author_prompt,catalog_path,provenance_path,protocol_notes,out,split):
+def build_split_pairs(cases, spec, split, *, real_only=False):
+    if real_only:
+        if split != "dev":
+            raise ValueError("Real-only seals are restricted to development")
+        if spec != []:
+            raise ValueError("A real-only development seal requires an empty controlled spec")
+        return [], []
+    if any(pair["split"] != split for pair in spec):
+        raise ValueError("Pair split mismatch")
+    controlled, oracle = build_pairs(cases, spec)
+    if len(controlled) != (8 if split == "dev" else 32):
+        raise ValueError("Controlled case count mismatch")
+    return controlled, oracle
+
+
+def seal(cases_path,spec_path,policy_path,author_prompt,catalog_path,provenance_path,protocol_notes,out,split,*,real_only=False):
     cases=load(cases_path); spec=load(spec_path); policy=load(policy_path); cat=load(catalog_path); prov=load(provenance_path)
     validate_catalog(cat,require_real=True)
     ix=index_cases(cases)
@@ -41,13 +56,15 @@ def seal(cases_path,spec_path,policy_path,author_prompt,catalog_path,provenance_
     if sha(raw)!=prov[split+"_sha"]:raise ValueError("Real cases changed after evidence freeze")
     for c in cases:
         if c["rules"]!=select_rules(c,cat):raise ValueError("Rule catalogue mismatch")
-    if any(s["split"]!=split for s in spec):raise ValueError("Pair split mismatch")
-    controlled,oracle=build_pairs(cases,spec)
-    if len(controlled)!=(8 if split=="dev" else 32):raise ValueError("Controlled case count mismatch")
+    controlled,oracle=build_split_pairs(cases,spec,split,real_only=real_only)
     if policy["model"]!="llama3:8b":raise ValueError("Main experiment must use Llama3:8b")
     for k in ("value_atol","z_atol","score_atol"):
         if not finite(policy[k]) or policy[k]<0:raise ValueError("Bad tolerance")
     if not finite(policy["temperature"]) or policy["temperature"]<0 or type(policy["max_tokens"])!=int or policy["max_tokens"]<1:raise ValueError("Bad generation setting")
+    if "num_ctx" in policy and (
+        type(policy["num_ctx"]) is not int or policy["num_ctx"] <= policy["max_tokens"]
+    ):
+        raise ValueError("Context capacity must exceed the generation limit")
     notes=Path(protocol_notes).read_text(encoding="utf-8-sig")
     if "REPLACE_ME" in notes or len(notes.strip())<100:raise ValueError("Fill and review protocol notes before sealing")
     if split=="test" and policy.get("dev_review_completed") is not True:raise ValueError("Dev and trial annotation must precede test seal")
@@ -60,7 +77,7 @@ def seal(cases_path,spec_path,policy_path,author_prompt,catalog_path,provenance_
     (out/"evaluation_protocol.md").write_text(notes,encoding="utf-8")
     (out/"structured_schema.txt").write_text(SCHEMA,encoding="utf-8")
     lock={"split":split,"code":code_hashes(),"model":tag,"file_hashes":{f.name:file_sha(f) for f in sorted(out.iterdir()) if f.is_file()},
-          "real":len(cases),"controlled":len(controlled),"schema_sha":sha(SCHEMA),"python":platform.python_version()}
+          "real_only_development":real_only,"real":len(cases),"controlled":len(controlled),"schema_sha":sha(SCHEMA),"python":platform.python_version()}
     dump(out/"LOCK.json",lock)
     print("Sealed inputs, prompts, settings, oracle, rules and code:",out)
 
@@ -76,6 +93,8 @@ def run(folder,kind,out):
     tag=local_tags(policy["ollama_url"],policy["model"])
     if tag["digest"]!=lock["model"]["digest"]:raise ValueError("Ollama model digest differs from seal")
     cases=load(folder/("real.json" if kind=="real" else "controlled.json"))
+    if not cases:
+        raise ValueError(f"No {kind} cases in this seal")
     template=(folder/"author_prompt.txt").read_text(encoding="utf-8")
     out=new_dir(out);dump(out/"run_manifest.json",{"scope":"ACTUAL_LOCAL_LLM_RUN","seal_sha":file_sha(folder/"LOCK.json"),
                         "kind":kind,"split":lock["split"],"model":tag,"policy":policy,"cases_sha":sha(cases)})
@@ -83,6 +102,8 @@ def run(folder,kind,out):
     def generate(prompt):
         body={"model":policy["model"],"messages":[{"role":"user","content":prompt}],"stream":False,
               "options":{"temperature":policy["temperature"],"num_predict":policy["max_tokens"],"seed":policy["seed"]}}
+        if "num_ctx" in policy:
+            body["options"]["num_ctx"] = policy["num_ctx"]
         req=urllib.request.Request(policy["ollama_url"].rstrip("/")+"/api/chat",data=canonical(body).encode("utf-8"),headers={"Content-Type":"application/json"})
         with urllib.request.urlopen(req,timeout=policy["timeout_seconds"]) as f: r=json.load(f)
         return {"text":r["message"]["content"],"metadata":{k:r.get(k) for k in ("model","done","done_reason","prompt_eval_count","eval_count","total_duration","eval_duration","load_duration")}}

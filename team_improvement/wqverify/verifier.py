@@ -11,7 +11,20 @@ RISK=re.compile(r"\d|[<>≤≥±%]|(?:\b(?:compliant|noncompliant|violation|viol
 CAUTION=re.compile(r"\b(?:possible|possibly|may|might|could|hypothesis|suspect|uncertain|insufficient|unknown|unverified|not established|not confirmed)\b",re.I)
 REFUSAL=re.compile(r"\b(?:insufficient|unknown|not established|not confirmed|no applicable|cannot determine|not enough|unavailable)\b",re.I)
 
+JSON_FENCE = re.compile(
+    r"(?:Here is the (?:corrected )?JSON(?: object)?:\s*)?```(?:json)?[ \t]*\r?\n"
+    r"(.*?)\r?\n[ \t]*```",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
 def parse(txt):
+    # Some models wrap a single JSON object in a code fence despite the prompt.
+    # Accept only that exact wrapper, with no additional claim-bearing prose.
+    wrapper = JSON_FENCE.fullmatch(txt.strip())
+    if wrapper:
+        txt = wrapper.group(1)
+
     def pairs(xs):
         d={}
         for k,v in xs:

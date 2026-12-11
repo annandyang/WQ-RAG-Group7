@@ -1,0 +1,60 @@
+{
+  "structured_template_plain_chat": {
+    "output_sha256": "b49317527728b8cdf7812c33e2e92aaa088d94c349f7aa2f30c67357ebdfa44b",
+    "cases": [
+      {
+        "dev_case": "01646500-G010",
+        "input_sha256": "73179ace0fe92dc51ab42acb9506a83406ed0d7b9be024304b1640924be611f5",
+        "model_calls": 2,
+        "initial_pass": false,
+        "final_pass": false,
+        "initial_code": [
+          "JSON_PARSE"
+        ],
+        "final_code": [
+          "JSON_PARSE"
+        ]
+      },
+      {
+        "dev_case": "03353200-G001",
+        "input_sha256": "34b7a8a074555e98ac05e7715f73410c6f98de1e25280484810b209c7006d39d",
+        "model_calls": 2,
+        "initial_pass": false,
+        "final_pass": false,
+        "initial_code": [
+          "JSON_PARSE"
+        ],
+        "final_code": [
+          "JSON_PARSE"
+        ]
+      }
+    ]
+  },
+  "structured_template_native_json": {
+    "output_sha256": "e221db1da6c9d8eaaff5e312a0e7b47bd3438b5b564d40883abdf75b9777f637",
+    "cases": [
+      {
+        "dev_case": "01646500-G010",
+        "input_sha256": "73179ace0fe92dc51ab42acb9506a83406ed0d7b9be024304b1640924be611f5",
+        "model_calls": 1,
+        "initial_pass": true,
+        "final_pass": true,
+        "initial_code": [],
+        "final_code": []
+      },
+      {
+        "dev_case": "03353200-G001",
+        "input_sha256": "34b7a8a074555e98ac05e7715f73410c6f98de1e25280484810b209c7006d39d",
+        "model_calls": 2,
+        "initial_pass": false,
+        "final_pass": false,
+        "initial_code": [
+          "CITATION"
+        ],
+        "final_code": [
+          "CITATION"
+        ]
+      }
+    ]
+  }
+}

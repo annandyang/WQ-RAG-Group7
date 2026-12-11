@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "windows": [
+    {
+      "station_id": "01646500",
+      "note": "2026-12-09 proposal section 3.1 pH counterexample",
+      "window_index": 265
+    },
+    {
+      "station_id": "14211010",
+      "note": "Previously discussed Clackamas peak, 2024-05-30 09:15 local, frozen explanations inventory",
+      "window_index": 13
+    },
+    {
+      "station_id": "14211010",
+      "note": "Previously discussed Clackamas peak, 2024-05-30 09:15 local, frozen explanations inventory",
+      "window_index": 11
+    },
+    {
+      "station_id": "14211010",
+      "note": "Previously discussed Clackamas peak, 2024-05-30 09:15 local, frozen explanations inventory",
+      "window_index": 14
+    },
+    {
+      "station_id": "14211010",
+      "note": "Previously discussed Clackamas peak, 2024-05-30 09:15 local, frozen explanations inventory",
+      "window_index": 12
+    }
+  ],
+  "scope": "Initial local intake of recorded design cases. Recheck against source teaching materials before a formal test."
+}
