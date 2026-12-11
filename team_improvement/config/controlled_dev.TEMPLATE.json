@@ -1,0 +1,61 @@
+[
+  {
+    "pair_id": "DEV-numeric-01",
+    "type": "numeric",
+    "split": "dev",
+    "base_id": "REPLACE_ME",
+    "parameter": "REPLACE_ME",
+    "target": "REPLACE_ME",
+    "expected_A": "REPLACE_ME",
+    "expected_B": "REPLACE_ME",
+    "expected_relation": "REPLACE_ME",
+    "oracle_basis": "REPLACE_ME",
+    "reviewer": "REPLACE_ME",
+    "new_value": null
+  },
+  {
+    "pair_id": "DEV-boundary-01",
+    "type": "boundary",
+    "split": "dev",
+    "base_id": "REPLACE_ME",
+    "parameter": "REPLACE_ME",
+    "target": "REPLACE_ME",
+    "expected_A": "REPLACE_ME",
+    "expected_B": "REPLACE_ME",
+    "expected_relation": "REPLACE_ME",
+    "oracle_basis": "REPLACE_ME",
+    "reviewer": "REPLACE_ME",
+    "new_value": null
+  },
+  {
+    "pair_id": "DEV-unit-01",
+    "type": "unit",
+    "split": "dev",
+    "base_id": "REPLACE_ME",
+    "parameter": "REPLACE_ME",
+    "target": "REPLACE_ME",
+    "expected_A": "REPLACE_ME",
+    "expected_B": "REPLACE_ME",
+    "expected_relation": "REPLACE_ME",
+    "oracle_basis": "REPLACE_ME",
+    "reviewer": "REPLACE_ME",
+    "new_value": null,
+    "new_unit": "REPLACE_ME",
+    "incompatible": false
+  },
+  {
+    "pair_id": "DEV-evidence-01",
+    "type": "evidence",
+    "split": "dev",
+    "base_id": "REPLACE_ME",
+    "parameter": "REPLACE_ME",
+    "target": "REPLACE_ME",
+    "expected_A": "REPLACE_ME",
+    "expected_B": "REPLACE_ME",
+    "expected_relation": "REPLACE_ME",
+    "oracle_basis": "REPLACE_ME",
+    "reviewer": "REPLACE_ME",
+    "remove_chunks": [],
+    "all_sufficient_support_removed": false
+  }
+]

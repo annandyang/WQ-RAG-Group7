@@ -1,3 +1,5 @@
 # Normalize source text; preserve archived scientific snapshot bytes exactly.
 * text=auto
 team_reproduction/** -text
+# Preserve the supplied implementation bundle and its checksum manifest.
+team_improvement/** -text

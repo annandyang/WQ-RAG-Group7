@@ -1,0 +1,17 @@
+{
+  "proposal": "WQ-RAG_Proposal_zh-CN_v1.0_DRAFT.pdf",
+  "proposal_sha256": "5a0d4fbd2a72f0637e4c2678987ccdde7074f2026d47761e981a951637f38f8f",
+  "offline_unit_tests": 29,
+  "passed": true,
+  "actual_author_integration_tested": false,
+  "real_groups_exported": 0,
+  "actual_llm_calls": 0,
+  "human_labels": 0,
+  "formal_controlled_pairs": 0,
+  "expected_real_groups": 27,
+  "limitations": [
+    "Local frozen artifacts and Ollama not accessible in this conversation",
+    "Real used-case list and applicable rules require review",
+    "Full prose semantics and claim alignment require independent human evaluation"
+  ]
+}

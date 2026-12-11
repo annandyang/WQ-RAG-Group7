@@ -1,0 +1,23 @@
+[
+  {
+    "rule_id": "REPLACE_ME",
+    "source_id": "REPLACE_ME",
+    "exact_quote": "REPLACE_ME",
+    "parameter": "pH",
+    "unit": "pH",
+    "lower": null,
+    "upper": null,
+    "lower_closed": true,
+    "upper_closed": true,
+    "stations": [],
+    "water_body": "REPLACE_ME",
+    "purpose": "REPLACE_ME",
+    "jurisdiction": "REPLACE_ME",
+    "valid_from": "REPLACE_ME",
+    "valid_to": "REPLACE_ME",
+    "applicability": "uncertain",
+    "review_note": "REPLACE_ME",
+    "reviewer": "REPLACE_ME",
+    "version": "REPLACE_ME"
+  }
+]

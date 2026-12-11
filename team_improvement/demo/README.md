@@ -1,0 +1,1 @@
+Synthetic program demonstration: the pH comparison is inspired by the Proposal, but the complete context, lab rule and responses are constructed. No real observation series or LLM inference. This demo must not be included in study metrics.

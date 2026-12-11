@@ -2,7 +2,7 @@
 
 这份说明回答三件事：版本如何保留、运行时用哪份代码、组员从哪里开始。
 
-当前进度：原方法复现完成；[新的可靠性改进范围与评价协议](docs/superpowers/specs/2026-12-09-wqrag-reliability-scope.md)待用户确认，尚未实现或运行新方法。
+当前进度：原方法复现已归档。田同学提供的[解释可靠性改进原型](team_improvement/README.md)已收入本分支，正式数据接入、模型实验和人工标注待验证。[改进范围与评价协议](docs/superpowers/specs/2026-12-09-wqrag-reliability-scope.md)记录了待确认的研究设计。
 
 ## 1. 一个仓库保留历史，工作区一次展开一版
 
@@ -11,7 +11,7 @@
 - 已完成复现的版本记录在 baseline-reproduced-2026-12-02 标签中。
 - 后续修改放在 codex/improvements 或组员各自的开发分支中。
 
-不同历史版本由Git记录。切换分支或版本时，同一路径的文件显示被选中版本的内容；不是把所有版本的Python文件一起运行。目前各分支的作者算法仍相同，只增加了小组材料和说明，没有实现创新模块。
+不同历史版本由Git记录。切换分支或版本时，同一路径的文件显示被选中版本的内容；不是把所有版本的Python文件一起运行。作者原始入口会加载当前分支的 wqrag/。本分支另有独立的改进实验入口 `team_improvement/wqverify`，见下文。
 
 只有commit才形成保存点；push同步到GitHub；tag给保存点命名。未提交的改动不会自动成为历史。
 
@@ -22,6 +22,7 @@
 - team_reproduction/runs/：小组12月2日已完成实验的表格、图、解释和审计，是保存的结果。
 - team_reproduction/runner_snapshot/：原机复现辅助脚本的档案；不是另一个可以随便启动的安装环境。
 - paper_results/：作者提供的论文参考数字，不是本组实测结果。
+- [team_improvement/](team_improvement/README.md)：田同学的解释层原型、配置模板、离线测试及操作说明。
 - docs/：组员说明、版本操作与方法范围说明。
 
 查看[复现报告](team_reproduction/runs/full_reproduction_20261202/FINAL_REPRODUCTION_REPORT.zh-CN.md)，不需要训练模型，也不需要安装Python。
@@ -46,7 +47,14 @@
 
 ### C. 后续改进实验
 
-目前还没有创新专用运行入口，因为创新尚未选择、实现和验证。后续入口必须明确使用当前分支的源码，并把新结果存到独立实验目录；不能用固定基线回放脚本冒充运行改进版。
+从仓库根目录进入 team_improvement，运行独立的模块入口。下面两条 Python 命令分别显示入口说明和运行离线测试。
+
+    Set-Location .\team_improvement
+    python -m wqverify --help
+    python -m unittest discover -s tests -v
+    Set-Location ..
+
+真实实验的本机数据、索引路径和准备流程见[实施包说明](team_improvement/README.md)。实验产物应存到 D 盘独立运行目录。
 
 若不确定Python会加载哪里，可在仓库根目录、已配置Python环境中检查：
 
@@ -60,7 +68,7 @@
 
 1. 获得这个私有仓库的访问权限后，先从codex/improvements分支阅读本说明。
 2. 看复现报告，理解已有结论、实际样本数以及不能与论文数字完全对齐的原因。
-3. 看自己负责模块在wqrag/中的实现；查看代码和报告不需要先下载所有模型。
+3. 在 wqrag/ 查看作者原流程，在 team_improvement/ 查看改进原型。查看代码和报告不需要先下载模型。
 4. 需要本地实验时，再按小组统一的环境、数据和入口准备运行条件。GitHub轻量包不包含完整运行环境或数据模型。
 5. 各自在自己的开发分支修改，通过提交和代码审阅合并；保留复现基线标签。
 

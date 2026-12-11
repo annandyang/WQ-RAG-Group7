@@ -1,0 +1,87 @@
+{
+  "case_id": "DEMO-01",
+  "kind": "demo",
+  "station_id": "DEMO",
+  "split": "dev",
+  "timestamp": "2024-01-01T00:00:00",
+  "observations": [
+    {
+      "parameter": "Temperature_C",
+      "unit": "°C",
+      "value": 18,
+      "mean": 17,
+      "std": 1,
+      "z": 1.0
+    },
+    {
+      "parameter": "Conductivity_uScm",
+      "unit": "µS/cm",
+      "value": 410,
+      "mean": 400,
+      "std": 10,
+      "z": 1.0
+    },
+    {
+      "parameter": "DO_mgL",
+      "unit": "mg/L",
+      "value": 8,
+      "mean": 7,
+      "std": 1,
+      "z": 1.0
+    },
+    {
+      "parameter": "pH",
+      "unit": "pH",
+      "value": 7.5,
+      "mean": 7,
+      "std": 0.25,
+      "z": 2.0
+    },
+    {
+      "parameter": "Turbidity_FNU",
+      "unit": "FNU",
+      "value": 5,
+      "mean": 4,
+      "std": 0.5,
+      "z": 2.0
+    }
+  ],
+  "detector": {
+    "score": 0.03,
+    "threshold": 0.01,
+    "severity": 0.4
+  },
+  "evidence": [
+    {
+      "source_id": "DEMO_DOCUMENT",
+      "chunk_id": "D1",
+      "text": "Synthetic laboratory reference only: pH from 6.5 to 8.5 inclusive."
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "DEMO_RANGE",
+      "parameter": "pH",
+      "unit": "pH",
+      "lower": 6.5,
+      "upper": 8.5,
+      "lower_closed": true,
+      "upper_closed": true,
+      "source_id": "DEMO_DOCUMENT",
+      "chunk_id": "D1",
+      "stations": [
+        "DEMO"
+      ],
+      "water_body": "fictional lab sample",
+      "purpose": "unit test",
+      "jurisdiction": "fictional",
+      "valid_from": "2020-01-01",
+      "valid_to": "2030-01-01",
+      "applicability": "confirmed",
+      "exact_quote": "pH from 6.5 to 8.5 inclusive",
+      "review_note": "Not a real legal standard",
+      "reviewer": "test fixture",
+      "version": "demo"
+    }
+  ]
+}
