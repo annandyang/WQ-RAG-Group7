@@ -15,18 +15,22 @@ def build_pairs(bases,spec,formal=True):
         if a["split"]!=split:raise ValueError("Pair crosses Dev/Test source group")
         if formal and a["kind"]!="real":raise ValueError("Formal pairs require genuine frozen context")
         p=s["parameter"]
-        if "dev_reference" in s:
-            if split != "dev" or typ not in ("boundary", "evidence"):
-                raise ValueError("Supplemental reference is only for development boundary or evidence pairs")
-            extra=s["dev_reference"]
+        supplement_key = "dev_reference" if "dev_reference" in s else "controlled_reference"
+        if supplement_key in s:
+            if "dev_reference" in s and "controlled_reference" in s:
+                raise ValueError("Each controlled pair may use only one scoped supplement")
+            allowed_split = "dev" if supplement_key == "dev_reference" else "test"
+            if split != allowed_split or typ not in ("boundary", "evidence"):
+                raise ValueError("Supplemental reference has the wrong development/test split or pair type")
+            extra=s[supplement_key]
             source=extra["evidence"]
             rule=extra["rule"]
             if rule["parameter"] != p or not rule["purpose"].startswith("station descriptive reference"):
-                raise ValueError("Development supplement must describe the target parameter at the station")
+                raise ValueError("Controlled supplement must describe the target parameter at the station")
             a["evidence"].append(deepcopy(source))
             matched=select_rules(a,[rule])
             if len(matched)!=1 or matched[0]["chunk_id"]!=source["chunk_id"]:
-                raise ValueError("Development supplement does not match its cited excerpt")
+                raise ValueError("Controlled supplement does not match its cited excerpt")
             a["rules"].extend(matched)
             validate_case(a)
         b=deepcopy(a)

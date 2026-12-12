@@ -4,6 +4,7 @@ from pathlib import Path
 from .common import *
 from .facts import select_rules, validate_case, validate_catalog
 from .pipeline import run_four, SCHEMA
+from .grounded import GROUNDED_GENERATION, COMPLETION_GUIDE
 from .controlled import build_pairs
 
 def local_tags(url,model):
@@ -65,6 +66,9 @@ def seal(cases_path,spec_path,policy_path,author_prompt,catalog_path,provenance_
         type(policy["num_ctx"]) is not int or policy["num_ctx"] <= policy["max_tokens"]
     ):
         raise ValueError("Context capacity must exceed the generation limit")
+    if policy.get("structured_generation") not in (None, GROUNDED_GENERATION):
+        raise ValueError("Unsupported structured generation policy")
+    contract = COMPLETION_GUIDE if policy.get("structured_generation") else SCHEMA
     notes=Path(protocol_notes).read_text(encoding="utf-8-sig")
     if "REPLACE_ME" in notes or len(notes.strip())<100:raise ValueError("Fill and review protocol notes before sealing")
     if split=="test" and policy.get("dev_review_completed") is not True:raise ValueError("Dev and trial annotation must precede test seal")
@@ -75,9 +79,9 @@ def seal(cases_path,spec_path,policy_path,author_prompt,catalog_path,provenance_
     dump(out/"controlled_spec.json",spec)
     (out/"author_prompt.txt").write_text(Path(author_prompt).read_text(encoding="utf-8"),encoding="utf-8")
     (out/"evaluation_protocol.md").write_text(notes,encoding="utf-8")
-    (out/"structured_schema.txt").write_text(SCHEMA,encoding="utf-8")
+    (out/"structured_schema.txt").write_text(contract,encoding="utf-8")
     lock={"split":split,"code":code_hashes(),"model":tag,"file_hashes":{f.name:file_sha(f) for f in sorted(out.iterdir()) if f.is_file()},
-          "real_only_development":real_only,"real":len(cases),"controlled":len(controlled),"schema_sha":sha(SCHEMA),"python":platform.python_version()}
+          "real_only_development":real_only,"real":len(cases),"controlled":len(controlled),"schema_sha":sha(contract),"python":platform.python_version()}
     dump(out/"LOCK.json",lock)
     print("Sealed inputs, prompts, settings, oracle, rules and code:",out)
 
@@ -98,10 +102,13 @@ def run(folder,kind,out):
     template=(folder/"author_prompt.txt").read_text(encoding="utf-8")
     out=new_dir(out);dump(out/"run_manifest.json",{"scope":"ACTUAL_LOCAL_LLM_RUN","seal_sha":file_sha(folder/"LOCK.json"),
                         "kind":kind,"split":lock["split"],"model":tag,"policy":policy,"cases_sha":sha(cases)})
-    # Same plain chat backend for every version. Do not enable Ollama JSON-only mode for one arm.
-    def generate(prompt):
+    # All arms share the model, evidence, context and base decoding settings.
+    # JSON mode is part of the grounded structured output intervention.
+    def generate(prompt, *, structured=False):
         body={"model":policy["model"],"messages":[{"role":"user","content":prompt}],"stream":False,
               "options":{"temperature":policy["temperature"],"num_predict":policy["max_tokens"],"seed":policy["seed"]}}
+        if structured:
+            body["format"] = "json"
         if "num_ctx" in policy:
             body["options"]["num_ctx"] = policy["num_ctx"]
         req=urllib.request.Request(policy["ollama_url"].rstrip("/")+"/api/chat",data=canonical(body).encode("utf-8"),headers={"Content-Type":"application/json"})
@@ -109,7 +116,8 @@ def run(folder,kind,out):
         return {"text":r["message"]["content"],"metadata":{k:r.get(k) for k in ("model","done","done_reason","prompt_eval_count","eval_count","total_duration","eval_duration","load_duration")}}
     with (out/"outputs.jsonl").open("w",encoding="utf-8") as f:
         for c in cases:
-            result=run_four(c,generate,template,policy)
+            result=run_four(c,generate,template,policy,
+                            generate_structured=lambda prompt: generate(prompt, structured=True))
             f.write(canonical(result)+"\n");f.flush()
             print(c["case_id"],*[result["versions"][v]["status"] for v in VERSIONS],flush=True)
     if local_tags(policy["ollama_url"],policy["model"])["digest"]!=tag["digest"]:raise ValueError("Model changed during experiment")
