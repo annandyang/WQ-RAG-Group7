@@ -3,7 +3,7 @@ import json
 import unittest
 
 from test_workflow import POL, TEMPLATE, case
-from wqverify.grounded import complete_report, draft_prompt
+from wqverify.grounded import GROUNDED_GENERATION, complete_report, draft_prompt
 from wqverify.pipeline import run_four
 from wqverify.verifier import verify
 
@@ -22,6 +22,19 @@ def candidate():
 
 
 class GroundedTests(unittest.TestCase):
+    def test_schema_keeps_reference_ids_and_evidence_ids_separate(self):
+        from wqverify.grounded import response_schema
+        c = case()
+        c["rules"] = []
+        c["detector"]["score"] = None
+        schema = response_schema(c)["properties"]
+        self.assertEqual(schema["relations"]["properties"], {})
+        self.assertFalse(schema["relations"]["additionalProperties"])
+        sections = schema["sections"]["properties"]
+        self.assertEqual(sections["regulatory"]["properties"]["mode"]["enum"], ["insufficient"])
+        self.assertEqual(sections["severity"]["properties"]["mode"]["enum"], ["insufficient"])
+        self.assertEqual(sections["cause"]["properties"]["evidence_ids"]["items"]["enum"], ["E1"])
+
     def test_anchors_and_exact_evidence_survive_render(self):
         c = case()
         before = copy.deepcopy(c)
@@ -49,7 +62,7 @@ class GroundedTests(unittest.TestCase):
             raw.append(answer)
             return {"text": answer}
         output = run_four(case(), lambda _: {"text": "Original baseline"}, TEMPLATE,
-                          dict(POL, structured_generation="evidence_aliases_v1"), generate_structured=structured)
+                          dict(POL, structured_generation=GROUNDED_GENERATION), generate_structured=structured)
         self.assertEqual(output["versions"]["facts"]["text"], output["versions"]["check"]["text"])
         self.assertEqual(output["versions"]["check"]["status"], "NEEDS_REVIEW")
         self.assertEqual(output["versions"]["repair"]["status"], "AUTO_PASSED")

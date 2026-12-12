@@ -1,0 +1,333 @@
+{
+  "scope": "Automatic release and measured call costs, not human ratings.",
+  "sealed_runs": [
+    {
+      "split": "dev",
+      "iteration": "v3",
+      "kind": "real",
+      "n": 6,
+      "calls": 18,
+      "successful_calls": 18,
+      "finished_by_reason": {
+        "stop": 18
+      },
+      "median_call_seconds": 13.27,
+      "seconds_per_case_mean_by_arm": {
+        "original": 20.011,
+        "facts": 12.078,
+        "check": 12.078,
+        "repair": 24.01
+      },
+      "status_by_arm": {
+        "original": {
+          "RELEASED": 6
+        },
+        "facts": {
+          "RELEASED": 6
+        },
+        "check": {
+          "NEEDS_REVIEW": 6
+        },
+        "repair": {
+          "NEEDS_REVIEW": 6
+        }
+      },
+      "automatic_release_by_arm": {
+        "original": 6,
+        "facts": 6,
+        "check": 0,
+        "repair": 0
+      },
+      "repair_attempts": 6,
+      "repair_released_after_check_blocked": 0,
+      "initial_issue_cases": {
+        "STRUCTURED_OUTPUT": 6
+      },
+      "final_issue_cases": {
+        "STRUCTURED_OUTPUT": 6
+      },
+      "case_inputs_sha256": "9806aa5a4c120a1b5d074f41660a1d73c6e4b1ca76b8e750a3a7050c32a42b31",
+      "seal_sha256": "9f617bd02052dff4b23822ab6744f188003839c00c72a0e5c9ac510f9428e693",
+      "outputs_sha256": "73f29e4a61ba07c6e6fb9f902a32eb00df504367e2cd82ffc83be4adb974c4c0",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+    },
+    {
+      "split": "dev",
+      "iteration": "v3",
+      "kind": "controlled",
+      "n": 8,
+      "calls": 24,
+      "successful_calls": 24,
+      "finished_by_reason": {
+        "stop": 24
+      },
+      "median_call_seconds": 13.424,
+      "seconds_per_case_mean_by_arm": {
+        "original": 18.595,
+        "facts": 10.924,
+        "check": 10.924,
+        "repair": 21.665
+      },
+      "status_by_arm": {
+        "original": {
+          "RELEASED": 8
+        },
+        "facts": {
+          "RELEASED": 8
+        },
+        "check": {
+          "NEEDS_REVIEW": 8
+        },
+        "repair": {
+          "NEEDS_REVIEW": 8
+        }
+      },
+      "automatic_release_by_arm": {
+        "original": 8,
+        "facts": 8,
+        "check": 0,
+        "repair": 0
+      },
+      "repair_attempts": 8,
+      "repair_released_after_check_blocked": 0,
+      "initial_issue_cases": {
+        "REGULATORY_UNSUPPORTED": 1,
+        "SEVERITY_UNAVAILABLE": 1,
+        "STRUCTURED_OUTPUT": 7,
+        "UNPARSED_KEY_PROSE": 1
+      },
+      "final_issue_cases": {
+        "STRUCTURED_OUTPUT": 7,
+        "UNPARSED_KEY_PROSE": 1
+      },
+      "case_inputs_sha256": "7040205c619bd4a371931547302ce594c0edee22f4a58f5cb0a8c2ec4d715908",
+      "seal_sha256": "9f617bd02052dff4b23822ab6744f188003839c00c72a0e5c9ac510f9428e693",
+      "outputs_sha256": "3866efc3a0754b3e1d7fa78fa0ddf82194df22c28846eebc2f9c14e6da607fb1",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+    },
+    {
+      "split": "dev",
+      "iteration": "v4",
+      "kind": "real",
+      "n": 6,
+      "calls": 18,
+      "successful_calls": 18,
+      "finished_by_reason": {
+        "stop": 18
+      },
+      "median_call_seconds": 7.721,
+      "seconds_per_case_mean_by_arm": {
+        "original": 15.544,
+        "facts": 6.746,
+        "check": 6.746,
+        "repair": 14.299
+      },
+      "status_by_arm": {
+        "original": {
+          "RELEASED": 6
+        },
+        "facts": {
+          "RELEASED": 6
+        },
+        "check": {
+          "NEEDS_REVIEW": 6
+        },
+        "repair": {
+          "NEEDS_REVIEW": 6
+        }
+      },
+      "automatic_release_by_arm": {
+        "original": 6,
+        "facts": 6,
+        "check": 0,
+        "repair": 0
+      },
+      "repair_attempts": 6,
+      "repair_released_after_check_blocked": 0,
+      "initial_issue_cases": {
+        "HYPOTHESIS_EVIDENCE": 3,
+        "UNCLEAR_ABSTENTION": 1,
+        "UNPARSED_KEY_PROSE": 2,
+        "UNQUALIFIED_CAUSE": 4
+      },
+      "final_issue_cases": {
+        "UNPARSED_KEY_PROSE": 5,
+        "UNQUALIFIED_CAUSE": 3
+      },
+      "case_inputs_sha256": "9806aa5a4c120a1b5d074f41660a1d73c6e4b1ca76b8e750a3a7050c32a42b31",
+      "seal_sha256": "024ccb67c54dc431d6b6a8643e053f160ea1564feb56f5be30e6fa491517d9b2",
+      "outputs_sha256": "efe7d7682810ff2bf9079b07a9f115d5676330eca0a11e4285a6484536250067",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+    },
+    {
+      "split": "dev",
+      "iteration": "v4",
+      "kind": "controlled",
+      "n": 8,
+      "calls": 24,
+      "successful_calls": 24,
+      "finished_by_reason": {
+        "stop": 24
+      },
+      "median_call_seconds": 7.106,
+      "seconds_per_case_mean_by_arm": {
+        "original": 14.685,
+        "facts": 6.486,
+        "check": 6.486,
+        "repair": 13.193
+      },
+      "status_by_arm": {
+        "original": {
+          "RELEASED": 8
+        },
+        "facts": {
+          "RELEASED": 8
+        },
+        "check": {
+          "NEEDS_REVIEW": 8
+        },
+        "repair": {
+          "NEEDS_REVIEW": 8
+        }
+      },
+      "automatic_release_by_arm": {
+        "original": 8,
+        "facts": 8,
+        "check": 0,
+        "repair": 0
+      },
+      "repair_attempts": 8,
+      "repair_released_after_check_blocked": 0,
+      "initial_issue_cases": {
+        "HYPOTHESIS_EVIDENCE": 5,
+        "INTERVAL": 2,
+        "UNPARSED_KEY_PROSE": 3,
+        "UNQUALIFIED_CAUSE": 6
+      },
+      "final_issue_cases": {
+        "INTERVAL": 2,
+        "UNPARSED_KEY_PROSE": 3,
+        "UNQUALIFIED_CAUSE": 6
+      },
+      "case_inputs_sha256": "7040205c619bd4a371931547302ce594c0edee22f4a58f5cb0a8c2ec4d715908",
+      "seal_sha256": "024ccb67c54dc431d6b6a8643e053f160ea1564feb56f5be30e6fa491517d9b2",
+      "outputs_sha256": "4c97752de554f582fd9ff97f0fba6e7ac87d573f2f4120e598ce9760627e1fef",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+    },
+    {
+      "split": "test",
+      "iteration": "v1",
+      "kind": "real",
+      "n": 21,
+      "calls": 61,
+      "successful_calls": 61,
+      "finished_by_reason": {
+        "stop": 61
+      },
+      "median_call_seconds": 9.768,
+      "seconds_per_case_mean_by_arm": {
+        "original": 18.562,
+        "facts": 8.782,
+        "check": 8.782,
+        "repair": 16.651
+      },
+      "status_by_arm": {
+        "original": {
+          "RELEASED": 21
+        },
+        "facts": {
+          "RELEASED": 21
+        },
+        "check": {
+          "NEEDS_REVIEW": 19,
+          "AUTO_PASSED": 2
+        },
+        "repair": {
+          "NEEDS_REVIEW": 19,
+          "AUTO_PASSED": 2
+        }
+      },
+      "automatic_release_by_arm": {
+        "original": 21,
+        "facts": 21,
+        "check": 2,
+        "repair": 2
+      },
+      "repair_attempts": 19,
+      "repair_released_after_check_blocked": 0,
+      "initial_issue_cases": {
+        "HYPOTHESIS_EVIDENCE": 10,
+        "UNPARSED_KEY_PROSE": 9,
+        "UNQUALIFIED_CAUSE": 15
+      },
+      "final_issue_cases": {
+        "UNCLEAR_ABSTENTION": 1,
+        "UNPARSED_KEY_PROSE": 10,
+        "UNQUALIFIED_CAUSE": 14
+      },
+      "case_inputs_sha256": "d4c8e4716d3950f4e373a392be95a8324c60c3a5462b12049b8add3a3a54a5b2",
+      "seal_sha256": "92b659083ea72dd61c90effd6683b6b0eab2976e0e07aeec71b95d0269e8986d",
+      "outputs_sha256": "147f1f8ff9aa8798d08b79521db9d4ebcdbc93b84e340709bdedcf1fc00e90de",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+    },
+    {
+      "split": "test",
+      "iteration": "v1",
+      "kind": "controlled",
+      "n": 32,
+      "calls": 95,
+      "successful_calls": 95,
+      "finished_by_reason": {
+        "stop": 95
+      },
+      "median_call_seconds": 9.947,
+      "seconds_per_case_mean_by_arm": {
+        "original": 16.826,
+        "facts": 8.583,
+        "check": 8.583,
+        "repair": 16.774
+      },
+      "status_by_arm": {
+        "original": {
+          "RELEASED": 32
+        },
+        "facts": {
+          "RELEASED": 32
+        },
+        "check": {
+          "NEEDS_REVIEW": 31,
+          "AUTO_PASSED": 1
+        },
+        "repair": {
+          "AUTO_PASSED": 2,
+          "NEEDS_REVIEW": 30
+        }
+      },
+      "automatic_release_by_arm": {
+        "original": 32,
+        "facts": 32,
+        "check": 1,
+        "repair": 2
+      },
+      "repair_attempts": 31,
+      "repair_released_after_check_blocked": 1,
+      "initial_issue_cases": {
+        "HYPOTHESIS_EVIDENCE": 9,
+        "INTERVAL": 9,
+        "UNCLEAR_ABSTENTION": 2,
+        "UNPARSED_KEY_PROSE": 17,
+        "UNQUALIFIED_CAUSE": 18
+      },
+      "final_issue_cases": {
+        "INTERVAL": 9,
+        "UNCLEAR_ABSTENTION": 2,
+        "UNPARSED_KEY_PROSE": 19,
+        "UNQUALIFIED_CAUSE": 18
+      },
+      "case_inputs_sha256": "ee34e4393fc0707601f53322091b067422d8bdff91c2d03998db52f15f45b3ed",
+      "seal_sha256": "92b659083ea72dd61c90effd6683b6b0eab2976e0e07aeec71b95d0269e8986d",
+      "outputs_sha256": "ba6e752332c3141c9dfa08d975a54e0cb9e1e09eadbdb281a00b1557ba41f749",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+    }
+  ]
+}

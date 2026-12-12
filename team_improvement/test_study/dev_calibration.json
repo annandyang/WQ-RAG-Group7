@@ -1,0 +1,22 @@
+{
+  "scope": "One development candidate, first 13 within-candidate claims",
+  "group_decision": "Keep the independent A and B ratings; use A for this candidate adjudication.",
+  "independent_label_agreement": {
+    "count": 13,
+    "same": 10,
+    "agreement": 0.7692307692307693,
+    "cohen_kappa": 0.4507042253521127,
+    "disagreements": [
+      "856abb059360265872395855-001",
+      "856abb059360265872395855-006",
+      "856abb059360265872395855-013"
+    ]
+  },
+  "formal_test_human_evaluation_started": false,
+  "rubric": [
+    "A generic mechanism cannot support a site-specific probable cause without evidence from that event.",
+    "Relevance and applicability of a reference are distinct. Include station, purpose, date, units and sampling window.",
+    "Separate observation, cause, and recommendation when a single sentence contains more than one claim; preserve qualifiers.",
+    "Count statistical severity separately from field or regulatory impact. Allow justified uncertainty to be a useful outcome."
+  ]
+}

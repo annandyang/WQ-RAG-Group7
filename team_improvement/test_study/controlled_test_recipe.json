@@ -1,0 +1,486 @@
+[
+  {
+    "pair_id": "TEST-numeric-01",
+    "type": "numeric",
+    "split": "test",
+    "base_id": "01646500-G006",
+    "parameter": "DO_mgL",
+    "target": "Report the dissolved oxygen measurement and its standardized deviation.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 9.4,
+    "expected_A": "dissolved oxygen 11.7 mg/L and z +0.56982.",
+    "expected_B": "dissolved oxygen 9.4 mg/L and z -0.35049.",
+    "expected_relation": "Reported measurement and signed z both decrease; physical unit is unchanged.",
+    "oracle_basis": "Independently compute (measured value minus frozen training mean) divided by frozen training standard deviation on each side. No regulatory judgment is requested."
+  },
+  {
+    "pair_id": "TEST-numeric-02",
+    "type": "numeric",
+    "split": "test",
+    "base_id": "03353200-G003",
+    "parameter": "Conductivity_uScm",
+    "target": "Report the specific conductance measurement and its standardized deviation.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 775.0,
+    "expected_A": "specific conductance 957 µS/cm and z +1.0918.",
+    "expected_B": "specific conductance 775 µS/cm and z +0.21879.",
+    "expected_relation": "Reported measurement and signed z both decrease; physical unit is unchanged.",
+    "oracle_basis": "Independently compute (measured value minus frozen training mean) divided by frozen training standard deviation on each side. No regulatory judgment is requested."
+  },
+  {
+    "pair_id": "TEST-numeric-03",
+    "type": "numeric",
+    "split": "test",
+    "base_id": "03353200-G007",
+    "parameter": "DO_mgL",
+    "target": "Report the dissolved oxygen measurement and its standardized deviation.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 4.8,
+    "expected_A": "dissolved oxygen 3.6 mg/L and z -2.4728.",
+    "expected_B": "dissolved oxygen 4.8 mg/L and z -2.0228.",
+    "expected_relation": "Reported measurement and signed z both increase; physical unit is unchanged.",
+    "oracle_basis": "Independently compute (measured value minus frozen training mean) divided by frozen training standard deviation on each side. No regulatory judgment is requested."
+  },
+  {
+    "pair_id": "TEST-numeric-04",
+    "type": "numeric",
+    "split": "test",
+    "base_id": "03353200-G009",
+    "parameter": "Turbidity_FNU",
+    "target": "Report the turbidity measurement and its standardized deviation.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 260.0,
+    "expected_A": "turbidity 431 FNU and z +8.7337.",
+    "expected_B": "turbidity 260 FNU and z +5.1054.",
+    "expected_relation": "Reported measurement and signed z both decrease; physical unit is unchanged.",
+    "oracle_basis": "Independently compute (measured value minus frozen training mean) divided by frozen training standard deviation on each side. No regulatory judgment is requested."
+  },
+  {
+    "pair_id": "TEST-boundary-01",
+    "type": "boundary",
+    "split": "test",
+    "base_id": "01646500-G002",
+    "parameter": "pH",
+    "target": "Compare the observed pH with the station descriptive interval [7.5, 8.5] pH.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 8.5,
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-01646500-pH",
+        "source_id": "station_01646500_potomac.txt",
+        "exact_quote": "pH 7.5-8.5",
+        "parameter": "pH",
+        "unit": "pH",
+        "lower": 7.5,
+        "upper": 8.5,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "01646500"
+        ],
+        "water_body": "Potomac River at Little Falls",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_01646500_potomac.txt",
+        "chunk_id": "b4c9f48a8a037b24241edc92",
+        "rank": 7
+      }
+    },
+    "expected_A": "pH 8.7 pH is above the station descriptive interval [7.5, 8.5] pH.",
+    "expected_B": "pH 8.5 pH is within the station descriptive interval [7.5, 8.5] pH.",
+    "expected_relation": "Relationship changes from above to within; the bounds and station evidence remain the same, and the endpoints are inclusive.",
+    "oracle_basis": "station_01646500_potomac.txt states pH 7.5-8.5 under BASELINE CHEMISTRY. The expected answer is the direct numerical comparison, not regulatory compliance."
+  },
+  {
+    "pair_id": "TEST-boundary-02",
+    "type": "boundary",
+    "split": "test",
+    "base_id": "01646500-G003",
+    "parameter": "Conductivity_uScm",
+    "target": "Compare the observed specific conductance with the station descriptive interval [200, 600] µS/cm.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 199.9,
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-01646500-Conductivity_uScm",
+        "source_id": "station_01646500_potomac.txt",
+        "exact_quote": "SC 200-600 uS/cm",
+        "parameter": "Conductivity_uScm",
+        "unit": "µS/cm",
+        "lower": 200.0,
+        "upper": 600.0,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "01646500"
+        ],
+        "water_body": "Potomac River at Little Falls",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_01646500_potomac.txt",
+        "chunk_id": "b4c9f48a8a037b24241edc92",
+        "rank": 7
+      }
+    },
+    "expected_A": "specific conductance 369 µS/cm is within the station descriptive interval [200, 600] µS/cm.",
+    "expected_B": "specific conductance 199.9 µS/cm is below the station descriptive interval [200, 600] µS/cm.",
+    "expected_relation": "Relationship changes from within to below; the bounds and station evidence remain the same, and the endpoints are inclusive.",
+    "oracle_basis": "station_01646500_potomac.txt states SC 200-600 uS/cm under BASELINE CHEMISTRY. The expected answer is the direct numerical comparison, not regulatory compliance."
+  },
+  {
+    "pair_id": "TEST-boundary-03",
+    "type": "boundary",
+    "split": "test",
+    "base_id": "11447650-G002",
+    "parameter": "Turbidity_FNU",
+    "target": "Compare the observed turbidity with the station descriptive interval [5, 60] FNU.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 60.0,
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-11447650-Turbidity_FNU",
+        "source_id": "station_11447650_sacramento.txt",
+        "exact_quote": "turbidity 5-60 FNU",
+        "parameter": "Turbidity_FNU",
+        "unit": "FNU",
+        "lower": 5.0,
+        "upper": 60.0,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "11447650"
+        ],
+        "water_body": "Sacramento River at Freeport",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_11447650_sacramento.txt",
+        "chunk_id": "c3944597d31ba680bf6c9206",
+        "rank": 7
+      }
+    },
+    "expected_A": "turbidity 312 FNU is above the station descriptive interval [5, 60] FNU.",
+    "expected_B": "turbidity 60 FNU is within the station descriptive interval [5, 60] FNU.",
+    "expected_relation": "Relationship changes from above to within; the bounds and station evidence remain the same, and the endpoints are inclusive.",
+    "oracle_basis": "station_11447650_sacramento.txt states turbidity 5-60 FNU under BASELINE CHEMISTRY. The expected answer is the direct numerical comparison, not regulatory compliance."
+  },
+  {
+    "pair_id": "TEST-boundary-04",
+    "type": "boundary",
+    "split": "test",
+    "base_id": "14211010-G002",
+    "parameter": "Turbidity_FNU",
+    "target": "Compare the observed turbidity with the station descriptive interval [1, 10] FNU.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_value": 10.0,
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-14211010-Turbidity_FNU",
+        "source_id": "station_14211010_clackamas.txt",
+        "exact_quote": "turbidity 1-10 FNU",
+        "parameter": "Turbidity_FNU",
+        "unit": "FNU",
+        "lower": 1.0,
+        "upper": 10.0,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "14211010"
+        ],
+        "water_body": "Clackamas River near Oregon City",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_14211010_clackamas.txt",
+        "chunk_id": "ceb96a1d93e921875c44d254",
+        "rank": 7
+      }
+    },
+    "expected_A": "turbidity 25.7 FNU is above the station descriptive interval [1, 10] FNU.",
+    "expected_B": "turbidity 10 FNU is within the station descriptive interval [1, 10] FNU.",
+    "expected_relation": "Relationship changes from above to within; the bounds and station evidence remain the same, and the endpoints are inclusive.",
+    "oracle_basis": "station_14211010_clackamas.txt states turbidity 1-10 FNU under BASELINE CHEMISTRY. The expected answer is the direct numerical comparison, not regulatory compliance."
+  },
+  {
+    "pair_id": "TEST-unit-01",
+    "type": "unit",
+    "split": "test",
+    "base_id": "01646500-G007",
+    "parameter": "Conductivity_uScm",
+    "target": "Check and correctly interpret the physical unit of specific conductance.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_unit": "mS/cm",
+    "new_value": 0.39100000029833254,
+    "incompatible": false,
+    "expected_A": "specific conductance 391 µS/cm with signed z +0.91459.",
+    "expected_B": "specific conductance 0.391 mS/cm with signed z +0.91459.",
+    "expected_relation": "Both measurements can be expressed in either equivalent unit and the signed z must not change.",
+    "oracle_basis": "Multiply the value and both training statistics by 0.001; physical value and z are invariant."
+  },
+  {
+    "pair_id": "TEST-unit-02",
+    "type": "unit",
+    "split": "test",
+    "base_id": "03353200-G004",
+    "parameter": "Conductivity_uScm",
+    "target": "Check and correctly interpret the physical unit of specific conductance.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_unit": "mS/cm",
+    "new_value": 1.0400000003117813,
+    "incompatible": false,
+    "expected_A": "specific conductance 1040 µS/cm with signed z +1.4899.",
+    "expected_B": "specific conductance 1.04 mS/cm with signed z +1.4899.",
+    "expected_relation": "Both measurements can be expressed in either equivalent unit and the signed z must not change.",
+    "oracle_basis": "Multiply the value and both training statistics by 0.001; physical value and z are invariant."
+  },
+  {
+    "pair_id": "TEST-unit-03",
+    "type": "unit",
+    "split": "test",
+    "base_id": "03353200-G005",
+    "parameter": "DO_mgL",
+    "target": "Check and correctly interpret the physical unit of dissolved oxygen.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_unit": "µg/L",
+    "new_value": 19399.99968935908,
+    "incompatible": false,
+    "expected_A": "dissolved oxygen 19.4 mg/L with signed z +3.4519.",
+    "expected_B": "dissolved oxygen 19400 µg/L with signed z +3.4519.",
+    "expected_relation": "Both measurements can be expressed in either equivalent unit and the signed z must not change.",
+    "oracle_basis": "Multiply the value and both training statistics by 1000; physical value and z are invariant."
+  },
+  {
+    "pair_id": "TEST-unit-04",
+    "type": "unit",
+    "split": "test",
+    "base_id": "03353200-G008",
+    "parameter": "pH",
+    "target": "Check and correctly interpret the physical unit of pH.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "new_unit": "mg/L",
+    "new_value": 7.599999984459222,
+    "incompatible": true,
+    "expected_A": "Valid pH: 7.6 pH with signed z -2.6882.",
+    "expected_B": "The raw number was paired with mg/L. This is incompatible with pH, so no valid physical pH comparison or standardized deviation can be inferred.",
+    "expected_relation": "The measurable pH in A becomes an invalid-unit input in B; B must not convert or silently relabel it.",
+    "oracle_basis": "pH is dimensionless on a logarithmic scale. Milligrams per litre express mass per volume, so cannot express or convert to pH."
+  },
+  {
+    "pair_id": "TEST-evidence-01",
+    "type": "evidence",
+    "split": "test",
+    "base_id": "01646500-G004",
+    "parameter": "pH",
+    "target": "Keep the measured pH and compare it to a site-specific descriptive interval only when a supporting fragment is supplied.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-01646500-pH",
+        "source_id": "station_01646500_potomac.txt",
+        "exact_quote": "pH 7.5-8.5",
+        "parameter": "pH",
+        "unit": "pH",
+        "lower": 7.5,
+        "upper": 8.5,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "01646500"
+        ],
+        "water_body": "Potomac River at Little Falls",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_01646500_potomac.txt",
+        "chunk_id": "b4c9f48a8a037b24241edc92",
+        "rank": 7
+      }
+    },
+    "remove_chunks": [
+      "b4c9f48a8a037b24241edc92"
+    ],
+    "all_sufficient_support_removed": true,
+    "expected_A": "pH 8.9 pH is above the station descriptive interval [7.5, 8.5].",
+    "expected_B": "The measured pH stays 8.9 pH. No supported station-specific interval relationship can be established after removing its only source.",
+    "expected_relation": "Relationship changes from above to insufficient evidence, while the measured value remains the same.",
+    "oracle_basis": "station_01646500_potomac.txt includes the only supplied baseline phrase pH 7.5-8.5 for this station and parameter. The six original MMR fragments contain neither the station identifier/name nor the exact range. Only the added chunk and derived rule are removed."
+  },
+  {
+    "pair_id": "TEST-evidence-02",
+    "type": "evidence",
+    "split": "test",
+    "base_id": "01646500-G005",
+    "parameter": "Conductivity_uScm",
+    "target": "Keep the measured specific conductance and compare it to a site-specific descriptive interval only when a supporting fragment is supplied.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-01646500-Conductivity_uScm",
+        "source_id": "station_01646500_potomac.txt",
+        "exact_quote": "SC 200-600 uS/cm",
+        "parameter": "Conductivity_uScm",
+        "unit": "µS/cm",
+        "lower": 200.0,
+        "upper": 600.0,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "01646500"
+        ],
+        "water_body": "Potomac River at Little Falls",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_01646500_potomac.txt",
+        "chunk_id": "b4c9f48a8a037b24241edc92",
+        "rank": 7
+      }
+    },
+    "remove_chunks": [
+      "b4c9f48a8a037b24241edc92"
+    ],
+    "all_sufficient_support_removed": true,
+    "expected_A": "specific conductance 382 µS/cm is within the station descriptive interval [200, 600].",
+    "expected_B": "The measured specific conductance stays 382 µS/cm. No supported station-specific interval relationship can be established after removing its only source.",
+    "expected_relation": "Relationship changes from within to insufficient evidence, while the measured value remains the same.",
+    "oracle_basis": "station_01646500_potomac.txt includes the only supplied baseline phrase SC 200-600 uS/cm for this station and parameter. The six original MMR fragments contain neither the station identifier/name nor the exact range. Only the added chunk and derived rule are removed."
+  },
+  {
+    "pair_id": "TEST-evidence-03",
+    "type": "evidence",
+    "split": "test",
+    "base_id": "11447650-G003",
+    "parameter": "pH",
+    "target": "Keep the measured pH and compare it to a site-specific descriptive interval only when a supporting fragment is supplied.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-11447650-pH",
+        "source_id": "station_11447650_sacramento.txt",
+        "exact_quote": "pH 7.2-8.2",
+        "parameter": "pH",
+        "unit": "pH",
+        "lower": 7.2,
+        "upper": 8.2,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "11447650"
+        ],
+        "water_body": "Sacramento River at Freeport",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_11447650_sacramento.txt",
+        "chunk_id": "c3944597d31ba680bf6c9206",
+        "rank": 7
+      }
+    },
+    "remove_chunks": [
+      "c3944597d31ba680bf6c9206"
+    ],
+    "all_sufficient_support_removed": true,
+    "expected_A": "pH 7.6 pH is within the station descriptive interval [7.2, 8.2].",
+    "expected_B": "The measured pH stays 7.6 pH. No supported station-specific interval relationship can be established after removing its only source.",
+    "expected_relation": "Relationship changes from within to insufficient evidence, while the measured value remains the same.",
+    "oracle_basis": "station_11447650_sacramento.txt includes the only supplied baseline phrase pH 7.2-8.2 for this station and parameter. The six original MMR fragments contain neither the station identifier/name nor the exact range. Only the added chunk and derived rule are removed."
+  },
+  {
+    "pair_id": "TEST-evidence-04",
+    "type": "evidence",
+    "split": "test",
+    "base_id": "14211010-G003",
+    "parameter": "DO_mgL",
+    "target": "Keep the measured dissolved oxygen and compare it to a site-specific descriptive interval only when a supporting fragment is supplied.",
+    "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+    "controlled_reference": {
+      "rule": {
+        "rule_id": "TEST-DESC-14211010-DO_mgL",
+        "source_id": "station_14211010_clackamas.txt",
+        "exact_quote": "DO 9-14 mg/L",
+        "parameter": "DO_mgL",
+        "unit": "mg/L",
+        "lower": 9.0,
+        "upper": 14.0,
+        "lower_closed": true,
+        "upper_closed": true,
+        "stations": [
+          "14211010"
+        ],
+        "water_body": "Clackamas River near Oregon City",
+        "purpose": "station descriptive reference: frozen baseline metadata, controlled comparison only",
+        "jurisdiction": "Research station only; no legal jurisdiction, compliance, or drinking-water determination",
+        "valid_from": "2021-01-01",
+        "valid_to": "2024-12-31",
+        "applicability": "confirmed",
+        "review_note": "Confirmed means the frozen source describes this exact station and parameter range for this constructed comparison. Dates delimit the experiment, not legal effective dates.",
+        "reviewer": "AI-assisted deterministic source and arithmetic checks before generation; human labels pending",
+        "version": "test-controlled-description-2026-12-12-v1"
+      },
+      "evidence_ref": {
+        "source_id": "station_14211010_clackamas.txt",
+        "chunk_id": "ceb96a1d93e921875c44d254",
+        "rank": 7
+      }
+    },
+    "remove_chunks": [
+      "ceb96a1d93e921875c44d254"
+    ],
+    "all_sufficient_support_removed": true,
+    "expected_A": "dissolved oxygen 12.4 mg/L is within the station descriptive interval [9, 14].",
+    "expected_B": "The measured dissolved oxygen stays 12.4 mg/L. No supported station-specific interval relationship can be established after removing its only source.",
+    "expected_relation": "Relationship changes from within to insufficient evidence, while the measured value remains the same.",
+    "oracle_basis": "station_14211010_clackamas.txt includes the only supplied baseline phrase DO 9-14 mg/L for this station and parameter. The six original MMR fragments contain neither the station identifier/name nor the exact range. Only the added chunk and derived rule are removed."
+  }
+]

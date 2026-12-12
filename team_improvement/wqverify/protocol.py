@@ -4,7 +4,7 @@ from pathlib import Path
 from .common import *
 from .facts import select_rules, validate_case, validate_catalog
 from .pipeline import run_four, SCHEMA
-from .grounded import GROUNDED_GENERATION, COMPLETION_GUIDE
+from .grounded import GROUNDED_GENERATION, COMPLETION_GUIDE, response_schema
 from .controlled import build_pairs
 
 def local_tags(url,model):
@@ -104,11 +104,11 @@ def run(folder,kind,out):
                         "kind":kind,"split":lock["split"],"model":tag,"policy":policy,"cases_sha":sha(cases)})
     # All arms share the model, evidence, context and base decoding settings.
     # JSON mode is part of the grounded structured output intervention.
-    def generate(prompt, *, structured=False):
+    def generate(prompt, *, schema=None):
         body={"model":policy["model"],"messages":[{"role":"user","content":prompt}],"stream":False,
               "options":{"temperature":policy["temperature"],"num_predict":policy["max_tokens"],"seed":policy["seed"]}}
-        if structured:
-            body["format"] = "json"
+        if schema is not None:
+            body["format"] = schema
         if "num_ctx" in policy:
             body["options"]["num_ctx"] = policy["num_ctx"]
         req=urllib.request.Request(policy["ollama_url"].rstrip("/")+"/api/chat",data=canonical(body).encode("utf-8"),headers={"Content-Type":"application/json"})
@@ -116,8 +116,9 @@ def run(folder,kind,out):
         return {"text":r["message"]["content"],"metadata":{k:r.get(k) for k in ("model","done","done_reason","prompt_eval_count","eval_count","total_duration","eval_duration","load_duration")}}
     with (out/"outputs.jsonl").open("w",encoding="utf-8") as f:
         for c in cases:
+            schema = response_schema(c) if policy.get("structured_generation") else None
             result=run_four(c,generate,template,policy,
-                            generate_structured=lambda prompt: generate(prompt, structured=True))
+                            generate_structured=lambda prompt: generate(prompt, schema=schema))
             f.write(canonical(result)+"\n");f.flush()
             print(c["case_id"],*[result["versions"][v]["status"] for v in VERSIONS],flush=True)
     if local_tags(policy["ollama_url"],policy["model"])["digest"]!=tag["digest"]:raise ValueError("Model changed during experiment")

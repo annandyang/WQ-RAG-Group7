@@ -1,0 +1,36 @@
+{
+  "test_retrieval_sha256": "d4c8e4716d3950f4e373a392be95a8324c60c3a5462b12049b8add3a3a54a5b2",
+  "controlled_spec_sha256": "f2d4c08ab33efba05dca10c2db92f7aa2006d1a5456b1f6a4eafdc337b47634f",
+  "scope": "Controlled Test input construction. No model output accessed, no human labels or model-output ratings generated.",
+  "pair_count": 16,
+  "input_count": 32,
+  "base_count": 16,
+  "by_type": {
+    "numeric": 4,
+    "boundary": 4,
+    "unit": 4,
+    "evidence": 4
+  },
+  "by_base_station": {
+    "01646500": 6,
+    "03353200": 6,
+    "11447650": 2,
+    "14211010": 2
+  },
+  "supplied_descriptive_reference_count": 8,
+  "sources": {
+    "01646500": {
+      "source_id": "station_01646500_potomac.txt",
+      "chunk_id": "b4c9f48a8a037b24241edc92"
+    },
+    "11447650": {
+      "source_id": "station_11447650_sacramento.txt",
+      "chunk_id": "c3944597d31ba680bf6c9206"
+    },
+    "14211010": {
+      "source_id": "station_14211010_clackamas.txt",
+      "chunk_id": "ceb96a1d93e921875c44d254"
+    }
+  },
+  "classifier": "Source identity and scope checks, closed interval comparisons, and arithmetic performed outside the model-output verifier. Case spec and all original inputs fixed before generation."
+}

@@ -1,0 +1,15 @@
+{
+  "version": "dev-grounded-20261212-v4",
+  "model": "llama3:8b",
+  "ollama_url": "http://127.0.0.1:11434",
+  "temperature": 0.1,
+  "max_tokens": 2048,
+  "seed": 42,
+  "timeout_seconds": 300,
+  "value_atol": 0.0005,
+  "z_atol": 0.005,
+  "score_atol": 0.0005,
+  "dev_review_completed": false,
+  "num_ctx": 8192,
+  "structured_generation": "evidence_aliases_v2"
+}

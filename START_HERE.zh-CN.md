@@ -2,7 +2,7 @@
 
 这份说明回答三件事：版本如何保留、运行时用哪份代码、组员从哪里开始。
 
-当前进度：原方法复现已归档。本分支已收入田同学提供的[解释可靠性改进原型](team_improvement/README.md)，并完成[冻结数据接入和本地开发集试跑](team_improvement/dev_study/README.md)。双人试标和正式效果评估仍待完成。[改进范围与评价协议](docs/superpowers/specs/2026-12-09-wqrag-reliability-scope.md)记录了待确认的研究设计。
+当前进度。原方法复现已归档。田同学的解释可靠性原型、开发验证和正式留出机器实验均已完成。正式双人评分及 12 月 15 日现场展示待完成。组员可从[课程十项交付清单](docs/course_delivery/COURSE_REQUIREMENTS.zh-CN.md)、[项目结果报告](docs/course_delivery/PROJECT_REPORT.zh-CN.md)及[正式实验](team_improvement/test_study/README.md)查看证据和待办。
 
 ## 1. 一个仓库保留历史，工作区一次展开一版
 

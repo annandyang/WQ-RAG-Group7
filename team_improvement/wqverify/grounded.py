@@ -4,7 +4,7 @@ from .common import canonical
 from .facts import applicable
 from .verifier import SECTIONS, parse
 
-GROUNDED_GENERATION = "evidence_aliases_v1"
+GROUNDED_GENERATION = "evidence_aliases_v2"
 COMPLETION_GUIDE = """Return one JSON object with exactly two keys, relations and sections.
 relations maps each supplied confirmed reference ID to below, within, or above. If there are no confirmed references, return {}. Compare the supplied measurement to the reference; retain the reference scope.
 sections must contain cause, severity, regulatory, actions, and confidence. Each section has exactly mode, text, and evidence_ids. evidence_ids is a list of exact aliases shown with evidence, or [].
@@ -27,6 +27,32 @@ def input_rules(case):
         if not row.get("unit_invalid")
         for r in applicable(case, row["parameter"])
     }
+
+
+def response_schema(case):
+    """Constrain the JSON shape without supplying any interval judgment."""
+    def object_of(fields):
+        return {"type": "object", "properties": fields, "required": list(fields),
+                "additionalProperties": False}
+
+    aliases = list(evidence_aliases(case))
+    modes = {
+        "cause": ["hypothesis", "insufficient"] if aliases else ["insufficient"],
+        "severity": ["statistical", "insufficient"] if case["detector"]["score"] is not None else ["insufficient"],
+        "regulatory": ["reference_only", "insufficient"] if input_rules(case) else ["insufficient"],
+        "actions": ["recommendation"],
+        "confidence": ["uncertain", "insufficient"],
+    }
+    items = {"type": "string", "enum": aliases} if aliases else {"type": "string"}
+    evidence = {"type": "array", "items": items, "maxItems": min(2, len(aliases))}
+    sections = {
+        name: object_of({"mode": {"type": "string", "enum": modes[name]},
+                         "text": {"type": "string"}, "evidence_ids": evidence})
+        for name in SECTIONS
+    }
+    relations = {rid: {"type": "string", "enum": ["below", "within", "above"]}
+                 for rid in input_rules(case)}
+    return object_of({"relations": object_of(relations), "sections": object_of(sections)})
 
 
 def draft_prompt(case):
