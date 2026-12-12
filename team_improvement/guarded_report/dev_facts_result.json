@@ -1,0 +1,38 @@
+{
+  "cases": {
+    "controlled": 8,
+    "real": 6
+  },
+  "controlled_pairs_validated": 4,
+  "guarded_reports_validated": 28,
+  "human_labelled_effectiveness": "NOT_EVALUATED",
+  "oracle_checks_by_version": {
+    "check": 4,
+    "repair": 4
+  },
+  "output_statuses": {
+    "controlled": {
+      "check": {
+        "FACTS_ONLY": 8
+      },
+      "repair": {
+        "FACTS_ONLY": 8
+      }
+    },
+    "real": {
+      "check": {
+        "FACTS_ONLY": 6
+      },
+      "repair": {
+        "FACTS_ONLY": 6
+      }
+    }
+  },
+  "scope": "SEALED_DEV_DETERMINISTIC_REPORT_REPLAY",
+  "source_sha256": {
+    "controlled_outputs": "4c97752de554f582fd9ff97f0fba6e7ac87d573f2f4120e598ce9760627e1fef",
+    "real_outputs": "efe7d7682810ff2bf9079b07a9f115d5676330eca0a11e4285a6484536250067",
+    "seal_lock": "024ccb67c54dc431d6b6a8643e053f160ea1564feb56f5be30e6fa491517d9b2"
+  },
+  "status": "PASS"
+}

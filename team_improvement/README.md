@@ -13,6 +13,7 @@
 | --- | --- |
 | 仓库根目录的 `wqrag/` 与 `run_pipeline.py` | 作者的检测、检索和生成流程 |
 | [`wqverify/`](wqverify/) | 读取冻结数据和证据，比较原方法、事实整理版、检查提示版、检查纠错版 |
+| [`guarded_report/`](guarded_report/README.md) | 输出可复核事实，复核通过的模型解释可另附 |
 | [`config/`](config/) | 已见案例、参考规则、受控输入和实验协议模板 |
 | [`tests/`](tests/) 与 [`demo/`](demo/) | 测试用例和使用预设回复的演示 |
 
@@ -31,3 +32,5 @@ python -m unittest discover -s tests -v
 真实流程需要原复现环境、已有数据和索引，以及本地 Ollama 模型。原说明里的路径是示例。原复现电脑上的有效 Chroma 索引是 `D:\WQRAG_Runtime\chroma\2fad2c1fadda1a76`，证据输出路径宜使用 D 盘纯英文目录，以便工作副本能正常打开。冻结运行目录中同名的 `chroma_db` 曾创建失败，即使有 SQLite 文件也不应拿来运行。详情见[冻结复现报告](../team_reproduction/runs/full_reproduction_20261202/FINAL_REPRODUCTION_REPORT.zh-CN.md)。
 
 [开发集接入和试跑说明](dev_study/README.md)记录实际分组、本地 Llama 试跑、正式实验的准备状态及两位组员的试标入口。
+
+[正式冻结实验](test_study/README.md)记录四配置机器对照及独立事实评价的流程。[现有问题与进度](guarded_report/findings.zh-CN.md)逐项对照方案的三个痛点、证据、已完成改进和遗漏的评价。

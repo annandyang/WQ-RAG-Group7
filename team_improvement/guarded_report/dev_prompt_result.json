@@ -1,0 +1,42 @@
+{
+  "scope": "Dev only. Local prompt calls followed by deterministic replay. Independent quality ratings pending.",
+  "real": {
+    "scope": "Dev prompt-only probe. Model output passes automatic checks only.",
+    "kind": "real",
+    "n": 6,
+    "initial_baseline_passed": 0,
+    "prompt_probe_passed": 6,
+    "calls": 6,
+    "normal_stops": 6,
+    "seal_sha": "024ccb67c54dc431d6b6a8643e053f160ea1564feb56f5be30e6fa491517d9b2",
+    "baseline_output_sha": "efe7d7682810ff2bf9079b07a9f115d5676330eca0a11e4285a6484536250067",
+    "probe_code_sha": "04a3f4dd4d5b41e680bb56e7b197d3077fc81562b997ced00d0691ad4beedcc3",
+    "observations_available": 6,
+    "combined_auto_passed": 6,
+    "combined_facts_only": 0,
+    "issue_counts_before_program_owned_fields": {},
+    "issue_counts_after_program_owned_fields": {},
+    "trial_responses_sha": "06873d204131b70cf999918832ab387829f185afd2a692fb74bd836680db22da"
+  },
+  "controlled": {
+    "scope": "Dev prompt-only probe. Model output passes automatic checks only.",
+    "kind": "controlled",
+    "n": 8,
+    "initial_baseline_passed": 0,
+    "prompt_probe_passed": 5,
+    "calls": 8,
+    "normal_stops": 8,
+    "seal_sha": "024ccb67c54dc431d6b6a8643e053f160ea1564feb56f5be30e6fa491517d9b2",
+    "baseline_output_sha": "4c97752de554f582fd9ff97f0fba6e7ac87d573f2f4120e598ce9760627e1fef",
+    "probe_code_sha": "04a3f4dd4d5b41e680bb56e7b197d3077fc81562b997ced00d0691ad4beedcc3",
+    "observations_available": 8,
+    "combined_auto_passed": 8,
+    "combined_facts_only": 0,
+    "issue_counts_before_program_owned_fields": {
+      "UNPARSED_KEY_PROSE": 3,
+      "INTERVAL": 2
+    },
+    "issue_counts_after_program_owned_fields": {},
+    "trial_responses_sha": "4db32cf1e660bdf9a3533191392505dbaad3303b594b7aea2060c862a8c4a4b5"
+  }
+}
