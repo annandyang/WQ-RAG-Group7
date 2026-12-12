@@ -1,0 +1,132 @@
+{
+  "scope": "POST_HOC_RECHECK_OF_EXISTING_21_REAL_WINDOWS",
+  "quality_limit": "Recheck after the prior aggregate was known. Independent human text and cause assessment pending.",
+  "pilot": {
+    "n": 8,
+    "old_check_auto_passed": 0,
+    "old_repair_auto_passed": 0,
+    "new_auto_passed": 8,
+    "new_facts_only": 0,
+    "new_facts_reports": 8,
+    "transport_errors": 0,
+    "stop_responses": 8,
+    "cause_mode_of_released_explanations": {
+      "insufficient": 8
+    },
+    "new_issue_counts": {},
+    "human_quality": "NOT_EVALUATED",
+    "seconds_total_model_requests": 89.67
+  },
+  "all": {
+    "n": 21,
+    "old_check_auto_passed": 2,
+    "old_repair_auto_passed": 2,
+    "new_auto_passed": 21,
+    "new_facts_only": 0,
+    "new_facts_reports": 21,
+    "transport_errors": 0,
+    "stop_responses": 21,
+    "cause_mode_of_released_explanations": {
+      "insufficient": 21
+    },
+    "new_issue_counts": {},
+    "human_quality": "NOT_EVALUATED",
+    "seconds_total_model_requests": 208.67
+  },
+  "by_site": {
+    "01646500": {
+      "n": 10,
+      "old_check_auto_passed": 2,
+      "old_repair_auto_passed": 2,
+      "new_auto_passed": 10,
+      "new_facts_only": 0,
+      "new_facts_reports": 10,
+      "transport_errors": 0,
+      "stop_responses": 10,
+      "cause_mode_of_released_explanations": {
+        "insufficient": 10
+      },
+      "new_issue_counts": {},
+      "human_quality": "NOT_EVALUATED",
+      "seconds_total_model_requests": 103.98
+    },
+    "03353200": {
+      "n": 7,
+      "old_check_auto_passed": 0,
+      "old_repair_auto_passed": 0,
+      "new_auto_passed": 7,
+      "new_facts_only": 0,
+      "new_facts_reports": 7,
+      "transport_errors": 0,
+      "stop_responses": 7,
+      "cause_mode_of_released_explanations": {
+        "insufficient": 7
+      },
+      "new_issue_counts": {},
+      "human_quality": "NOT_EVALUATED",
+      "seconds_total_model_requests": 65.21
+    },
+    "11447650": {
+      "n": 2,
+      "old_check_auto_passed": 0,
+      "old_repair_auto_passed": 0,
+      "new_auto_passed": 2,
+      "new_facts_only": 0,
+      "new_facts_reports": 2,
+      "transport_errors": 0,
+      "stop_responses": 2,
+      "cause_mode_of_released_explanations": {
+        "insufficient": 2
+      },
+      "new_issue_counts": {},
+      "human_quality": "NOT_EVALUATED",
+      "seconds_total_model_requests": 20.79
+    },
+    "14211010": {
+      "n": 2,
+      "old_check_auto_passed": 0,
+      "old_repair_auto_passed": 0,
+      "new_auto_passed": 2,
+      "new_facts_only": 0,
+      "new_facts_reports": 2,
+      "transport_errors": 0,
+      "stop_responses": 2,
+      "cause_mode_of_released_explanations": {
+        "insufficient": 2
+      },
+      "new_issue_counts": {},
+      "human_quality": "NOT_EVALUATED",
+      "seconds_total_model_requests": 18.68
+    }
+  },
+  "facts_matching_sealed_input": 21,
+  "fact_audit_issues": {},
+  "human_evidence_support": "NOT_EVALUATED",
+  "human_useful_coverage": "NOT_EVALUATED",
+  "median_local_request_seconds": 9.53,
+  "provenance": {
+    "scope": "POST_HOC_RECHECK_OF_EXISTING_21_REAL_WINDOWS",
+    "seal_sha": "92b659083ea72dd61c90effd6683b6b0eab2976e0e07aeec71b95d0269e8986d",
+    "old_run_sha": "147f1f8ff9aa8798d08b79521db9d4ebcdbc93b84e340709bdedcf1fc00e90de",
+    "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+    "pilot_ids": [
+      "01646500-G002",
+      "01646500-G003",
+      "03353200-G003",
+      "03353200-G004",
+      "11447650-G002",
+      "11447650-G003",
+      "14211010-G002",
+      "14211010-G003"
+    ],
+    "batch_sha": "e3a3804cd810449205aab797c733a84d9376e2b7937837747d6ab09e5766bdaa",
+    "report_sha": "5a647e74b98a4100505834b75138518f221f60908f161b076e4f3bd2cca9a6a7",
+    "generation_sha": "3778bf2062f884648e52701fd45fa0fa6560aebd673488c8d46d9556f7a48980",
+    "prompt_sha": "809220b9fe2ddf504935009c5768efebde87f16f61f7a1debb9ed4fdf68722b5",
+    "pilot_min_auto_pass": 6
+  },
+  "private_output_digests": {
+    "pilot": "493dd9232312b2d7ebd722f83f4154a6cc0711d5899dd51b9eb826a33b931874",
+    "remaining": "e83150ab3251a398794913e7afdb35ce6a59889c831c9a49e00cb93cff92ce03"
+  }
+}

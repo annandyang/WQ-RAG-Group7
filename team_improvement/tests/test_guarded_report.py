@@ -4,6 +4,14 @@ from guarded_report.report import build_report, render_text
 from test_workflow import POL, case, enc, report
 
 
+def _audit_fixture():
+    sample = case()
+    sample["kind"] = "real"
+    sample["evidence"][0]["source_id"] = "synthetic-source"
+    sample["rules"][0].update(rule_id="synthetic-boundary", source_id="synthetic-source")
+    return sample
+
+
 class GuardedReportTests(unittest.TestCase):
     def test_blocked_explanation_preserves_observations_and_suppresses_text(self):
         c = case()
@@ -96,3 +104,23 @@ class GuardedReportTests(unittest.TestCase):
         state, issues = assess_narrative(c, enc(draft), POL)
         self.assertIn("UNPARSED_KEY_PROSE", {issue["code"] for issue in issues})
         self.assertEqual(build_report(c, state, policy=POL)["output_status"], "FACTS_ONLY")
+
+    def test_batch_audit_detects_reading_and_evidence_changes(self):
+        from guarded_report.batch_checks import audit_report
+
+        c = _audit_fixture()
+        actual = build_report(c)
+        self.assertEqual(audit_report(c, actual), [])
+        actual["observations"][3]["references"][0]["relation"] = "above"
+        self.assertTrue(audit_report(c, actual))
+        actual = build_report(c)
+        actual["observations"][3]["value"] = 9.1
+        self.assertTrue(audit_report(c, actual))
+
+    def test_batch_audit_rejects_blocked_model_content(self):
+        from guarded_report.batch_checks import audit_report
+
+        c = _audit_fixture()
+        actual = build_report(c)
+        actual["sections"] = {"cause": {"text": "The model guessed a specific cause."}}
+        self.assertTrue(audit_report(c, actual))

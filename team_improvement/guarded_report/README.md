@@ -35,3 +35,17 @@ python -m guarded_report --cases "$Run\dev.cases.json" --case-id 01646500-G010 -
 - [重放程序](replay_prompt.py)在实际模型草稿上接入确定字段，产出[首次机器摘要](dev_prompt_result.json)和[复跑摘要](dev_prompt_repeat.json)。首次试验之后改用直接环回连接，模型、提示和生成参数相同。
 - [三个原痛点与已验证范围](findings.zh-CN.md)包括原代码和原始反例的链接。
 - [事实报告核对](dev_facts_result.json)将新版事实报告接到旧版被拦截的草稿，检查两类场景五项观测及四对受控预期。
+
+## 原 21 个真实窗口的复跑
+
+2026 年 12 月 13 日。在原正式汇总已公开后，用新版复查同一批 21 个真实留出窗口。保持冻结观测、证据和模型，先取每站最早两组共 8 组，预先要求至少 6 组自动通过且无传输错误才继续。首批 8 组均通过，随后补跑其余 13 组。新版相对旧核验和纠错的自动放行数量为 **21/21 对 2/21**。独立事实检查逐行核对了五项测量、单位、异常统计、参考范围和来源，**21/21** 与冻结输入一致。每例只调用本地模型一次，单次请求中位数约 **9.5 秒**。
+
+**21 条解释都明确表示根因证据不足。** 自动放行及事实完整性不能给根因准确率或有用性评分。该批次是对既有事件的事后复跑，同一组的旧输出仍用于原正式研究。本机留存原始回复，仓库发布轻量摘要及校验摘要。[21 条复跑审计](real_recheck_20261213.json)
+
+在 team_improvement 目录使用本机已有的模型和旧实验封存目录。以下运行目录必须为新目录。
+
+```powershell
+python -m guarded_report.batch_compare --seal "$Previous\test_seal_v1" --old-run "$Previous\test_real_v1" --out "$Run\real_pilot"
+python -m guarded_report.batch_compare --seal "$Previous\test_seal_v1" --old-run "$Previous\test_real_v1" --after-pilot "$Run\real_pilot" --out "$Run\real_remaining"
+python -m guarded_report.audit_batch --seal "$Previous\test_seal_v1" --pilot "$Run\real_pilot" --remaining "$Run\real_remaining" --out "$Run\real_recheck.json"
+```
