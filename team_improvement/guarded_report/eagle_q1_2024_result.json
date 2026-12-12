@@ -1,0 +1,207 @@
+{
+  "selection": {
+    "scope": "eagle_q1_2024_temporal_holdout",
+    "station_id": "03353200",
+    "dates": [
+      "2024-01-01",
+      "2024-03-31"
+    ],
+    "clock": "naive station wall time, matching frozen preprocessing",
+    "source_columns": {
+      "Temperature_C": "312193_00010",
+      "Conductivity_uScm": "312203_00095",
+      "DO_mgL": "312185_00300",
+      "pH": "311036_00400",
+      "Turbidity_FNU": "247903_63680"
+    },
+    "inputs": {
+      "data/processed/station_03353200.npz": "c1d239f7dbde09d440eed620c5049d44c431b96bcce287de2ec0cd67df47ca24",
+      "results/detection_03353200.json": "ee921e213788a1a85d242a324e50c8306dcf669c02ec46462840346275d9ad39",
+      "results/scores_03353200.npz": "6659fafc601c3850abfafc3bfd9598e544c037b09e49f5370f5277dafc8ecf41",
+      "results/models/PatchTST_03353200.pt": "2033b84cafff277e19bcb207ae166e8dfb452349f19c2a16e7a2ba6283ef0d1a",
+      "download_completeness_03353200.json": "97648511cfe2caf3cf74e790a0c7d867fe03e261523ad283a40af602ac06d1c3",
+      "raw_responses/station_03353200_2024-01.rdb": "6536bc53c30ae10719e7472a333fe8030f6123176805be0ddcb03aa7a7ac3323",
+      "raw_responses/station_03353200_2024-02.rdb": "09ae17c717aec1d941df11ff39a5c51843ccad028b3da01ed2f83ec5c817a424",
+      "raw_responses/station_03353200_2024-03.rdb": "c8e2864ea3d6c71e2284a02be2badb0591235f70f2c9f5154c6a76fdfa7fd375"
+    },
+    "preparer_sha256": "a6ea11f5c73af62383e7b814c12ca739b23bf4349836395ec94ae48bc3c9d061",
+    "author_source_sha256": {
+      "config.py": "8f35060de05ffd03f64343826e19331826785ca8956238c9354d1e569d8d9bca",
+      "data_download.py": "613bd8296d92880e4eccd2db20a019e7e3ff697996d1a1e48a477a6cf6d16a8e",
+      "preprocessing.py": "5088e7ed85379e18f0d6d0134515795b83c7a847a1d09b66b083cf937bb2b707",
+      "detection.py": "584ba6d9797f36d55afcb65f5e7813356e61821e88fbea0f539d467935cd0592",
+      "explainer.py": "1ae62a48ffa923f78f8ca42169e95e984abd81471ece3fa931242ba742dd94ba",
+      "models.py": "d564cfc85045b094f345bdd202ea52a65d9668f1b1ca6f344166beb1b8c1a7bd"
+    },
+    "threshold": 0.0069205439649522305,
+    "frozen_test_end": "2023-07-19 11:30:00",
+    "old_score_check": {
+      "windows": 493,
+      "saved_alerts": 85,
+      "decision_disagreements": 0,
+      "max_absolute_score_delta": 0.0001901686191558838,
+      "bitwise_equal": false,
+      "historical_cpu_tolerance": {
+        "rtol": 0.0001,
+        "atol": 1e-06
+      },
+      "historical_cpu_tolerance_pass": false,
+      "device": "cpu",
+      "torch_version": "2.15.0+cpu"
+    },
+    "policy": "Frozen PatchTST weight, training mean/std, and threshold. Form 96-point windows at 24-point stride with the author preprocessing. Retain natural alarms with 95 intervals of 900 seconds, merge overlapping or touching windows, take maximum error per group and select at most the first eight groups chronologically. No model-output-based sampling.",
+    "training_performed": false,
+    "llm_calls": 0,
+    "counts": {
+      "raw": 8679,
+      "clean": 8630,
+      "windows": 356,
+      "continuous": 328,
+      "natural_alerts": 27,
+      "continuous_alerts": 23,
+      "groups": 5,
+      "selected": 5,
+      "selected_peaks_with_imputed_parameters": 0,
+      "scores_within_old_device_delta_of_threshold": 0
+    },
+    "groups": [
+      {
+        "group_id": "03353200-Q1-2024-G001",
+        "station_id": "03353200",
+        "start": "2024-01-06 12:00:00",
+        "end": "2024-01-08 05:45:00",
+        "members": [
+          22,
+          23,
+          24,
+          25
+        ],
+        "representative": 23,
+        "score": 0.012839745730161667,
+        "reason": "maximum reconstruction error; earliest start/index breaks ties",
+        "seen_members": [],
+        "split": "test",
+        "selected": true
+      },
+      {
+        "group_id": "03353200-Q1-2024-G002",
+        "station_id": "03353200",
+        "start": "2024-01-22 12:00:00",
+        "end": "2024-01-24 05:45:00",
+        "members": [
+          86,
+          87,
+          88,
+          89
+        ],
+        "representative": 88,
+        "score": 0.04289399832487106,
+        "reason": "maximum reconstruction error; earliest start/index breaks ties",
+        "seen_members": [],
+        "split": "test",
+        "selected": true
+      },
+      {
+        "group_id": "03353200-Q1-2024-G003",
+        "station_id": "03353200",
+        "start": "2024-01-25 06:00:00",
+        "end": "2024-01-27 05:45:00",
+        "members": [
+          97,
+          98,
+          99,
+          100,
+          101
+        ],
+        "representative": 98,
+        "score": 0.03078525885939598,
+        "reason": "maximum reconstruction error; earliest start/index breaks ties",
+        "seen_members": [],
+        "split": "test",
+        "selected": true
+      },
+      {
+        "group_id": "03353200-Q1-2024-G004",
+        "station_id": "03353200",
+        "start": "2024-03-04 18:15:00",
+        "end": "2024-03-06 12:00:00",
+        "members": [
+          251,
+          252,
+          253,
+          254
+        ],
+        "representative": 252,
+        "score": 0.0947643369436264,
+        "reason": "maximum reconstruction error; earliest start/index breaks ties",
+        "seen_members": [],
+        "split": "test",
+        "selected": true
+      },
+      {
+        "group_id": "03353200-Q1-2024-G005",
+        "station_id": "03353200",
+        "start": "2024-03-14 02:00:00",
+        "end": "2024-03-16 07:45:00",
+        "members": [
+          288,
+          289,
+          290,
+          291,
+          292,
+          293
+        ],
+        "representative": 290,
+        "score": 0.19844062626361847,
+        "reason": "maximum reconstruction error; earliest start/index breaks ties",
+        "seen_members": [],
+        "split": "test",
+        "selected": true
+      }
+    ],
+    "candidates_sha256": "7c96e1a7bca22ce716d410795f3f176f03dc6d91ab6f5cb69eca986c9c55b319",
+    "windows_sha256": "80042b9121311d5c7805433e5bed5bb3b072a3a8c16b5fe3f67571cd182c47bf"
+  },
+  "generation": {
+    "scope": "EAGLE_CREEK_2024Q1_TEMPORALLY_DISTINCT_SENSOR_SERIES",
+    "n": 5,
+    "audit_counts": {
+      "independent_facts_pass": 5,
+      "MODEL_AUTO_PASSED": 5,
+      "normal_model_stop": 5
+    },
+    "cause_modes": {
+      "insufficient": 5
+    },
+    "human_quality": "NOT_EVALUATED",
+    "elapsed_seconds": 41.92,
+    "freeze": {
+      "scope": "EAGLE_CREEK_2024Q1_TEMPORALLY_DISTINCT_SENSOR_SERIES",
+      "n": 5,
+      "reference_seal_sha": "92b659083ea72dd61c90effd6683b6b0eab2976e0e07aeec71b95d0269e8986d",
+      "source_candidates_sha": "7c96e1a7bca22ce716d410795f3f176f03dc6d91ab6f5cb69eca986c9c55b319",
+      "selection_sha": "d393c8b55ee138becc4361144f5873fe52eb9ee3ffe6f6811f7cab9fa0613345",
+      "cases_sha": "34b7964eae7b1d7c8b125a6fb1ad0f398425629e3b8e5619827b9911ab0e17b8",
+      "policy_sha": "0a2fc977c54e9473ddc0b4614c0aff492f7257d6d93980a30c60a9a58df7b325",
+      "model_digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+      "index_digest": "96849fbce5183beaeb795b5f009003de47fa7fbf5de9988a8803e0f8d330eaed",
+      "implementation": {
+        "temporal_eval.py": "6994df73c81c58fd6a317bc66e61e618473c19665aa00b99e30beff97c04b25b",
+        "local_explainer.py": "3778bf2062f884648e52701fd45fa0fa6560aebd673488c8d46d9556f7a48980",
+        "prompt_probe.py": "809220b9fe2ddf504935009c5768efebde87f16f61f7a1debb9ed4fdf68722b5",
+        "batch_checks.py": "eff1d0ea6542f5eb0a28f0de6c35bc6797fd235084713a3c187c12c898cd90ca",
+        "report.py": "5a647e74b98a4100505834b75138518f221f60908f161b076e4f3bd2cca9a6a7"
+      }
+    },
+    "private_outputs_sha": "34cbf436ac7c249b2fdf7430ad6fe2ae317d160d2ee1493baf59d58910169d63"
+  },
+  "evidence_sources": [
+    "01_EPA_National_Primary_Drinking_Water_Regulations.pdf",
+    "03_WHO_GDWQ_4th_Ed_First_Second_Addenda_2022.pdf",
+    "04_USGS_TM_1D3_Wagner_2006.pdf",
+    "05_USGS_Parameter_Code_Reference_00010_00095_00300_00400_63680.txt",
+    "El-Shafeiy_2023.pdf",
+    "Leigh_2019_preprint.pdf",
+    "Santos-Fernandez_2024.pdf"
+  ]
+}

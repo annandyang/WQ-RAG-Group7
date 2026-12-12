@@ -49,3 +49,17 @@ python -m guarded_report.batch_compare --seal "$Previous\test_seal_v1" --old-run
 python -m guarded_report.batch_compare --seal "$Previous\test_seal_v1" --old-run "$Previous\test_real_v1" --after-pilot "$Run\real_pilot" --out "$Run\real_remaining"
 python -m guarded_report.audit_batch --seal "$Previous\test_seal_v1" --pilot "$Run\real_pilot" --remaining "$Run\real_remaining" --out "$Run\real_recheck.json"
 ```
+
+## Eagle Creek 的独立日期检查
+
+使用以前下载但未进入旧解释实验的 2024 年第一季度档案。旧测试段结束于 2023 年 7 月。站点相同，浊度记录序列换为同参数编码的 247903_63680，因此这个检查包含时间与记录序列差异。保留原 Eagle Creek PatchTST 权重、训练均值和标准差及旧阈值。CPU 对旧 493 个窗口复算时分数存在设备差异，85 次报警的二元决定完全一致。本季度也没有分数落在已观察设备差值所覆盖的阈值邻域。
+
+356 个窗口出现 27 次模型报警，经连续性要求剩 23 个，按时间重叠合并成 5 组。5 组全部进入分析，代表位置的五项观测均有原始读数。老阈值触发的是统计报警。由于缺少确认事件标签，检验范围是面对新时段输入时，报告是否保持数据和证据边界。保留索引快照，以 CPU 从同一 6,450 片段离线检索并封存后，每组只调用本机 Llama 一次。
+
+```powershell
+python -m guarded_report.eagle_holdout --repo "$Source" --baseline "$Baseline" --out "$Run\eagle_q1_inputs"
+python -m guarded_report.temporal_eval prepare --candidates "$Run\eagle_q1_inputs\candidates.json" --selection "$Run\eagle_q1_inputs\selection.json" --reference-seal "$Previous\test_seal_v1" --repo "$Source" --index "$Index" --out "$Run\eagle_q1_frozen"
+python -m guarded_report.temporal_eval run --packet "$Run\eagle_q1_frozen" --out "$Run\eagle_q1_result"
+```
+
+5 组均通过自动核验，5 组实测字段经独立检查与冻结输入一致。5 组的解释均明确根因证据不足。人工证据支持度和解释可用性仍待评估。[新时段抽样与运行摘要](eagle_q1_2024_result.json)
