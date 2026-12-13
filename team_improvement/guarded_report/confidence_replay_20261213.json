@@ -1,0 +1,64 @@
+{
+  "scope": "POST_HOC_OFFLINE_REPLAY_OF_EXISTING_DRAFTS",
+  "new_model_calls": 0,
+  "representatives": {
+    "n": 21,
+    "v2_auto_passed": 21,
+    "clarified_auto_passed": 21,
+    "facts_audit_passed": 21,
+    "clarified_cases": []
+  },
+  "other_windows": {
+    "n": 123,
+    "v2_auto_passed": 122,
+    "clarified_auto_passed": 123,
+    "facts_audit_passed": 123,
+    "clarified_cases": [
+      {
+        "case_id": "01646500-G004-W0186",
+        "before": "Further evidence is needed to determine the confidence level.",
+        "after": "Event-level confidence is insufficient. Review field observations and instrument records for corroboration."
+      }
+    ]
+  },
+  "source_outputs": {
+    "representative_pilot": "493dd9232312b2d7ebd722f83f4154a6cc0711d5899dd51b9eb826a33b931874",
+    "representative_remaining": "e83150ab3251a398794913e7afdb35ce6a59889c831c9a49e00cb93cff92ce03",
+    "nonrepresentatives": "42493498c1b371f3dcc6cc366c909a3b8897564f93c763eac4063b34c90d2430"
+  },
+  "clarifier_sha": "db462612362326d8dab4e591b287e0f347fa0c0e30ecba891921ceda3f5fc650",
+  "dev_real_1": {
+    "n": 6,
+    "v2_auto_passed": 6,
+    "clarified_auto_passed": 6,
+    "facts_audit_passed": 6,
+    "clarified_cases": []
+  },
+  "dev_real_2": {
+    "n": 6,
+    "v2_auto_passed": 5,
+    "clarified_auto_passed": 6,
+    "facts_audit_passed": 6,
+    "clarified_cases": [
+      {
+        "case_id": "01646500-G001",
+        "before": "Further evidence is needed to determine the confidence level of this event.",
+        "after": "Event-level confidence is insufficient. Review field observations and instrument records for corroboration."
+      }
+    ]
+  },
+  "dev_controlled_1": {
+    "n": 8,
+    "v2_auto_passed": 8,
+    "clarified_auto_passed": 8,
+    "facts_audit_passed": 8,
+    "clarified_cases": []
+  },
+  "dev_controlled_2": {
+    "n": 8,
+    "v2_auto_passed": 8,
+    "clarified_auto_passed": 8,
+    "facts_audit_passed": 8,
+    "clarified_cases": []
+  }
+}

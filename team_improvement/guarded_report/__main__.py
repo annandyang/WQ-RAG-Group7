@@ -10,6 +10,7 @@ from wqverify.common import index_cases, load
 from wqverify.evaluation import results
 from wqverify.protocol import check_lock, local_tags
 
+from .confidence_clarification import generate_local_with_clarification
 from .local_explainer import generate_local
 from .report import build_report, render_text
 
@@ -24,11 +25,15 @@ def main():
     narrative = parser.add_mutually_exclusive_group()
     narrative.add_argument("--run-dir", type=Path, help="Attach a candidate from a verified frozen run")
     narrative.add_argument("--generate-local", action="store_true", help="Generate new narrative with local Ollama")
+    parser.add_argument("--clarify-confidence", action="store_true",
+                        help="Apply the isolated confidence-wording check during local generation")
     parser.add_argument("--version", choices=("check", "repair"), default="repair")
     parser.add_argument("--format", choices=("text", "json"), default="text")
     args = parser.parse_args()
     if (args.run_dir or args.generate_local) and not args.seal:
         parser.error("--run-dir and --generate-local each require --seal")
+    if args.clarify_confidence and not args.generate_local:
+        parser.error("--clarify-confidence requires --generate-local")
 
     cases, run, policy = None, None, None
     if args.run_dir:
@@ -54,7 +59,12 @@ def main():
             model = local_tags(policy["ollama_url"], policy["model"])
             if model["digest"] != load(args.seal / "LOCK.json")["model"]["digest"]:
                 parser.error("local model digest differs from seal")
-            report = generate_local(case, policy)
+            if args.clarify_confidence:
+                report, clarified = generate_local_with_clarification(case, policy)
+                if clarified:
+                    print("Confidence wording clarified from the existing abstention.", file=sys.stderr)
+            else:
+                report = generate_local(case, policy)
         except (URLError, TimeoutError):
             print("Local inference unavailable. Showing the confirmed input facts.", file=sys.stderr)
     if args.format == "json":
