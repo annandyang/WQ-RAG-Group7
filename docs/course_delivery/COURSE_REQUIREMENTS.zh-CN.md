@@ -1,65 +1,86 @@
-# WQ-RAG 小组项目课程要求与交付位置
+# 第 7 组 WQ-RAG 项目与课程十项要求对照
 
-课程：Artificial Intelligence for Software Engineering（AI4SE，MIAE10）。小组 7。核对日期：2026 年 12 月 12 日（北京时间）。这里记录已核实的成果和仍需要完成的人工作业，方便组内检查与答辩。
+MIAE10 · Artificial Intelligence for Software Engineering · 核对日期 2026 年 12 月 13 日（北京时间）
 
-## 课程原文与考核边界
+**当前进度。** 论文理解、首次展示准备、原方法复现、问题分析、方案设计、代码实现及责任分析均已有材料。实验已完成初版正式对照、V2 逐窗口补测及 V2.1 离线重放。正式人工评价、第二次课堂展示和课程提交待完成。
 
-- Chapter 1《AI for SE》（2026-09-07）PDF 第 6 页规定，2–3 人一组的课程项目占总评 **90%**，出勤另占 **10%**（WeMUST 及课堂点名）。项目包括 **2–3 次展示、2–3 次报告、设计／实现／评价，以及伦理、社会、法律和安全责任**。
-- Chapter 2《AI for SE》（2026-09-14）PDF 第 2 页列出下方十项任务，并指定用 **GitHub 组织小组项目**。选题应为 2026 年发表的 full paper 或 regular paper，来源为教师给定论文集，或符合要求的 AI／SE A 档会议／期刊。
-- 选用论文是 Gulzar Alam 与 I. Ihsanullah 的 *AI-enabled root-cause diagnosis of water quality anomalies in continuous monitoring networks using a retrieval-augmented generation (RAG) approach*，发表于 *Journal of Environmental Management* 416（2026），文章号 130753。[论文 DOI](https://doi.org/10.1016/j.jenvman.2026.130753)。论文首页确认年份与文章类型。教师给定名单和会议／期刊分档依据需以课堂发布为准。
-- 本组按 **12 月 15 日**准备第二次展示。两份上述课程 PDF 没有写这个日期或本组汇报时长。报告和展示的实际次数、老师接收或评分状态应以现场及课程平台记录为准。
+## 课程依据
 
-## 十项任务及证据
+- Chapter 1《AI for SE》（2026-09-07）第 6 页规定，2–3 人组队，项目占总评 **90%**，出勤占 **10%**。项目包括 **2–3 次展示、2–3 次报告**、方案设计与实现、实验评价和伦理、社会、法律及安全责任。
+- Chapter 2《AI for SE》（2026-09-14）第 2 页列出下面十项任务，并要求用 GitHub 组织小组项目。关于论文来源，以老师给定论文集和课堂公布的选题口径为准。
+- 本组选择 Alam 与 Ihsanullah 于 2026 年发表的 *AI-enabled root-cause diagnosis of water quality anomalies in continuous monitoring networks using a retrieval-augmented generation (RAG) approach*。第二次汇报日期按小组安排为 **12 月 15 日**。实际上课展示和提交状态以现场或课程平台记录为准。[选题论文](https://doi.org/10.1016/j.jenvman.2026.130753)
+
+## 十项任务
 
 ### 1. 阅读并理解论文
 
-**已形成材料。** 整理了论文的四站五参数监测、异常检测、检索、解释和评估流程，逐项对照论文表图和作者代码。这份对照也能帮助讲清原文的假设和本组工作边界。[论文和代码对照](../PAPER_ALIGNMENT.md) · [传感器相关范围澄清](../SENSOR_SCOPE.zh-CN.md)
+**已完成。** 整理了 USGS 水质监测、PatchTST 等检测方法、文献检索、生成解释和评分流程。逐项记录了论文表图、配置和作者实现的对应关系，以及主文和补充资料对站点的不同记载。[论文和代码对照](../PAPER_ALIGNMENT.md)
 
 ### 2. 准备论文展示
 
-**第一次展示材料已备齐。** 本机课题目录包含 `WQ-RAG_Group7.pptx`、32 页的 `WQ-RAG_Group7.pdf` 和 `WQ-RAG 最终PDF对应中文讲稿.docx`。封面注明论文及两位组员。第一次展示贡献说明位于 `presentation_contributions_20261209/output/WQ-RAG_Group7_Contributions_First_Presentation.pptx`。这些本机材料证明演示文档已准备，现场交付记录见第 9 项。
+**第一次展示材料已备齐。** 本机课题目录中保存了 WQ-RAG_Group7.pptx、32 页的 WQ-RAG_Group7.pdf 和中文讲稿，介绍论文目标、方法、数据与实验。两位成员的分工另有首次汇报贡献记录。
 
 ### 3. 复现论文
 
-**已完成原方法复现并保留差异。** 在四个实际站点完成 16 项检测实验、25 份文档的检索库、154 条本地生成解释、四配置消融、双模型比较和九张结果图。已审计报告明确记录主文 03351000 和补充 03353200 站号差异、生成样本不足和数据／知识库版本不一致。[原方法复现报告](../../team_reproduction/runs/full_reproduction_20261202/FINAL_REPRODUCTION_REPORT.zh-CN.md) · [检测结果 CSV](../../team_reproduction/runs/full_reproduction_20261202/results/tables/table3_detection_performance.csv) · [产物审计](../../team_reproduction/runs/full_reproduction_20261202/provenance/final_audit.json)
+**已完成原方法流程复现。** 四站四种检测器共 16 项检测实验，建立了包含 25 份文档的检索库，实际生成 154 条解释，并保留原方法的消融、双模型比较和九张图。复现报告记录了主文站号 03351000 与补充材料所用 03353200 的差异，以及样本数量和资料版本的差异。[复现报告](../../team_reproduction/runs/full_reproduction_20261202/FINAL_REPRODUCTION_REPORT.zh-CN.md) · [产物审计](../../team_reproduction/runs/full_reproduction_20261202/provenance/final_audit.json)
 
-### 4. 从现有方法发现问题
+### 4. 从现有方法找出问题
 
-**已形成可核查的研究问题。** 原复现的 Potomac 案例中，观测 pH 约为 7.5，模型将它解释为超出自己引用的 6.5–8.5。开发试标还发现，只指出一般文献里常见的高浊度成因，不能充分支持某次现场异常的具体归因。由此提出：在统一观测及证据的前提下，如何减少数值、单位、区间和引用方面的无据结论，同时保留可用解释？[原输出记录](../../team_reproduction/runs/full_reproduction_20261202/results/explanations/explanations_01646500.json) · [研究方案与已见案例隔离](../superpowers/specs/2026-12-09-wqrag-reliability-scope.md)
+**已明确三个问题并找到证据。**
+
+1. 数值、单位、区间可能出现矛盾。Potomac 案例的 pH 约为 7.50，原解释却称它超出自己引用的 6.5–8.5。
+2. 原关键词评分会漏掉事实错误。同一份有上述矛盾的解释仍得到整体分约 0.9167、监管线索分 1.0。
+3. 原流程直接保存生成结果，缺少生成后的核验、分流和有限修正。研究问题是如何减少可核对的错误，并保留能够安全提供的信息。
+
+[三个问题及原始证据](../../team_improvement/guarded_report/findings.zh-CN.md)
 
 ### 5. 设计解决方案
 
-**已形成方案。** 保留原检测器和固定证据，新解释层采用结构化事实、自动声明核验、风险拦截和最多一次反馈修正。四版本分别为原方法、事实整理版、检查提示版和检查纠错版。四站 249 个报警候选窗中 226 个通过连续性检查，形成 27 个不重叠组，按组留出 6 组 Dev 与 21 组 Test。主比较还设计 16 对受控输入。开发集用于调参，留出测试用于验证。[详细设计](../superpowers/specs/2026-12-09-wqrag-reliability-scope.md) · [实际分组统计](../../team_improvement/dev_study/pilot_results/station_counts.csv)
+**已完成。** 提出基于固定证据的 WQ-RAG 报警解释改进方法。原检测器负责出报警，解释层读取真实观测，用程序计算单位和区间，用规则核验模型正文。证据不足时保留原因判断，正文未通过时仍提供事实报告。V2.1 只在符合限定条件时澄清置信度措辞并重新核验。
+
+从 249 个报警窗口筛出 226 个连续窗口，按同站时间重叠合为 27 组。6 组用于开发，21 组用于正式测试。原方法、事实版、核验版和一次纠错版构成初版四配置对照。单因素受控实验另设 4 对开发输入、16 对正式留出输入，覆盖数值、边界、单位和证据删除。[研究方案](../superpowers/specs/2026-12-09-wqrag-reliability-scope.md) · [分组统计](../../team_improvement/dev_study/pilot_results/station_counts.csv) · [新版流程](../../team_improvement/guarded_report/README.md)
 
 ### 6. 实现方案
 
-**已实现并跑通开发及正式测试链路。** 本地 CLI 支持导出固定证据、构造蜕变测试、封存输入和配置、四版本生成、核验和一次修正、去标识评分材料以及审计。田同学提供的原型和后续本地验证分别留有 Git 记录。[实施入口](../../team_improvement/README.md) · [CLI 源码](../../team_improvement/wqverify/__main__.py) · [生成流程](../../team_improvement/wqverify/pipeline.py) · [自动核验](../../team_improvement/wqverify/verifier.py) · [自动测试](../../team_improvement/tests/test_workflow.py)
+**已完成可运行实现。** 初版实现了固定证据、声明核验、一次反馈和全量复查。V2 将数值关系、参考适用说明和检测分数是否可用交给程序，按核验结果附上模型解释或仅提供事实。V2.1 增加可选的置信度澄清，只有此前唯一问题是标准弃答的措辞不清时才触发，并重走原核验。代码覆盖单位换算、区间边界、证据删除、拦截与逐窗口统计。[本地运行入口](../../team_improvement/guarded_report/README.md) · [确定性事实报告](../../team_improvement/guarded_report/report.py) · [V2.1 澄清代码](../../team_improvement/guarded_report/confidence_clarification.py) · [测试](../../team_improvement/tests/)
 
 ### 7. 用实验验证
 
-**正式机器实验完成，正式独立人工核查待完成。** 冻结后使用本机 Llama-3-8B 跑完 21 个真实留出组与 16 对受控输入（32 条）。真实组核验版与纠错版各自动放行 2/21，纠错挽回 0 条。受控组由 1/32 增至 2/32，挽回 1 条。合计 156 次模型调用均返回，36 项自动测试通过。人工事实矛盾率、有效回答覆盖率和受控关系通过率有待两位组员分别完成正式匿名评分并裁决。Dev 试标 13 条，裁决前一致 10/13（76.9%，Cohen’s κ = 0.4507）；该候选的最终裁决按小组决定采用 A 表。[逐项状态](../../team_improvement/test_study/results/case_status.csv) · [正式运行审计](../../team_improvement/test_study/results/machine_results.json) · [重放与人审](../../team_improvement/test_study/README.md)
+**机器验证和复核已完成到下列范围，正式人工评价待完成。**
+
+| 样本与版本 | 实际结果 |
+| --- | --- |
+| V1 正式留出，21 个代表窗口 | 核验和单次纠错均自动通过 2/21。 |
+| V1 正式受控，16 对共 32 条输入 | 核验自动通过 1/32，单次纠错后 2/32。这是逐输入放行状态，整对是否满足预期关系尚待评价。 |
+| V2 真实开发，6 组 | 首次 6/6，复跑 5/6 自动通过。 |
+| V2／V2.1 受控开发，4 对共 8 条输入 | V2 两轮均自动通过 8/8，结构化结果两轮均满足 4/4 对预期关系。V2.1 对既有草稿离线复查，结果保持。 |
+| V2 正式组内逐窗口复跑 | 21/21 个代表、122/123 个非代表自动通过，合计 **143/144**。20/21 组所有窗口通过，144/144 份实测字段与冻结输入一致。 |
+| V2 Eagle Creek 新时段检查 | 2024 年第一季度、同站另一浊度记录序列，5/5 自动通过且实测字段一致。规模较小，结果单列。 |
+| V2.1 对同一批 144 份草稿离线重放 | **144/144** 自动通过。唯一改变的是窗口 186 的置信度措辞，模型新增调用为 0。 |
+
+144 个原样窗口属于 21 个时间组。143/144 是 V2 本地推理的原始结果，144/144 是事后离线重放的结果。它们分别反映逐窗口放行和修补效果。实测字段保真有独立程序检查。根因正确率、正文的证据支持度和有效回答覆盖率仍缺人工结果。V2/V2.1 在既有 **16 对正式受控输入**上的专门运行及配对评价待补。两位成员已完成一轮开发试标，13 条在裁决前一致 10 条，Cohen’s κ 为 0.4507；正式匿名评分尚待完成。
+
+[V1 正式运行](../../team_improvement/test_study/results/machine_results.json) · [V2 开发结果](../../team_improvement/guarded_report/dev_prompt_repeat.json) · [受控预期核对](../../team_improvement/guarded_report/dev_facts_result.json) · [真实窗口逐条记录](../../team_improvement/guarded_report/window_recheck_20261213.csv) · [V2.1 离线重放](../../team_improvement/guarded_report/confidence_replay_20261213.json) · [新时段检查](../../team_improvement/guarded_report/eagle_q1_2024_result.json) · [正式评分流程](../../team_improvement/test_study/README.md)
 
 ### 8. 分析伦理、社会、法律和安全责任
 
-**已形成责任分析。**
+**已完成书面分析，并落实到输出和评价。**
 
-- **伦理**：明确区分模型可核验陈述、独立人审标签和未证实的真实污染根因。保留两份原始评判、分歧和裁决记录，披露 AI 辅助，报告失败和漏拦均不删例。
-- **社会**：错误归因或过度报警可能误导公众和运营人员。展示中明确哪些是统计异常、哪些是候选根因，并同时报告拦截后的回答覆盖率。
-- **法律**：核对标准的管辖范围、用途、地点、时间、单位和采样条件。无法验证适用性时报告证据不足。核对论文、知识库资料、USGS 数据和第三方模型的许可、归属和再分发条件。仓库保存可重放摘要及设计记录，证据原文依其许可处理。
-- **安全**：把输出作为人工复核线索。禁止模型替代现场采样、法定判定或应急处置。法规依据、数值或引用有疑点时标记需复核。数值边界、单位和证据删除的受控案例覆盖典型误报风险。
+- **伦理**。报告区分实测数据、程序核验和人工判定。保留原始失败、独立评分和裁决，注明 AI 辅助。
+- **社会**。对可能影响公众及运营人员的归因保留不确定性，分别报告自动放行和证据支持。
+- **法律**。参考材料必须核对测站、水体用途、时间、管辖范围、单位和采样条件。站点描述性范围和监管标准分别解释。
+- **安全**。现场原因未确定时先说明证据不足，报告供人员复核。现场采样、合规判断和应急处置由相应责任方执行。
 
-[方案边界和限制](../superpowers/specs/2026-12-09-wqrag-reliability-scope.md) · [实施包风险说明](../../team_improvement/README.zh-CN.md)
+[项目报告的 ELSA 分析](PROJECT_REPORT.zh-CN.md#6-elsa-与研究责任) · [信心澄清及保留事实](../../team_improvement/guarded_report/README.md)
 
 ### 9. 展示本组成果
 
-**第一次展示材料已备齐，第二次展示材料已准备，现场展示待完成。** 第二次按小组计划于 12 月 15 日进行。课件和讲稿覆盖复现、pH 案例、实现代码、正式机器结果、限制和责任。讲稿按约 30 分钟准备，并有约 10 分钟问答。现场讲解和老师答问由组员完成。[第二次展示 PPT](WQ-RAG_Second_Presentation.pptx) · [分段讲稿与答问](PRESENTATION_GUIDE.zh-CN.md)
+**材料已有，课堂展示待完成。** 本组按 12 月 15 日准备第二次展示。课堂口径以本清单的分版本结果为准，能展示原 pH 反例、代码处理步骤、逐窗口结果及局限。先前的 PPT 和讲稿以 V1 实验为主。现场展示与问答由两位组员完成。[现有展示材料](WQ-RAG_Second_Presentation.pptx) · [现有讲稿](PRESENTATION_GUIDE.zh-CN.md)
 
 ### 10. 撰写论文或报告总结方法
 
-**书面报告已完成至机器实验阶段，正式人审结果与课程提交待完成。** 报告给出复现差异、研究问题、四版本方案、冻结协议、运行数据、局限以及伦理、社会、法律和安全责任。独立评分返回后补入一致性、分歧裁决与人工效果指标，再按课程安排交付。[项目报告](PROJECT_REPORT.zh-CN.md) · [原方法复现报告](../../team_reproduction/runs/full_reproduction_20261202/FINAL_REPRODUCTION_REPORT.zh-CN.md)
+**原复现报告和项目报告已成文，最新证据已有独立记录。** 现有项目报告记录了复现、研究问题、V1 正式对照方法及结果和责任分析。V2 逐窗口结果及 V2.1 离线重放放在当前清单和实验记录中。最终课程报告需引用这些新版结果，标记正式受控和人工评价状态，并按课程安排提交。[现有项目报告](PROJECT_REPORT.zh-CN.md) · [新版实验与重放说明](../../team_improvement/guarded_report/README.md)
 
-## GitHub 与本机资料
+## 交付位置
 
-团队仓库是 [annandyang/WQ-RAG-project](https://github.com/annandyang/WQ-RAG-project)。原作者版本在 `master`，已归档复现见 `codex/reproduction-baseline`，方案、实现、验证和交付清单在 `codex/improvements`。[起步说明](../../START_HERE.zh-CN.md) · [版本控制说明](../VERSION_CONTROL.zh-CN.md)
-
-课程 PDF、论文原文及未公开的完整实验产物留在本机 D 盘。助教或老师如需核对评分、规定的提交次数和选题来源，由课题组按课程平台要求提供记录。
+项目在 [annandyang/WQ-RAG-project](https://github.com/annandyang/WQ-RAG-project) 的 codex/improvements 分支。仓库保存代码、实验摘要、证据来源和本清单，课程讲义、论文全文和完整匿名评分材料保存在本机 D 盘。[仓库起步说明](../../START_HERE.zh-CN.md)
