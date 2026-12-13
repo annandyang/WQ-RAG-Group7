@@ -77,7 +77,7 @@ MIAE10 · Artificial Intelligence for Software Engineering · 核对日期 2026 
 
 ### 9. 展示本组成果
 
-**材料已有，课堂展示待完成。** 本组按 12 月 15 日准备第二次展示。课堂口径以本清单的分版本结果为准，能展示原 pH 反例、代码处理步骤、逐窗口结果及局限。先前的 PPT 和讲稿以 V1 实验为主。现场展示与问答由两位组员完成。[现有展示材料](WQ-RAG_Second_Presentation.pptx) · [现有讲稿](PRESENTATION_GUIDE.zh-CN.md)
+**第二次汇报材料已完成，课堂展示待完成。** 本组按 12 月 15 日准备。新版可编辑 PPT 共 22 页，包括 19 页主讲、两页 References 和一页问答。前 15 分钟由杨同学讲复现与问题，后 15 分钟由田同学讲代码改进、实验与责任分析。逐页中文讲者备注已放入 PPT。现场展示与问答由两位组员完成。[第二次汇报 PPT](WQ-RAG_Second_Presentation.pptx) · [汇报分工和计时](PRESENTATION_GUIDE.zh-CN.md)
 
 ### 10. 撰写论文或报告总结方法
 
