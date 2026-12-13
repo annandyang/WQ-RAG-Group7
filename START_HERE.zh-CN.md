@@ -11,7 +11,7 @@
 例如我们以后修改 wqrag/explainer.py：
 - 作者原版记录在 master 和 paper-source-a844eea 标签中。
 - 已完成复现的版本记录在 baseline-reproduced-2026-12-02 标签中。
-- 后续修改放在 codex/improvements 或组员各自的开发分支中。
+- 后续修改放在 improvements 或组员各自的开发分支中。
 
 不同历史版本由Git记录。切换分支或版本时，同一路径的文件显示被选中版本的内容；不是把所有版本的Python文件一起运行。作者原始入口会加载当前分支的 wqrag/。本分支另有独立的改进实验入口 `team_improvement/wqverify`，见下文。
 
@@ -37,7 +37,7 @@
 
 未设置WQRAG_LOCAL_BASELINE_HOME时，它默认调用原机D:/YXD/研究生/研一上/hrb/reproduction里的完整冻结基线；该环境变量可显式指定另一个D盘基线目录，但不会根据Git分支自动选择。需要执行算法阶段时，作者源码取自所选基线目录的source/WQ-RAG-master/wqrag。默认FromStage=report，只复核保存产物并重新生成报告，不导入算法包进行检测，也不重新训练检测器或调用LLM。
 
-即使当前Git分支切换到codex/improvements，这个入口仍使用所选外部基线目录，不会自动测试我们将来的改进。该脚本也不适用于组员刚clone的电脑。
+即使当前Git分支切换到improvements，这个入口仍使用所选外部基线目录，不会自动测试我们将来的改进。该脚本也不适用于组员刚clone的电脑。
 
 ### B. 作者原始总入口
 
@@ -68,7 +68,7 @@
 
 ## 4. 组员上手顺序
 
-1. 获得这个私有仓库的访问权限后，先从codex/improvements分支阅读本说明。
+1. 打开小组仓库后，先从 improvements 分支阅读本说明。
 2. 看复现报告，理解已有结论、实际样本数以及不能与论文数字完全对齐的原因。
 3. 在 wqrag/ 查看作者原流程，在 team_improvement/ 查看改进原型。查看代码和报告不需要先下载模型。
 4. 需要本地实验时，再按小组统一的环境、数据和入口准备运行条件。GitHub轻量包不包含完整运行环境或数据模型。
@@ -76,7 +76,7 @@
 
 组员如果要在D盘clone，可以从下面这条命令开始（登录的GitHub账号须已有访问权限）：
 
-    git clone -b codex/improvements https://github.com/annandyang/WQ-RAG-project.git D:\WQ-RAG-project
+    git clone -b improvements https://github.com/annandyang/WQ-RAG-Group7.git D:\WQ-RAG-Group7
 
 两个人若改同一文件的同一段，合并时可能需要解决冲突。Git会提示处理，不是运行时自动混用两个版本。组员不应直接覆盖他人的未提交修改或改动冻结基线。
 

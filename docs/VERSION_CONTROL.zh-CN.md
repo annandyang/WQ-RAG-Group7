@@ -12,9 +12,9 @@ Git不是每次保存文件就自动生成一个版本。
 
 - master：仍指向作者提交a844eeac24de096ee065ec682b517ebb1e2cd82d，未移动。
 - 标签 paper-source-a844eea：给作者原始版本命名。
-- codex/reproduction-baseline：增加本组复现材料与导航，作者核心源码不改。
+- reproduction-baseline：增加本组复现材料与导航，作者核心源码不改。
 - 标签 baseline-reproduced-2026-12-02：给本轮已核验基线命名；实验日期是12月2日，归档提交在12月8日。
-- codex/improvements：从这份基线出发的后续开发分支；目前没有新创新实现。
+- improvements：小组在复现基线上继续开发的分支，包含最终交付版本 V2.1。
 
 作者根目录仍保留，team_reproduction/集中存放本组脚本快照、报告和结果。根README仅增加导航，原说明仍在下方；LICENSE与CITATION保留。D盘原完整复现目录不受Git切换影响。
 
@@ -32,7 +32,7 @@ Git不是每次保存文件就自动生成一个版本。
 
 需要在旧版基础上另开调查分支时，可在工作区干净后：
 
-    git switch -c codex/review-baseline baseline-reproduced-2026-12-02
+    git switch -c review-baseline baseline-reproduced-2026-12-02
 
 已推送的改动默认用git revert新增一条撤销提交，保留先前历史；不会默认使用强制推送或删除历史的reset方式。上述命令只是说明，之后可以由我操作。
 

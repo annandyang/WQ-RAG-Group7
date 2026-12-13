@@ -68,7 +68,7 @@ MIAE10 · Artificial Intelligence for Software Engineering · 核对日期 2026 
 
 **已完成书面分析，并落实到输出和评价。**
 
-- **伦理**。报告区分实测数据、程序核验和人工判定。保留原始失败、独立评分和裁决，注明 AI 辅助。
+- **伦理**。报告区分实测数据、程序核验和人工判定。保留原始失败、独立评分和裁决。记录工具使用范围与组员分工。
 - **社会**。对可能影响公众及运营人员的归因保留不确定性，分别报告自动放行和证据支持。
 - **法律**。参考材料必须核对测站、水体用途、时间、管辖范围、单位和采样条件。站点描述性范围和监管标准分别解释。
 - **安全**。现场原因未确定时先说明证据不足，报告供人员复核。现场采样、合规判断和应急处置由相应责任方执行。
@@ -85,4 +85,4 @@ MIAE10 · Artificial Intelligence for Software Engineering · 核对日期 2026 
 
 ## 交付位置
 
-项目在 [annandyang/WQ-RAG-project](https://github.com/annandyang/WQ-RAG-project) 的 codex/improvements 分支。仓库保存代码、实验摘要、证据来源和本清单，课程讲义、论文全文和完整匿名评分材料保存在本机 D 盘。[仓库起步说明](../../START_HERE.zh-CN.md)
+项目在 [annandyang/WQ-RAG-Group7](https://github.com/annandyang/WQ-RAG-Group7) 的 improvements 分支。仓库保存代码、实验摘要、证据来源和本清单，课程讲义、论文全文和完整匿名评分材料保存在本机 D 盘。[仓库起步说明](../../START_HERE.zh-CN.md)
