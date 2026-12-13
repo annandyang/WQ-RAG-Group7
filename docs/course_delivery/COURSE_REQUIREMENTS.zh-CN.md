@@ -77,7 +77,7 @@ MIAE10 · Artificial Intelligence for Software Engineering · 核对日期 2026 
 
 ### 9. 展示本组成果
 
-**第二次汇报材料已完成，课堂展示待完成。** 本组按 12 月 15 日准备。新版可编辑 PPT 共 22 页，包括 19 页主讲、两页 References 和一页问答。前 15 分钟由杨同学讲复现与问题，后 15 分钟由田同学讲代码改进、实验与责任分析。逐页中文讲者备注已放入 PPT。现场展示与问答由两位组员完成。[第二次汇报 PPT](WQ-RAG_Second_Presentation.pptx) · [汇报分工和计时](PRESENTATION_GUIDE.zh-CN.md)
+**第二次汇报材料已更新，课堂展示待完成。** 28 页可编辑 PPT 包括 24 页主讲、两页 References、论文原架构图和问答。主讲前 15 分钟由杨同学讲论文方法、复现及问题，后 15 分钟由田同学讲分版本代码、真实输出、实验结果及责任分析。逐页中文讲者备注已放入 PPT。[第二次汇报 PPT](WQ-RAG_Second_Presentation.pptx) · [汇报分工和计时](PRESENTATION_GUIDE.zh-CN.md)
 
 ### 10. 撰写论文或报告总结方法
 
