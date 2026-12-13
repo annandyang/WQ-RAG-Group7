@@ -2,6 +2,8 @@
 
 MIAE10 · Artificial Intelligence for Software Engineering · 核对日期 2026 年 12 月 13 日（北京时间）
 
+**最终交付版本为 V2.1。** 本机生成时在 guarded_report 的命令中使用 --generate-local --clarify-confidence。V1 和 V2 作为对照及历史实测保留。V2.1 已实现可运行，已报告的 144/144 来自对现有草稿的离线核验。
+
 **当前进度。** 论文理解、首次展示准备、原方法复现、问题分析、方案设计、代码实现及责任分析均已有材料。实验已完成初版正式对照、V2 逐窗口补测及 V2.1 离线重放。正式人工评价、第二次课堂展示和课程提交待完成。
 
 ## 课程依据
@@ -58,7 +60,7 @@ MIAE10 · Artificial Intelligence for Software Engineering · 核对日期 2026 
 | V2 Eagle Creek 新时段检查 | 2024 年第一季度、同站另一浊度记录序列，5/5 自动通过且实测字段一致。规模较小，结果单列。 |
 | V2.1 对同一批 144 份草稿离线重放 | **144/144** 自动通过。唯一改变的是窗口 186 的置信度措辞，模型新增调用为 0。 |
 
-144 个原样窗口属于 21 个时间组。143/144 是 V2 本地推理的原始结果，144/144 是事后离线重放的结果。它们分别反映逐窗口放行和修补效果。实测字段保真有独立程序检查。根因正确率、正文的证据支持度和有效回答覆盖率仍缺人工结果。V2/V2.1 在既有 **16 对正式受控输入**上的专门运行及配对评价待补。两位成员已完成一轮开发试标，13 条在裁决前一致 10 条，Cohen’s κ 为 0.4507；正式匿名评分尚待完成。
+144 个原样窗口属于 21 个时间组。143/144 是 V2 本地推理的原始结果，144/144 是事后离线重放的结果。它们分别反映逐窗口放行和修补效果。实测字段保真有独立程序检查。根因正确率、正文的证据支持度和有效回答覆盖率仍缺人工结果。最终交付版 V2.1 在既有 **16 对正式受控输入**上的专门运行及配对评价待补。两位成员已完成一轮开发试标，13 条在裁决前一致 10 条，Cohen’s κ 为 0.4507；正式匿名评分尚待完成。
 
 [V1 正式运行](../../team_improvement/test_study/results/machine_results.json) · [V2 开发结果](../../team_improvement/guarded_report/dev_prompt_repeat.json) · [受控预期核对](../../team_improvement/guarded_report/dev_facts_result.json) · [真实窗口逐条记录](../../team_improvement/guarded_report/window_recheck_20261213.csv) · [V2.1 离线重放](../../team_improvement/guarded_report/confidence_replay_20261213.json) · [新时段检查](../../team_improvement/guarded_report/eagle_q1_2024_result.json) · [正式评分流程](../../team_improvement/test_study/README.md)
 
