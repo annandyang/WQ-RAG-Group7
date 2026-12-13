@@ -1,5 +1,7 @@
 # 组员第一次进入：先看这里
 
+从 [21 个正式测试组的完整名单和重算入口](team_improvement/dev_study/real_split/README.md) 可以追溯 V1 的 2/21 与 V2 的 21/21 对比所用样本。
+
 这份说明回答三件事：版本如何保留、运行时用哪份代码、组员从哪里开始。
 
 当前进度。原方法复现已归档。田同学的解释可靠性原型、开发验证和正式留出机器实验均已完成。正式双人评分及 12 月 15 日现场展示待完成。组员可从[课程十项交付清单](docs/course_delivery/COURSE_REQUIREMENTS.zh-CN.md)、[项目结果报告](docs/course_delivery/PROJECT_REPORT.zh-CN.md)及[正式实验](team_improvement/test_study/README.md)查看证据和待办。

@@ -1,9 +1,10 @@
 # Group 7：WQ-RAG 复现与后续改进
 
-本分支在作者源码上添加本组复现材料，尚未实现创新模块。作者master版本保持不变，原README正文保留在下面。
+本分支保存第 7 组的原方法复现、后续解释改进和对照实验。课程最终交付版本为 V2.1。下方保留作者的原始说明。
 
 - **[组员第一次进入：版本、目录与运行入口](START_HERE.zh-CN.md)**
-- [可靠性改进范围与评价协议（待确认，尚未实施）](docs/superpowers/specs/2026-12-09-wqrag-reliability-scope.md)
+- **[21 个正式测试组如何划分：完整名单与重算命令](team_improvement/dev_study/real_split/README.md)**
+- [可靠性改进范围与评价协议](docs/superpowers/specs/2026-12-09-wqrag-reliability-scope.md)
 - [小组复现入口：报告、实测表格和九张图](team_reproduction/README.md)
 - [Git分支、标签与如何找回版本](docs/VERSION_CONTROL.zh-CN.md)
 - [传感器相关内容为何不能笼统算创新](docs/SENSOR_SCOPE.zh-CN.md)
