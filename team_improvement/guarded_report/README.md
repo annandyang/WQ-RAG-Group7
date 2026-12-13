@@ -63,3 +63,16 @@ python -m guarded_report.temporal_eval run --packet "$Run\eagle_q1_frozen" --out
 ```
 
 5 组均通过自动核验，5 组实测字段经独立检查与冻结输入一致。5 组的解释均明确根因证据不足。人工证据支持度和解释可用性仍待评估。[新时段抽样与运行摘要](eagle_q1_2024_result.json)
+
+## 原正式测试组内的 123 个其他窗口
+
+原 21 个测试组共有 144 个连续报警窗口。固定原组归属、权重、分数和阈值后，逐一排除已跑的 21 个代表。其余 123 个窗口保留各自的观测和检测结果，以原索引及 MMR 设置取得六个片段。提示词、模型、报告构造和核验沿用 21 个代表窗口的 V2 复跑。每个窗口只请求一次本地模型。首批取每站时间最早的两个非代表窗口，后续补齐剩余窗口。代表和其他成员的自动状态分别记录，组内每个窗口都通过时才将全组计为全部通过。共享观测的窗口保留原组归属。批次同时记录实测事实保真和模型正文的自动状态，未取得根因真值或人工解释质量标签。
+
+```powershell
+python -m guarded_report.window_inputs --repo "$TeamRepo" --baseline "$Baseline" --export-dir "$PreviousDev\export_draft" --reference-seal "$Previous\test_seal_v1" --out "$Run\other_windows"
+python -m guarded_report.window_evidence --candidates "$Run\other_windows\candidates.json" --selection "$Run\other_windows\selection.json" --reference-seal "$Previous\test_seal_v1" --manifest "$PreviousDev\export_draft\manifest.DRAFT.json" --repo "$TeamRepo" --index "$Index" --out "$Run\other_windows_frozen"
+python -m guarded_report.window_check --packet "$Run\other_windows_frozen" --reference-seal "$Previous\test_seal_v1" --representative-summary "$OldV2Run\real_remaining\summary.json" --out "$Run\other_windows_run" --through 8
+python -m guarded_report.window_check --packet "$Run\other_windows_frozen" --reference-seal "$Previous\test_seal_v1" --representative-summary "$OldV2Run\real_remaining\summary.json" --out "$Run\other_windows_run" --through 123
+```
+
+实际补测 123 个非代表窗口，122 个自动通过，1 个只保留事实。独立实测字段核对通过 123/123。合并先前已跑代表，143/144 个窗口通过，20/21 组的全部窗口都通过。[逐窗口状态](window_recheck_20261213.csv) · [完整机器汇总](window_recheck_20261213.json)
