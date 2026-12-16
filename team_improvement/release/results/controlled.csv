@@ -2,192 +2,128 @@ model,case,version,released,facts,cause,action,issues
 llama3,TEST-numeric-01-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-01-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-01-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-numeric-01-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-numeric-01-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-01-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-01-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-numeric-01-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-numeric-02-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-02-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-02-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-numeric-02-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-numeric-02-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-02-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-02-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-numeric-02-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-numeric-03-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-03-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-03-A,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
+llama3,TEST-numeric-03-A,V2.2.1,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
 llama3,TEST-numeric-03-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-03-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-03-B,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
+llama3,TEST-numeric-03-B,V2.2.1,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
 llama3,TEST-numeric-04-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-04-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-04-A,V2.2,0,1,,,REVIEW_EVIDENCE
+llama3,TEST-numeric-04-A,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-numeric-04-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-04-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-numeric-04-B,V2.2,0,1,,,REVIEW_EVIDENCE
+llama3,TEST-numeric-04-B,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-01-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-01-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-01-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-boundary-01-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-01-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-01-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-01-B,V2.2,1,1,insufficient,Compare water temperature (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-boundary-01-B,V2.2.1,1,1,insufficient,Compare water temperature (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-02-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-02-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-02-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-boundary-02-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-02-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-02-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-02-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-boundary-02-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-03-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-03-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-03-A,V2.2,0,1,,,REVIEW_EVIDENCE
+llama3,TEST-boundary-03-A,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-03-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-03-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-03-B,V2.2,0,1,,,REVIEW_EVIDENCE
+llama3,TEST-boundary-03-B,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-04-A,V2,0,1,,,UNCLEAR_ABSTENTION
 llama3,TEST-boundary-04-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
 llama3,TEST-boundary-04-A,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-boundary-04-A,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-boundary-04-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-04-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-boundary-04-B,V2.2,0,1,,,REVIEW_EVIDENCE
+llama3,TEST-boundary-04-B,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-01-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-01-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-01-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-unit-01-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-01-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-01-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-01-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-unit-01-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-02-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-02-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-02-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-unit-02-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-02-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-02-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-02-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-unit-02-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-03-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-03-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-03-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-unit-03-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-03-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-03-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-03-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-unit-03-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-04-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-04-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-unit-04-A,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
+llama3,TEST-unit-04-A,V2.2.1,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
 llama3,TEST-unit-04-B,V2,1,1,insufficient,Check the recorded units against the instrument and request another measurement.,
 llama3,TEST-unit-04-B,V2.1,1,1,insufficient,Check the recorded units against the instrument and request another measurement.,
 llama3,TEST-unit-04-B,V2.2,1,1,insufficient,Check the recorded unit for pH before comparison.,
+llama3,TEST-unit-04-B,V2.2.1,1,1,insufficient,Check the recorded unit for pH before comparison.,
 llama3,TEST-evidence-01-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-01-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-01-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-evidence-01-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-evidence-01-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-01-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-01-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-evidence-01-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-evidence-02-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-02-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-02-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-evidence-02-A,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-evidence-02-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-02-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-02-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-evidence-02-B,V2.2.1,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-evidence-03-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-03-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-03-A,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-evidence-03-A,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-evidence-03-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-03-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-03-B,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-evidence-03-B,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-evidence-04-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-04-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-04-A,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
+llama3,TEST-evidence-04-A,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
 llama3,TEST-evidence-04-B,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-04-B,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
 llama3,TEST-evidence-04-B,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-numeric-01-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-01-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-01-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-numeric-01-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-01-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-01-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-numeric-02-A,V2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-numeric-02-A,V2.1,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-numeric-02-A,V2.2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-numeric-02-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-02-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-02-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-numeric-03-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-03-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-03-A,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
-mistral,TEST-numeric-03-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-03-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-03-B,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
-mistral,TEST-numeric-04-A,V2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-numeric-04-A,V2.1,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-numeric-04-A,V2.2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-numeric-04-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-04-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-numeric-04-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-boundary-01-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-01-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-01-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-boundary-01-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-01-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-01-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-boundary-02-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-02-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-02-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-boundary-02-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-02-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-02-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-boundary-03-A,V2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-boundary-03-A,V2.1,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-boundary-03-A,V2.2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-boundary-03-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-03-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-03-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-boundary-04-A,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
-mistral,TEST-boundary-04-A,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,
-mistral,TEST-boundary-04-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-boundary-04-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-04-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-boundary-04-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-unit-01-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-01-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-01-A,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-unit-01-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-01-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-01-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-unit-02-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-02-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-02-A,V2.2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-02-B,V2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-unit-02-B,V2.1,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-unit-02-B,V2.2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE
-mistral,TEST-unit-03-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-03-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-03-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-unit-03-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-03-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-03-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-unit-04-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-04-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-04-A,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,
-mistral,TEST-unit-04-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-04-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-unit-04-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-evidence-01-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-01-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-01-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-evidence-01-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-01-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-01-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-evidence-02-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-02-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-02-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-evidence-02-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-02-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-02-B,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,
-mistral,TEST-evidence-03-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-03-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-03-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-evidence-03-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-03-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-03-B,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-evidence-04-A,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-04-A,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-04-A,V2.2,0,1,,,REVIEW_EVIDENCE
-mistral,TEST-evidence-04-B,V2,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-04-B,V2.1,0,1,,,UNCLEAR_ABSTENTION
-mistral,TEST-evidence-04-B,V2.2,0,1,,,REVIEW_EVIDENCE
+llama3,TEST-evidence-04-B,V2.2.1,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,

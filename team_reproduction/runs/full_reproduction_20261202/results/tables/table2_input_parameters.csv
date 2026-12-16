@@ -1,6 +1,0 @@
-S.No,Parameter,USGS_Code,Unit,Internal_Column
-1,Temperature,00010,°C,Temperature_C
-2,SC,00095,µS/cm,Conductivity_uScm
-3,DO,00300,mg/L,DO_mgL
-4,pH,00400,—,pH
-5,Turbidity,63680,FNU,Turbidity_FNU

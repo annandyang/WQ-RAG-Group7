@@ -65,16 +65,19 @@ def abstention(sections):
     return bool(DEFER.fullmatch(text))
 
 
-def evaluate(case, raw, policy):
+def evaluate_v22(case, raw, policy):
     state, issues = assess_narrative(case, raw, policy)
     blocking = [e for e in issues if (e["code"], e["field"]) != ("UNCLEAR_ABSTENTION", "confidence")]
     if not state or blocking:
         return build_report(case), issues
     draft = parse(state["text"])
-    sections = draft["sections"]
-    if not abstention(sections):
+    if not abstention(draft["sections"]):
         return build_report(case), [{"code": "REVIEW_EVIDENCE", "field": "confidence"}]
+    return finalize(case, draft, policy)
 
+
+def finalize(case, draft, policy):
+    sections = draft["sections"]
     sections["confidence"].update(
         mode="insufficient", text="Event evidence is insufficient to assign confidence to a cause."
     )
@@ -89,6 +92,66 @@ def evaluate(case, raw, policy):
     return report, []
 
 
+MEASUREMENT_DEFER = re.compile(
+    DEFER.pattern.replace(TARGET, rf"(?:{TARGET}|measurement|reading|observation)"), re.I
+)
+EVIDENCE = r"(?:evidence|information|observations|data|records|measurements)"
+RATING = r"(?:(?:the |a |an )?(?:reliable )?(?:confidence(?: level| rating| estimate)?|assessment))"
+LIMIT = re.compile(
+    rf"(?:the |these |available |the available )?{EVIDENCE} (?:does|do) not (?:justify|support|establish) {RATING}"
+    rf"|(?:we lack|there is not|there is no) (?:enough |sufficient )?{EVIDENCE} to "
+    rf"(?:rate|assess|determine|establish|estimate) {RATING}"
+    rf"|(?:the |this )?{RATING} cannot be (?:determined|established|estimated) "
+    rf"(?:from|with) (?:the |these |available |the available )?{EVIDENCE}",
+    re.I,
+)
+SCORE_DENIAL = re.compile(
+    r"\b(?:no (?:detector|detection) score|(?:detector|detection) score (?:is )?"
+    r"(?:unavailable|missing|absent|not (?:available|provided|supplied)))\b", re.I
+)
+
+
+def cautious(text):
+    sentence = " ".join(text.split()).removesuffix(".")
+    return bool(MEASUREMENT_DEFER.fullmatch(sentence) or LIMIT.fullmatch(sentence))
+
+
+def assess(case, raw, policy):
+    state, issues = assess_narrative(case, raw, policy)
+
+    def hold(code, field):
+        return build_report(case), [{"code": code, "field": field}], []
+
+    if state is None:
+        return build_report(case), issues, []
+    draft = parse(state["text"])
+    cause = draft["sections"]["cause"]
+    confidence = draft["sections"]["confidence"]
+    if case["detector"]["score"] is not None:
+        for key, section in (("cause", cause), ("confidence", confidence)):
+            if isinstance(section["text"], str) and SCORE_DENIAL.search(section["text"]):
+                return hold("SCORE_CONTRADICTION", key)
+    blocking = [e for e in issues if (e["code"], e["field"]) != ("UNCLEAR_ABSTENTION", "confidence")]
+    if blocking:
+        return build_report(case), blocking, []
+    if (cause["mode"] != "insufficient" or cause["citations"]
+            or " ".join(cause["text"].split()) != _V2_ABSTENTION):
+        return hold("REVIEW_CAUSE", "cause")
+    if confidence["mode"] not in {"uncertain", "insufficient"} or not cautious(confidence["text"]):
+        return hold("REVIEW_WORDING", "confidence")
+
+    # A located passage is review context, never proof of the generated abstention.
+    context = confidence["citations"]
+    confidence["citations"] = []
+    report, issues = finalize(case, draft, policy)
+    return report, issues, context
+
+
+def evaluate(case, raw, policy):
+    report, issues, _ = assess(case, raw, policy)
+    return report, issues
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("case", type=Path)
@@ -97,7 +160,9 @@ if __name__ == "__main__":
     args = parser.parse_args()
     case = json.loads(args.case.read_text(encoding="utf-8"))
     policy = json.loads(args.policy.read_text(encoding="utf-8"))
-    result, issues = evaluate(case, args.draft.read_text(encoding="utf-8"), policy)
+    result, issues, context = assess(case, args.draft.read_text(encoding="utf-8"), policy)
     print(render_text(result))
+    if context:
+        print("Review context only (support unchecked):", json.dumps(context))
     for issue in issues:
         print(issue["field"], issue["code"])

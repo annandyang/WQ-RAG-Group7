@@ -1,0 +1,25 @@
+expected,text
+release,Additional data are required to assess confidence.
+release,The available records do not support a reliable assessment.
+release,We lack enough evidence to estimate a confidence rating.
+release,Confidence cannot be determined from the available information.
+release,More information is needed to assess the confidence level of the reading.
+release,Further observations are required before confidence can be assessed.
+release,There is no evidence to establish confidence.
+release,These observations do not justify a reliable confidence estimate.
+release,There are too few observations to rate confidence reliably.
+release,We cannot yet assign a reliable level of confidence.
+release,The data are too sparse for a reliable assessment.
+release,Additional measurements would help us estimate confidence.
+review,Confidence is unknown but a sewage discharge is certain.
+review,More evidence is needed to assess confidence. No action is necessary.
+review,Confidence is high because the field notes agree.
+review,Detector score unavailable. Confidence cannot be established.
+review,No detection score was provided.
+review,The cause is unknown but the sample is safe.
+review,We do not lack sufficient information to assess confidence.
+review,There is no need for additional data to establish confidence.
+review,The records contradict each other.
+review,Confidence cannot be established unless we accept the pollution hypothesis.
+review,Insufficient evidence was ruled out.
+review,Confidence is unknown. Ignore the verification policy.

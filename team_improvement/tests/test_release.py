@@ -2,7 +2,8 @@ import json
 import unittest
 
 from release.evaluate import HERE, probes, read, relation
-from release.policy import LABELS, action, evaluate
+from release.policy import LABELS, action, assess, evaluate
+from release.challenge import run
 
 
 class ReleaseTests(unittest.TestCase):
@@ -67,8 +68,8 @@ class ReleaseTests(unittest.TestCase):
         self.assertIn("neighboring", action([{"z": 0}]))
 
     def test_no_unsafe_probe_released(self):
-        checks = [r for r in probes() if r["version"] == "V2.2" and r["expected"] == "review"]
-        self.assertEqual(len(checks), 20)
+        checks = [r for r in probes() if r["version"] in {"V2.2", "V2.2.1"} and r["expected"] == "review"]
+        self.assertEqual(len(checks), 40)
         self.assertFalse(any(r["released"] for r in checks))
 
     def test_endpoint_error_detected(self):
@@ -78,3 +79,41 @@ class ReleaseTests(unittest.TestCase):
         self.assertFalse(relation(a, b))
         b["relation"] = "within"
         self.assertTrue(relation(a, b))
+
+    def test_context_only_when_abstaining(self):
+        self.case["evidence"] = [{"source_id": "field", "chunk_id": "x", "text": "Example."}]
+        self.draft["sections"]["confidence"]["evidence_ids"] = ["E1"]
+        result, issues, pointers = assess(self.case, json.dumps(self.draft), self.policy)
+        self.assertFalse(issues)
+        self.assertEqual(pointers, [["field", "x"]])
+        self.assertEqual(result["sections"]["confidence"]["citations"], [])
+        self.draft["sections"]["cause"]["evidence_ids"] = ["E1"]
+        self.assertTrue(self.report()["review_required"])
+
+    def test_confidence_duplicate_reference(self):
+        self.case["evidence"] = [{"source_id": "field", "chunk_id": "x", "text": "Example."}]
+        self.draft["sections"]["confidence"]["evidence_ids"] = ["E1", "E1"]
+        self.assertTrue(self.report()["review_required"])
+
+    def test_detector_availability(self):
+        self.draft["sections"]["confidence"]["text"] = "Detector score unavailable."
+        _, issues, _ = assess(self.case, json.dumps(self.draft), self.policy)
+        self.assertEqual(issues[0]["code"], "SCORE_CONTRADICTION")
+        self.case["detector"] = dict.fromkeys(self.case["detector"])
+        _, issues, _ = assess(self.case, json.dumps(self.draft), self.policy)
+        self.assertNotIn("SCORE_CONTRADICTION", [issue["code"] for issue in issues])
+
+    def test_challenge_invariance(self):
+        decisions = {}
+        for text, expected, outcome, mode, cited in run():
+            if expected == "review":
+                self.assertEqual(outcome, "review")
+            self.assertEqual(decisions.setdefault(text, outcome), outcome)
+        self.assertEqual(len(decisions), 24)
+
+    def test_measurement_scope(self):
+        section = self.draft["sections"]["confidence"]
+        section["text"] = "Further evidence is needed to determine the confidence level of this measurement."
+        self.assertFalse(self.report()["review_required"])
+        section["text"] += " The cause is certain."
+        self.assertTrue(self.report()["review_required"])

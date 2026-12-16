@@ -1,33 +1,28 @@
-# Confidence and action checks (V2.2)
+# Llama 3 8B | V2.2.1
 
-From team_improvement on Python 3.11, run the following commands. No model or network access is needed.
+From team_improvement run python -B -m release.evaluate for the saved decisions and paired checks, and python -B -m release.challenge for additional language tests.
 
-    python -B -m release.evaluate
-    python -B -m release.policy release/example_case.json release/example_draft.json
-    python -B -m unittest discover -s tests
+## What changed
 
-## Decision rule
+The cause must still match the prompt's no-cause statement without citations. A full-sentence grammar checks the confidence statement. More expressions of evidential limits and generic references to a measurement are recognized. A claim that the detector score is missing when it is present triggers a dedicated issue. Other unresolved or conflicting language still requires review.
 
-The program keeps the checked readings when it withholds a narrative. It accepts a narrow class of abstentions. The cause must use the abstention supplied by the prompt. Cited confidence claims, hypotheses and conflicting or unfamiliar text require review. A full-statement grammar accepts a limited set of requests for further evidence under either confidence label. The code then records insufficient confidence, checks the report again and independently audits its fields. This is a restricted text policy without a semantic entailment model.
+Previously a reference on a cautious confidence sentence prevented release. Now the alias must resolve uniquely to a supplied passage. The revised policy keeps that pointer in a separate review trace, with support marked as unassessed. No unverified reference is attached to the normalized abstention. Explicit causes and unsupported claims cannot use this path. The report passes through the original verifier and a separate measurement audit again.
 
-The follow-up names the channel with the largest absolute standardized deviation at the selected time and its sign. Ties retain all matching channels. Invalid units have priority. This rule ranks review targets. It does not attribute detector error to a channel or infer a cause.
+## Paired replay
 
-## Data and interpretation
+| Metric | V2.2 | V2.2.1 |
+|---|---:|---:|
+| Released narratives, real windows | 141/144 | 144/144 |
+| All members released, real groups | 19/21 | 21/21 |
+| Measurement fields pass, real windows | 144/144 | 144/144 |
+| Controlled inputs released | 27/32 | 32/32 |
+| Required relations | 16/16 | 16/16 |
+| Correct relation and two releases | 13/16 | 16/16 |
 
-- [pairs.csv](results/pairs.csv) records the targeted fields before and after transformation. The two dev runs each reuse four pairs. For the 16 test pairs, V1 uses the final repair draft even if withheld. V2 onward use the fact record available to the reviewer. The comparison routine checks the closed intervals used in this study. The application also handles open bounds.
-- [controlled.csv](results/controlled.csv) contains model-specific decisions on the 32 inputs. A relation can hold when a narrative is withheld. The output named both requires a valid relation and two released narratives.
-- [windows.csv](results/windows.csv) contains the 144 Llama windows and 21 Mistral representatives under each policy. Complete groups are measured only for Llama.
-- [availability.csv](results/availability.csv) records an exploratory exact-phrase check for a denial of detector score availability in the confidence field. The score was supplied in all real prompts.
-- [runs.csv](results/runs.csv) records the 85 new local calls, elapsed request times and digests. The 144 Llama drafts were reused. No model was rerun between policies.
-- [probes.csv](probes.csv) contains four development sentences and 20 evaluation sentences, each tested under two labels with the same uncited abstention. The fixture uses a development reading with retrieval removed. These are visible software tests. They cannot measure field error rates.
+We inspected the failures before changing the policy and reused the same drafts. The original visible probes now have the expected decisions under both labels. A later stress test uses 24 more sentences with two labels and with or without a reference. All 48 review decisions were withheld. Of 48 cautious inputs, 32 were accepted. Four of 12 cautious sentences remain unrecognized in every setting. These hand-designed checks do not estimate population error rates.
 
-## Local generation
+## Evidence
 
-The following commands use the original sealed inputs, archived drafts and local Ollama service. Use a new output directory for each run.
-
-    python -m release.generate SEAL DRAFTS
-    python -m release.export SEAL ARCHIVE DRAFTS OUTPUT
-
-SEAL points to test_seal_v1 next to test_controlled_v1, dev_seal_v4 and the two guarded_prompt_controlled_v* folders. ARCHIVE contains real_pilot, real_remaining, other_windows_frozen and other_windows_run. Model requests use the same frozen prompt, temperature 0.1 and seed 42. The archive contains raw text and retrieval context and stays local. Public tables support checking the counts and paired comparisons independently of inference. The public example exercises the actual policy.
-
-The experiment was exploratory. The controlled set and several model outputs were inspected during development. Confidence phrases were chosen before implementation, but were visible to the authors. No independent test-set human ratings are claimed.
+- [Eight changes](results/changes.csv), [review pointers](results/context.csv), [real windows](results/windows.csv), [controlled decisions](results/controlled.csv), [A/B fields](results/pairs.csv), [detector availability](results/availability.csv) and [original local run digest](results/runs.csv).
+- The review target is the largest absolute standardized deviation at the selected time. Recommendations distinguish the channel and direction. Their usefulness has not been independently rated.
+- Use python -m release.generate SEAL DRAFTS for new local controlled drafts and python -m release.export SEAL ARCHIVE DRAFTS OUTPUT for replay. The original sealed run folders and private retrieval contexts are required for generation and full export. SEAL is test_seal_v1 with sibling test_controlled_v1, dev_seal_v4 and guarded_prompt_controlled_v1 and v2. ARCHIVE contains real_pilot, real_remaining, other_windows_frozen and other_windows_run. The offline commands above need none of these private files.

@@ -11,7 +11,7 @@ from guarded_report.local_explainer import assess_narrative
 from guarded_report.report import build_report
 from wqverify.verifier import parse
 
-from .policy import evaluate
+from .policy import evaluate, evaluate_v22
 
 HERE = Path(__file__).resolve().parent
 
@@ -26,6 +26,8 @@ def lines(path):
 
 def save(path, rows):
     with path.open("w", newline="", encoding="utf-8") as stream:
+        if not rows:
+            return
         writer = csv.DictWriter(stream, list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
@@ -35,8 +37,9 @@ def compare(case, raw, policy):
     for version, assess in (("V2", assess_narrative), ("V2.1", assess_with_clarification)):
         state, issues, *_ = assess(case, raw, policy)
         yield version, build_report(case, state, policy=policy), issues
-    report, issues = evaluate(case, raw, policy)
-    yield "V2.2", report, issues
+    for version, check in (("V2.2", evaluate_v22), ("V2.2.1", evaluate)):
+        report, issues = check(case, raw, policy)
+        yield version, report, issues
 
 
 def probes():
@@ -179,7 +182,7 @@ def summarize(folder):
               "representatives", sum(int(r["released"]) for r in reps), "/", len(reps), "actions",
               len({r["action"] for r in accepted}), "causes", dict(Counter(r["cause"] for r in accepted)))
     for key, records in groups(rows("availability.csv"), "model"):
-        fields = ["draft_denies_score", "V2_denial_released", "V2.1_denial_released", "V2.2_denial_released"]
+        fields = ["draft_denies_score", "V2_denial_released", "V2.1_denial_released", "V2.2_denial_released", "V2.2.1_denial_released"]
         print(*key, {f: sum(int(r[f]) for r in records) for f in fields})
     for key, records in groups(list(probes()), "version"):
         results = Counter()

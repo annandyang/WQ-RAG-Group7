@@ -1,0 +1,9 @@
+case,kind,before,after,confidence,references,handling
+TEST-numeric-04-A,controlled,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the confidence level of this event.,1,context_only
+TEST-numeric-04-B,controlled,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the confidence level of this event.,1,context_only
+TEST-boundary-03-A,controlled,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the confidence level of this measurement.,0,wording
+TEST-boundary-03-B,controlled,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the confidence level of this measurement.,0,wording
+TEST-boundary-04-B,controlled,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the cause and severity of the event.,1,context_only
+03353200-G009-W0490,real,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the confidence level of this event.,2,context_only
+11447650-G002-W0806,real,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the confidence level of this event.,1,context_only
+11447650-G002-W0807,real,FACTS_ONLY,MODEL_AUTO_PASSED,Further evidence is needed to determine the confidence level of this event.,1,context_only

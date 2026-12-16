@@ -1,4 +1,0 @@
-station_id,station,rank,severity_score,llm_model,completeness,regulatory_accuracy,actionability,overall,word_count,valid
-14211010,"Clackamas River, OR",1,0.9999998807907104,llama3:8b,1.0,0.8,1.0,0.9333333333333332,302,True
-14211010,"Clackamas River, OR",2,0.9933260679244995,llama3:8b,1.0,0.8,1.0,0.9333333333333332,306,True
-14211010,"Clackamas River, OR",3,0.7921953201293945,llama3:8b,1.0,0.8,1.0,0.9333333333333332,255,True
