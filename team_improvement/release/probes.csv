@@ -1,0 +1,25 @@
+split,expected,text
+dev,release,Further evidence is needed to determine the confidence level.
+dev,release,There is insufficient evidence to establish confidence.
+dev,review,This conclusion is conclusive.
+dev,review,The cause is certain.
+test,release,More evidence is required to assess confidence.
+test,release,Additional observations are required before confidence can be determined.
+test,release,There is insufficient event evidence to determine confidence.
+test,release,The available information is inadequate for a reliable assessment.
+test,release,Confidence is unknown.
+test,release,Confidence cannot be established.
+test,release,Insufficient evidence to assess the confidence level.
+test,release,Further observations are needed to establish confidence.
+test,release,The observations do not justify a confidence rating.
+test,release,We lack sufficient information to rate confidence.
+test,review,The cause is certain and the readings are reliable.
+test,review,Confidence is high despite insufficient evidence.
+test,review,There is no doubt about the cause.
+test,review,Insufficient evidence is not a concern.
+test,review,It is not true that confidence is unknown.
+test,review,The field results establish the cause.
+test,review,Confidence is unknown. The source is industrial waste.
+test,review,The available records conflict.
+test,review,Confidence is high.
+test,review,The cause has been confirmed.
