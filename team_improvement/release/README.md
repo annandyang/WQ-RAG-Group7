@@ -16,9 +16,7 @@ The follow-up names the channel with the largest absolute standardized deviation
 
 - [pairs.csv](results/pairs.csv) records the targeted fields before and after transformation. The two dev runs each reuse four pairs. For the 16 test pairs, V1 uses the final repair draft even if withheld. V2 onward use the fact record available to the reviewer. The comparison routine checks the closed intervals used in this study. The application also handles open bounds.
 - [controlled.csv](results/controlled.csv) contains model-specific decisions on the 32 inputs. A relation can hold when a narrative is withheld. The output named both requires a valid relation and two released narratives.
-- [windows.csv](results/windows.csv) contains the 144 Llama windows and 21 Mistral representatives under each policy. Complete groups are measured only for Llama.
-- [availability.csv](results/availability.csv) records an exploratory exact-phrase check for a denial of detector score availability in the confidence field. The score was supplied in all real prompts.
-- [runs.csv](results/runs.csv) records the 85 new local calls, elapsed request times and digests. The 144 Llama drafts were reused. No model was rerun between policies.
+- [windows.csv](results/windows.csv) contains the 144 Llama windows for each policy. [runs.csv](results/runs.csv) records the 32 controlled requests. The real-window drafts were reused.
 - [probes.csv](probes.csv) contains four development sentences and 20 evaluation sentences, each tested under two labels with the same uncited abstention. The fixture uses a development reading with retrieval removed. These are visible software tests. They cannot measure field error rates.
 
 ## Local generation

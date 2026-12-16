@@ -1,6 +1,6 @@
 {
   "created_at_utc": "2026-12-01T19:50:37.021101+00:00",
-  "failed_audit_archive": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_audit.failed_table7_csv_blank_33001a472490.json",
+  "failed_audit_archive": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_audit.failed_table7_csv_blank_33001a472490.json",
   "failed_audit_sha256": "33001a472490803ed5f86c9c4ff561b32abc4dbe3e3a9a10001e2c9b360b0fe0",
   "failed_check": {
     "name": "table7_original_statistical_extreme_counts",
@@ -8,7 +8,7 @@
     "file": "table7_extreme_events.csv",
     "error": "DataFrame.iloc[:, 2] (column name=\"Dominant Parameter\") NA mask are different\n\nDataFrame.iloc[:, 2] (column name=\"Dominant Parameter\") NA mask values are different (20.0 %)\n[index]: [0, 1, 2, 3, 4]\n[left]:  [False, False, False, False, False]\n[right]: [False, False, False, False, True]"
   },
-  "changed_file": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\finalize_full_reproduction.py",
+  "changed_file": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\finalize_full_reproduction.py",
   "changed_file_sha256": "5ab54e65e07080d50daef8bcb3517ef785fae6883a948308bd7667b5b663faa7",
   "scope": "Only table7_extreme_events.csv uses keep_default_na=False; all numeric values still compared at original tolerances; other tables retain original NA parser behavior",
   "ast": "passed",
@@ -26,7 +26,7 @@
       "rtol": 1e-09,
       "atol": 1e-12
     },
-    "table_path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\tables\\table7_extreme_events.csv",
+    "table_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\tables\\table7_extreme_events.csv",
     "table_sha256": "754e8886b93fbae515e3bed44dd012fee8c73350751cb232fef7cc0e25e06d0e"
   }
 }

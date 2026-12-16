@@ -12,11 +12,11 @@
     "commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
     "private_canonical_recursive_trees_identical": true,
     "compared_entries": 74,
-    "local_source": "D:/YXD/研究生/研一上/hrb/reproduction/source/WQ-RAG-master",
+    "local_source": "D:/YXD/\u7814\u7a76\u751f/\u7814\u4e00\u4e0a/hrb/reproduction/source/WQ-RAG-master",
     "manifest": "source_tree_manifest.json",
     "provenance": "source_provenance.json"
   },
-  "run_root": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+  "run_root": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202",
   "completed_scope": {
     "author_supplement_station_ids": [
       "01646500",
@@ -56,15 +56,15 @@
   },
   "reports": [
     {
-      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\FINAL_RESULT.zh-CN.md",
+      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\FINAL_RESULT.zh-CN.md",
       "sha256_at_closure": "3fadce2e82c8cc6488aab09cd53a7159e4ee51931c401d3847867428dd5f9cc9"
     },
     {
-      "path": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\FINAL_REPRODUCTION_REPORT.zh-CN.md",
+      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\FINAL_REPRODUCTION_REPORT.zh-CN.md",
       "sha256_at_closure": "157b7fa2e4c54dcfc03bf487260d304907472d9c643a8f13944172ff10c4a5dc"
     }
   ],
-  "final_audit": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_audit.json",
+  "final_audit": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_audit.json",
   "important_limits": [
     "Printed main-text site03351000 has no required historical WQ data; author supplement03353200 is explicitly Eagle Creek, not the same White River gauge.",
     "Eagle original first-series parser limits effective cleaned coverage to2023-07; no coalescing modification was applied.",
@@ -80,6 +80,6 @@
     "rented_gpu_used": false,
     "task_created_ollama_processes_remaining_at_closure": 0
   },
-  "historical_initial_reports": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_closure_history",
-  "replay_entry": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\run_full_reproduction.ps1"
+  "historical_initial_reports": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\final_closure_history",
+  "replay_entry": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\run_full_reproduction.ps1"
 }
