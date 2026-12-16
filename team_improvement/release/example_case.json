@@ -1,0 +1,59 @@
+{
+  "station_id": "01646500",
+  "station_name": "Potomac River, DC",
+  "timestamp": "2024-07-02 17:00:00",
+  "window_index": 111,
+  "peak_step": 36,
+  "observations": [
+    {
+      "parameter": "Temperature_C",
+      "unit": "\u00b0C",
+      "value": 29.200000304252534,
+      "z": 1.3114062547683716,
+      "mean": 17.14020119699439,
+      "std": 9.196081735471221
+    },
+    {
+      "parameter": "Conductivity_uScm",
+      "unit": "\u00b5S/cm",
+      "value": 321.9999998458947,
+      "z": -0.0778389498591423,
+      "mean": 327.4118595865699,
+      "std": 69.52637144345502
+    },
+    {
+      "parameter": "DO_mgL",
+      "unit": "mg/L",
+      "value": 16.299999885834676,
+      "z": 2.4104223251342773,
+      "mean": 10.275926397555248,
+      "std": 2.499177602806117
+    },
+    {
+      "parameter": "pH",
+      "unit": "pH",
+      "value": 9.299999976217125,
+      "z": 4.802237033843994,
+      "mean": 8.219630502144252,
+      "std": 0.2249721257944822
+    },
+    {
+      "parameter": "Turbidity_FNU",
+      "unit": "FNU",
+      "value": 9.800000024448417,
+      "z": 0.06244521960616112,
+      "mean": 8.6728755465003,
+      "std": 18.049812060183864
+    }
+  ],
+  "detector": {
+    "score": 0.057307057082653046,
+    "threshold": 0.005564498249441385,
+    "severity": 0.3768175542354584
+  },
+  "case_id": "DEV-CONFIDENCE",
+  "split": "dev",
+  "kind": "real",
+  "evidence": [],
+  "rules": []
+}

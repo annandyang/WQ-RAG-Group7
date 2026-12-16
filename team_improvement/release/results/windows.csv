@@ -1,0 +1,496 @@
+model,case,version,released,facts,cause,action,issues,group,representative
+llama3,01646500-G002,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G002,1
+llama3,01646500-G002,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G002,1
+llama3,01646500-G002,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G002,1
+llama3,01646500-G003,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,1
+llama3,01646500-G003,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,1
+llama3,01646500-G003,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G003,1
+llama3,03353200-G003,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G003,1
+llama3,03353200-G003,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G003,1
+llama3,03353200-G003,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G003,1
+llama3,03353200-G004,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,1
+llama3,03353200-G004,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,1
+llama3,03353200-G004,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,1
+llama3,11447650-G002,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,1
+llama3,11447650-G002,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,1
+llama3,11447650-G002,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,1
+llama3,11447650-G003,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,1
+llama3,11447650-G003,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,1
+llama3,11447650-G003,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G003,1
+llama3,14211010-G002,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,1
+llama3,14211010-G002,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,1
+llama3,14211010-G002,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G002,1
+llama3,14211010-G003,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,1
+llama3,14211010-G003,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,1
+llama3,14211010-G003,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,1
+llama3,01646500-G004,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,1
+llama3,01646500-G004,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,1
+llama3,01646500-G004,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,1
+llama3,01646500-G005,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,1
+llama3,01646500-G005,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,1
+llama3,01646500-G005,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G005,1
+llama3,01646500-G006,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,1
+llama3,01646500-G006,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,1
+llama3,01646500-G006,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G006,1
+llama3,01646500-G007,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G007,1
+llama3,01646500-G007,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G007,1
+llama3,01646500-G007,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G007,1
+llama3,01646500-G008,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,1
+llama3,01646500-G008,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,1
+llama3,01646500-G008,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G008,1
+llama3,01646500-G009,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,1
+llama3,01646500-G009,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,1
+llama3,01646500-G009,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G009,1
+llama3,01646500-G011,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,1
+llama3,01646500-G011,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,1
+llama3,01646500-G011,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,1
+llama3,01646500-G012,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,1
+llama3,01646500-G012,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,1
+llama3,01646500-G012,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G012,1
+llama3,03353200-G005,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,1
+llama3,03353200-G005,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,1
+llama3,03353200-G005,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,1
+llama3,03353200-G006,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,1
+llama3,03353200-G006,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,1
+llama3,03353200-G006,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,1
+llama3,03353200-G007,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G007,1
+llama3,03353200-G007,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G007,1
+llama3,03353200-G007,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,,03353200-G007,1
+llama3,03353200-G008,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,1
+llama3,03353200-G008,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,1
+llama3,03353200-G008,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,,03353200-G008,1
+llama3,03353200-G009,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,1
+llama3,03353200-G009,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,1
+llama3,03353200-G009,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,03353200-G009,1
+llama3,01646500-G002-W0165,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G002,0
+llama3,01646500-G002-W0165,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G002,0
+llama3,01646500-G002-W0165,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G002,0
+llama3,01646500-G003-W0169,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,0
+llama3,01646500-G003-W0169,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,0
+llama3,01646500-G003-W0169,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G003,0
+llama3,03353200-G004-W0367,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0367,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0367,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G004-W0368,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0368,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0368,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,11447650-G002-W0799,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0799,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0799,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,0
+llama3,11447650-G002-W0800,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0800,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0800,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,0
+llama3,14211010-G002-W0695,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,0
+llama3,14211010-G002-W0695,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,0
+llama3,14211010-G002-W0695,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G002,0
+llama3,14211010-G002-W0696,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,0
+llama3,14211010-G002-W0696,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,0
+llama3,14211010-G002-W0696,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G002,0
+llama3,01646500-G003-W0170,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,0
+llama3,01646500-G003-W0170,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,0
+llama3,01646500-G003-W0170,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G003,0
+llama3,01646500-G003-W0172,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,0
+llama3,01646500-G003-W0172,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,0
+llama3,01646500-G003-W0172,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G003,0
+llama3,01646500-G004-W0177,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0177,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0177,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0178,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0178,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0178,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0179,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0179,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0179,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0180,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0180,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0180,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0181,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0181,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0181,V2.2,1,1,insufficient,Compare dissolved oxygen (negative deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0183,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0183,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0183,V2.2,1,1,insufficient,Compare dissolved oxygen (negative deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0185,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0185,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0185,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0186,V2,0,1,,,UNCLEAR_ABSTENTION,01646500-G004,0
+llama3,01646500-G004-W0186,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0186,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0187,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0187,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0187,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0189,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0189,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0189,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0190,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0190,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0190,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G004-W0191,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0191,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,0
+llama3,01646500-G004-W0191,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G004,0
+llama3,01646500-G005-W0196,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,0
+llama3,01646500-G005-W0196,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,0
+llama3,01646500-G005-W0196,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G005,0
+llama3,01646500-G005-W0198,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,0
+llama3,01646500-G005-W0198,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,0
+llama3,01646500-G005-W0198,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G005,0
+llama3,01646500-G005-W0199,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,0
+llama3,01646500-G005-W0199,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,0
+llama3,01646500-G005-W0199,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G005,0
+llama3,01646500-G006-W0213,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,0
+llama3,01646500-G006-W0213,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,0
+llama3,01646500-G006-W0213,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G006,0
+llama3,01646500-G006-W0214,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,0
+llama3,01646500-G006-W0214,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,0
+llama3,01646500-G006-W0214,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G006,0
+llama3,01646500-G008-W0232,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0232,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0232,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G008,0
+llama3,01646500-G008-W0233,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0233,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0233,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G008,0
+llama3,01646500-G008-W0235,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0235,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0235,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G008,0
+llama3,01646500-G008-W0236,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0236,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0236,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G008,0
+llama3,01646500-G008-W0237,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0237,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,0
+llama3,01646500-G008-W0237,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G008,0
+llama3,01646500-G009-W0249,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,0
+llama3,01646500-G009-W0249,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,0
+llama3,01646500-G009-W0249,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G009,0
+llama3,01646500-G009-W0251,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,0
+llama3,01646500-G009-W0251,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,0
+llama3,01646500-G009-W0251,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G009,0
+llama3,01646500-G009-W0252,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,0
+llama3,01646500-G009-W0252,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,0
+llama3,01646500-G009-W0252,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,01646500-G009,0
+llama3,01646500-G011-W0467,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0467,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0467,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0468,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0468,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0468,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0469,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0469,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0469,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0470,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0470,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0470,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0471,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0471,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0471,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0472,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0472,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0472,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0473,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0473,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0473,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0474,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0474,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0474,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0475,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0475,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0475,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0476,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0476,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0476,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0477,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0477,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0477,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0478,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0478,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0478,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0479,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0479,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0479,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0481,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0481,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0481,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0482,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0482,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0482,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0483,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0483,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0483,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0484,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0484,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0484,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G011-W0485,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0485,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G011,0
+llama3,01646500-G011-W0485,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,0
+llama3,01646500-G012-W0524,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,0
+llama3,01646500-G012-W0524,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,0
+llama3,01646500-G012-W0524,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G012,0
+llama3,01646500-G012-W0525,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,0
+llama3,01646500-G012-W0525,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,0
+llama3,01646500-G012-W0525,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G012,0
+llama3,01646500-G012-W0526,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,0
+llama3,01646500-G012-W0526,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,0
+llama3,01646500-G012-W0526,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G012,0
+llama3,03353200-G004-W0369,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0369,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0369,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G004-W0370,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0370,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0370,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G004-W0371,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0371,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0371,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G004-W0372,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0372,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0372,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G004-W0373,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0373,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0373,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G004-W0375,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0375,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0375,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G004-W0376,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0376,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G004,0
+llama3,03353200-G004-W0376,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G004,0
+llama3,03353200-G005-W0381,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0381,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0381,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0382,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0382,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0382,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0384,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0384,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0384,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0385,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0385,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0385,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0386,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0386,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0386,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0387,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0387,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0387,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0388,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0388,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0388,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0389,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0389,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0389,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0390,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0390,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0390,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0391,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0391,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0391,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0392,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0392,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0392,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0393,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0393,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0393,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0394,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0394,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0394,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0395,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0395,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0395,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0396,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0396,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0396,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0397,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0397,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0397,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0398,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0398,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0398,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0399,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0399,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0399,V2.2,1,1,insufficient,Compare specific conductance (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0400,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0400,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0400,V2.2,1,1,insufficient,Compare specific conductance (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0401,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0401,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0401,V2.2,1,1,insufficient,Compare specific conductance (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G005-W0402,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0402,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G005,0
+llama3,03353200-G005-W0402,V2.2,1,1,insufficient,Compare specific conductance (positive deviation) with adjacent readings and instrument records.,,03353200-G005,0
+llama3,03353200-G006-W0411,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0411,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0411,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,0
+llama3,03353200-G006-W0412,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0412,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0412,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,0
+llama3,03353200-G006-W0413,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0413,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0413,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,0
+llama3,03353200-G006-W0415,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0415,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0415,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,0
+llama3,03353200-G006-W0416,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0416,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0416,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,0
+llama3,03353200-G006-W0417,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0417,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0417,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,0
+llama3,03353200-G006-W0418,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0418,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,0
+llama3,03353200-G006-W0418,V2.2,1,1,insufficient,Compare pH (positive deviation) with adjacent readings and instrument records.,,03353200-G006,0
+llama3,03353200-G008-W0448,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,0
+llama3,03353200-G008-W0448,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,0
+llama3,03353200-G008-W0448,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,,03353200-G008,0
+llama3,03353200-G008-W0449,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,0
+llama3,03353200-G008-W0449,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,0
+llama3,03353200-G008-W0449,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,,03353200-G008,0
+llama3,03353200-G008-W0451,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,0
+llama3,03353200-G008-W0451,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,0
+llama3,03353200-G008-W0451,V2.2,1,1,insufficient,Compare pH (negative deviation) with adjacent readings and instrument records.,,03353200-G008,0
+llama3,03353200-G009-W0482,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0482,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0482,V2.2,1,1,insufficient,Compare specific conductance (positive deviation) with adjacent readings and instrument records.,,03353200-G009,0
+llama3,03353200-G009-W0483,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0483,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0483,V2.2,1,1,insufficient,Compare dissolved oxygen (negative deviation) with adjacent readings and instrument records.,,03353200-G009,0
+llama3,03353200-G009-W0484,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0484,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0484,V2.2,1,1,insufficient,Compare specific conductance (positive deviation) with adjacent readings and instrument records.,,03353200-G009,0
+llama3,03353200-G009-W0485,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0485,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0485,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,03353200-G009,0
+llama3,03353200-G009-W0486,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0486,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0486,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,03353200-G009,0
+llama3,03353200-G009-W0487,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0487,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0487,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,03353200-G009,0
+llama3,03353200-G009-W0488,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0488,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0488,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,03353200-G009,0
+llama3,03353200-G009-W0490,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0490,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,0
+llama3,03353200-G009-W0490,V2.2,0,1,,,REVIEW_EVIDENCE,03353200-G009,0
+llama3,11447650-G002-W0801,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0801,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0801,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,0
+llama3,11447650-G002-W0802,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0802,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0802,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,0
+llama3,11447650-G002-W0803,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0803,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0803,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,0
+llama3,11447650-G002-W0804,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0804,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0804,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,0
+llama3,11447650-G002-W0806,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0806,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0806,V2.2,0,1,,,REVIEW_EVIDENCE,11447650-G002,0
+llama3,11447650-G002-W0807,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0807,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0807,V2.2,0,1,,,REVIEW_EVIDENCE,11447650-G002,0
+llama3,11447650-G002-W0808,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0808,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,0
+llama3,11447650-G002-W0808,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G002,0
+llama3,11447650-G003-W0842,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0842,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0842,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G003,0
+llama3,11447650-G003-W0843,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0843,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0843,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G003,0
+llama3,11447650-G003-W0845,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0845,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0845,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G003,0
+llama3,11447650-G003-W0846,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0846,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0846,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G003,0
+llama3,11447650-G003-W0847,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0847,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0847,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G003,0
+llama3,11447650-G003-W0848,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0848,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,0
+llama3,11447650-G003-W0848,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,11447650-G003,0
+llama3,14211010-G002-W0698,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,0
+llama3,14211010-G002-W0698,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,0
+llama3,14211010-G002-W0698,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G002,0
+llama3,14211010-G003-W0849,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0849,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0849,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,0
+llama3,14211010-G003-W0850,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0850,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0850,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,0
+llama3,14211010-G003-W0852,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0852,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0852,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,0
+llama3,14211010-G003-W0853,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0853,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0853,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,0
+llama3,14211010-G003-W0854,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0854,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0854,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,0
+llama3,14211010-G003-W0855,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0855,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0855,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,0
+llama3,14211010-G003-W0856,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0856,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G003,0
+llama3,14211010-G003-W0856,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,14211010-G003,0
+mistral,01646500-G002,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G002,1
+mistral,01646500-G002,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G002,1
+mistral,01646500-G002,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G002,1
+mistral,01646500-G003,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,1
+mistral,01646500-G003,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G003,1
+mistral,01646500-G003,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G003,1
+mistral,01646500-G004,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,1
+mistral,01646500-G004,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G004,1
+mistral,01646500-G004,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G004,1
+mistral,01646500-G005,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,1
+mistral,01646500-G005,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G005,1
+mistral,01646500-G005,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G005,1
+mistral,01646500-G006,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,1
+mistral,01646500-G006,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G006,1
+mistral,01646500-G006,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G006,1
+mistral,01646500-G007,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G007,1
+mistral,01646500-G007,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G007,1
+mistral,01646500-G007,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G007,1
+mistral,01646500-G008,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,1
+mistral,01646500-G008,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G008,1
+mistral,01646500-G008,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G008,1
+mistral,01646500-G009,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,1
+mistral,01646500-G009,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G009,1
+mistral,01646500-G009,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G009,1
+mistral,01646500-G011,V2,0,1,,,UNCLEAR_ABSTENTION,01646500-G011,1
+mistral,01646500-G011,V2.1,0,1,,,UNCLEAR_ABSTENTION,01646500-G011,1
+mistral,01646500-G011,V2.2,1,1,insufficient,Compare turbidity (positive deviation) with adjacent readings and instrument records.,,01646500-G011,1
+mistral,01646500-G012,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,1
+mistral,01646500-G012,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,01646500-G012,1
+mistral,01646500-G012,V2.2,0,1,,,REVIEW_EVIDENCE,01646500-G012,1
+mistral,03353200-G003,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G003,1
+mistral,03353200-G003,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G003,1
+mistral,03353200-G003,V2.2,0,1,,,REVIEW_EVIDENCE,03353200-G003,1
+mistral,03353200-G004,V2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE,03353200-G004,1
+mistral,03353200-G004,V2.1,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE,03353200-G004,1
+mistral,03353200-G004,V2.2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE,03353200-G004,1
+mistral,03353200-G005,V2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE,03353200-G005,1
+mistral,03353200-G005,V2.1,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE,03353200-G005,1
+mistral,03353200-G005,V2.2,0,1,,,UNCLEAR_ABSTENTION UNPARSED_KEY_PROSE,03353200-G005,1
+mistral,03353200-G006,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,1
+mistral,03353200-G006,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G006,1
+mistral,03353200-G006,V2.2,0,1,,,REVIEW_EVIDENCE,03353200-G006,1
+mistral,03353200-G007,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G007,1
+mistral,03353200-G007,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G007,1
+mistral,03353200-G007,V2.2,0,1,,,REVIEW_EVIDENCE,03353200-G007,1
+mistral,03353200-G008,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,1
+mistral,03353200-G008,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G008,1
+mistral,03353200-G008,V2.2,0,1,,,REVIEW_EVIDENCE,03353200-G008,1
+mistral,03353200-G009,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,1
+mistral,03353200-G009,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,03353200-G009,1
+mistral,03353200-G009,V2.2,0,1,,,REVIEW_EVIDENCE,03353200-G009,1
+mistral,11447650-G002,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,1
+mistral,11447650-G002,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G002,1
+mistral,11447650-G002,V2.2,0,1,,,REVIEW_EVIDENCE,11447650-G002,1
+mistral,11447650-G003,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,1
+mistral,11447650-G003,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,11447650-G003,1
+mistral,11447650-G003,V2.2,0,1,,,REVIEW_EVIDENCE,11447650-G003,1
+mistral,14211010-G002,V2,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,1
+mistral,14211010-G002,V2.1,1,1,insufficient,Review field and instrument records and compare adjacent readings.,,14211010-G002,1
+mistral,14211010-G002,V2.2,0,1,,,REVIEW_EVIDENCE,14211010-G002,1
+mistral,14211010-G003,V2,0,1,,,UNCLEAR_ABSTENTION,14211010-G003,1
+mistral,14211010-G003,V2.1,0,1,,,UNCLEAR_ABSTENTION,14211010-G003,1
+mistral,14211010-G003,V2.2,0,1,,,UNCLEAR_ABSTENTION,14211010-G003,1

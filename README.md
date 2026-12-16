@@ -1,6 +1,8 @@
+[V2.2 evaluation and code](team_improvement/release/) | [English submission](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-v2.2)
+
 # Group 7：WQ-RAG 复现与后续改进
 
-本分支保存第 7 组的原方法复现、后续解释改进和对照实验。课程最终交付版本为 V2.1。下方保留作者的原始说明。
+本分支保存第 7 组的原方法复现、后续解释改进和对照实验。以下为 V2.1 的历史说明。下方保留作者的原始说明。
 
 - **[组员第一次进入：版本、目录与运行入口](START_HERE.zh-CN.md)**
 - **[21 个正式测试组如何划分：完整名单与重算命令](team_improvement/dev_study/real_split/README.md)**

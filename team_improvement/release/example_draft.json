@@ -1,0 +1,15 @@
+{
+  "relations": {},
+  "sections": {
+    "cause": {
+      "mode": "insufficient",
+      "text": "Insufficient event evidence to identify a cause. Look for field observations and instrument records.",
+      "evidence_ids": []
+    },
+    "confidence": {
+      "mode": "insufficient",
+      "text": "Further evidence is needed to determine the confidence level.",
+      "evidence_ids": []
+    }
+  }
+}
