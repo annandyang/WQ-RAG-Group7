@@ -149,13 +149,12 @@ def main():
     audit=json.loads(data_path.read_text(encoding="utf-8"))
     audit["eagle_timeseries_audit"]=str(ROOT/"EAGLE_TIMESERIES_AUDIT.json")
     dump(data_path,audit)
-    report_path=ROOT/"DATA_REPRODUCTION_AUDIT.zh-CN.md"
+    report_path=ROOT/"DATA_REPRODUCTION_AUDIT.md"
     text=report_path.read_text(encoding="utf-8")
-    extra=["","## Eagle Creek 多时间序列诊断（只读）","",
-        "按月读取48份缓存后，候选时间序列及其逐年覆盖、首末有效时间和补充缺测能力均已落盘。原始代码仍选择每参数第一列；这里只在内存中额外计算一次按原始列顺序取第一个非缺测数值的对照。",
-        f"原始第一列规则清洗后{original_stats['clean_rows']}行；只读合并对照清洗后{alternate_stats['clean_rows']}行。合并对照仍使用不变的物理边界、补齐规则、70/15/15切分、训练集均值标准差、96/24窗口和3σ标签，训练/验证/测试窗口为{alternate_stats['window_counts']['train']}/{alternate_stats['window_counts']['val']}/{alternate_stats['window_counts']['test']}，正类为{alternate_stats['positive_window_counts']['train']}/{alternate_stats['positive_window_counts']['val']}/{alternate_stats['positive_window_counts']['test']}。",
-        "该对照没有写成训练CSV或NPZ，没有用于任何模型训练，也没有寻找能匹配论文计数的参数。原始训练输入的哈希保持不变；即使某个计数接近论文，也不能代替作者原始标签和统计量。",
-        f"[逐序列覆盖与清洗阶段审计]({(ROOT/'EAGLE_TIMESERIES_AUDIT.json').as_posix()})。",""]
+    extra = ["", "## Eagle Creek series audit", "",
+             f"Original cleaned rows: {original_stats['clean_rows']}.",
+             f"Coalesced series for audit only: {alternate_stats['clean_rows']} rows.",
+             "[Series coverage](EAGLE_TIMESERIES_AUDIT.json)"]
     report_path.write_text(text+"\n".join(extra),encoding="utf-8")
     print(json.dumps({"status":"audited","series_counts":{name:value["column_count"] for name,value in coverage.items()},
         "first_missing_complemented":{name:value["first_missing_with_other_numeric_available_raw_rows"] for name,value in coverage.items()},

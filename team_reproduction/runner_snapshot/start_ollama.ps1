@@ -1,7 +1,7 @@
 #requires -Version 7.4
 <#
 Portable Ollama server for this D: project. No installer, tray app, global
-settings, PowerShell $HOME, HOME, or CODEX_HOME changes are used.
+settings, home directory changes are used.
 
 Pinned official release: v0.40.19, ollama-windows-amd64.zip
 Archive SHA256: 0114b9f103d783b96f14390cf7f11d0fa360040b3ee9941f370fdee503cca308

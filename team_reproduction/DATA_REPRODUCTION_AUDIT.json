@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "recorded_at_utc": "2026-12-01T19:33:31.930390+00:00",
-  "run_root": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+  "run_root": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202",
   "source_commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
   "source_blobs_reverified": 61,
   "scope": "Acquisition and unchanged upstream preprocessing audit; no training or innovation changes",
@@ -20,8 +20,8 @@
       "mapping_basis": "literal printed paper station ID",
       "download_complete_months": 48,
       "monthly_sha_bytes_rows_revalidated": true,
-      "source_report": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\download_completeness_01646500.json",
-      "raw_csv": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_01646500.csv",
+      "source_report": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\download_completeness_01646500.json",
+      "raw_csv": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_01646500.csv",
       "csv_sha256": "d2e1bc4b686e02fc9e98a54eead670909376283f1404bbaf73939ad144a67f22",
       "raw_response_rows": 139523,
       "csv_rows_after_original_tidy": 139507,
@@ -162,8 +162,8 @@
       "mapping_basis": "Supplement S1.2 explicitly uses03353200; actual USGS name is Eagle Creek",
       "download_complete_months": 48,
       "monthly_sha_bytes_rows_revalidated": true,
-      "source_report": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\download_completeness_03353200.json",
-      "raw_csv": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_03353200.csv",
+      "source_report": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\download_completeness_03353200.json",
+      "raw_csv": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_03353200.csv",
       "csv_sha256": "27f5d5bfe11d7adb3a0dc9ff9e77e52f25972c9c1f1cc6fbccd4d44e592a48c2",
       "raw_response_rows": 139584,
       "csv_rows_after_original_tidy": 139568,
@@ -316,8 +316,8 @@
       "mapping_basis": "literal printed paper station ID",
       "download_complete_months": 48,
       "monthly_sha_bytes_rows_revalidated": true,
-      "source_report": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\download_completeness_11447650.json",
-      "raw_csv": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_11447650.csv",
+      "source_report": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\download_completeness_11447650.json",
+      "raw_csv": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_11447650.csv",
       "csv_sha256": "8476640093793c541c548e2115154b4a67e8a30fc63155d84c92ed8ae4d676af",
       "raw_response_rows": 140256,
       "csv_rows_after_original_tidy": 140240,
@@ -454,8 +454,8 @@
       "mapping_basis": "literal printed paper station ID",
       "download_complete_months": 48,
       "monthly_sha_bytes_rows_revalidated": true,
-      "source_report": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\download_completeness.json",
-      "raw_csv": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_14211010.csv",
+      "source_report": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\download_completeness.json",
+      "raw_csv": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw\\station_14211010.csv",
       "csv_sha256": "ab351e2e87d5e0d2060cb395d86c75070e83b9964ed13c2174f81e96bfbe86c1",
       "raw_response_rows": 139867,
       "csv_rows_after_original_tidy": 139851,
@@ -654,12 +654,12 @@
     "supplement_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0301479726022139-mmc1.docx",
     "supplement_sha256": "5d0b313f8634aea3a626e5d0d57f5df27e471900879436d5802507a7f8b43624"
   },
-  "github_history_audit": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\github_history_audit.json",
+  "github_history_audit": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\github_history_audit.json",
   "supplementary_material_checks": {
-    "source_docx": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\supplement_mmc1_docx.docx",
+    "source_docx": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\supplement_mmc1_docx.docx",
     "source_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0301479726022139-mmc1.docx",
     "sha256": "5d0b313f8634aea3a626e5d0d57f5df27e471900879436d5802507a7f8b43624",
-    "read_only_render_pdf": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\supplement_mmc1_rendered.pdf",
+    "read_only_render_pdf": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\audit_evidence\\supplement_mmc1_rendered.pdf",
     "station_heading_render_page": 5,
     "numeric_tables_visually_checked_pages": [
       6,
@@ -707,7 +707,7 @@
   ],
   "causal_ground_truth_available": false,
   "gap_count_correction": {
-    "correction_record": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_datetime_unit_correction.json",
+    "correction_record": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_datetime_unit_correction.json",
     "correction_record_sha256": "5dd3b0d8931235b03f9bf23d3625877368702c8eb6aa3a4bcde62dac2d328bc9",
     "previous_incorrect_counts": {
       "01646500": {
@@ -734,10 +734,10 @@
     "previous_error": "pandas 3.1.2 raw DatetimeIndex uses datetime64[us]; .asi8 returned microseconds but the audit compared it against a nanosecond interval constant, falsely classifying every adjacent interval as a gap",
     "old_count_field_superseded": true,
     "timestamp_integer_unit_after_explicit_cast": "ns",
-    "independent_npz_audit": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
+    "independent_npz_audit": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
     "independent_npz_audit_sha256": "3be652dfed4b8f4e69cb012ed315c14a58a34b65de69da64bdae9f46f6643d38",
     "all_four_test_gap_counts_match_independent_npz": true,
     "source_data_models_KB_unchanged": true
   },
-  "eagle_timeseries_audit": "D:\\YXD\\研究生\\研一上\\hrb\\reproduction\\EAGLE_TIMESERIES_AUDIT.json"
+  "eagle_timeseries_audit": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\EAGLE_TIMESERIES_AUDIT.json"
 }
