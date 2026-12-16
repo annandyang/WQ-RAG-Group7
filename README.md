@@ -1,3 +1,5 @@
+[Open the Group 7 Llama 3 8B project](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama) | [Evaluation and tests](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/release/) | [Window data](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/release/results/)
+
 # WQ-RAG: AI-enabled root-cause diagnosis of water quality anomalies in continuous monitoring networks using a retrieval-augmented generation (RAG) approach
 
 Reference implementation for
