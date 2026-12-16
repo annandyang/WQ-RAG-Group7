@@ -7,14 +7,17 @@ from guarded_report.prompt_probe import probe_one
 from wqverify.protocol import check_lock, local_tags
 
 
-def generate(seal, out, model, subset):
+def generate(seal, out):
+    model = "llama3:8b"
+    subset = "controlled"
     lock = check_lock(seal)
     policy = json.loads((seal / "policy.json").read_text())
     if policy["ollama_url"] != "http://127.0.0.1:11434":
         raise ValueError("Local Ollama required")
-    policy["model"] = model
+    if policy["model"] != model:
+        raise ValueError("Sealed policy does not match the study model")
     digest = local_tags(policy["ollama_url"], model)["digest"]
-    if model == "llama3:8b" and lock["model"]["digest"] != digest:
+    if lock["model"]["digest"] != digest:
         raise ValueError("Unexpected model")
     path = out / (model.split(":")[0] + "_" + subset + ".jsonl")
     cases = json.loads((seal / (subset + ".json")).read_text())
@@ -34,6 +37,4 @@ def generate(seal, out, model, subset):
 if __name__ == "__main__":
     folder, output = map(Path, sys.argv[1:])
     output.mkdir(exist_ok=True)
-    generate(folder, output, "llama3:8b", "controlled")
-    generate(folder, output, "mistral:7b", "controlled")
-    generate(folder, output, "mistral:7b", "real")
+    generate(folder, output)

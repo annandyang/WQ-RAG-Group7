@@ -1,0 +1,7 @@
+# Runner sources
+
+The original [complete runner directory](https://github.com/annandyang/WQ-RAG-Group7/tree/9dbcbc51b16bc3988ad38cfae030caf3aa9cca87/team_reproduction/runner_snapshot/) includes the historical output templates. The local copy uses shorter English summaries. For an exact copy from a full clone, run this command at the repository root.
+
+    git archive -o runner-original.zip 9dbcbc51b16bc3988ad38cfae030caf3aa9cca87 team_reproduction/runner_snapshot
+
+The snapshot requires local inputs and a configured runtime. For the offline verification study, follow [these instructions](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama).

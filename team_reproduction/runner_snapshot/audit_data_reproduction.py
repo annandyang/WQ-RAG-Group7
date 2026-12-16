@@ -190,38 +190,16 @@ def main():
     if eagle_audit.exists():
         audit["eagle_timeseries_audit"] = str(eagle_audit)
     dump(ROOT / "DATA_REPRODUCTION_AUDIT.json", audit)
-    lines = ["# 四站数据复现审计", "", "记录日期：2026年12月2日。本站点数据获取和离线核验已经完成；模型训练、解释生成与最终指标由主执行流程另行记录。", "",
-             "## 数据身份与复现范围", "",
-             "论文正文和 Table 1 使用03351000，但官方目录将其识别为 White River near Nora。对该站2021–2024年和五个水质代码的完整请求返回“No sites found matching all criteria”，有效观测行为0。", "",
-             "补充材料 S1.2 明确写 USGS-03353200，官方名称为 Eagle Creek at Zionsville, IN，坐标39.94642217、-86.260249（NWIS元数据NAD83）。其月响应合计139584行，与论文White行的Raw Rows一致。这为“按作者补充材料站号重建”提供直接证据，但不能把Eagle Creek改称为Nora站。", "",
-             "结果应保留两个视图：正文印刷站号中可运行的三站01646500/11447650/14211010；依据补充材料站号重建的四站01646500/03353200/11447650/14211010。后者对03353200的名称应明确标注Eagle Creek及作者原称White的映射。", "",
-             "## 实际数据与未修改的预处理结果", ""]
-    for sid, value in entries.items():
-        wc, pc = value["window_counts"], value["positive_window_counts"]
-        lines += [f"### {sid} — {value['actual_station_name']}", "",
-            f"- 月响应48/48通过；SHA/字节/行数全部复核。响应层{value['raw_response_rows']}行；原始_tidy后CSV为{value['csv_rows_after_original_tidy']}行，移除{value['rows_removed_by_original_tidy']}个重复本地时间戳。",
-            f"- 论文Raw Rows为{value['paper_table1_raw_rows']}。响应层是否相等：{value['response_rows_equal_paper_raw']}；CSV层是否相等：{value['csv_rows_equal_paper_raw']}。两种口径分别保留，未补造行以匹配论文。",
-            f"- 清洗后{value['clean_rows']}行；训练/验证/测试窗口{wc['train']}/{wc['val']}/{wc['test']}；对应3σ正类{pc['train']}/{pc['val']}/{pc['test']}。",
-            f"- 论文对照测试窗口/正类为{value['paper_table3_test_windows']}/{value['paper_table3_positive_windows']}；本次为{wc['test']}/{pc['test']}。标签不一致时不作性能提升解释。",
-            f"- 显式按纳秒统一后的跨非15分钟间隔窗口：训练/验证/测试{value['windows_crossing_non15min_gaps']['train']}/{value['windows_crossing_non15min_gaps']['val']}/{value['windows_crossing_non15min_gaps']['test']}；窗口数组和标签未修改。",
-            f"- [原始CSV]({Path(value['raw_csv']).as_posix()})；[逐月完整性报告]({Path(value['source_report']).as_posix()})。", ""]
-    if correction_path.exists():
-        lines += ["## 审计计数更正", "",
-            "旧版跨缺口计数因 pandas DatetimeIndex 的微秒整数与纳秒常量混用，误将所有窗口计为跨缺口。现已显式转为 datetime64[ns] 后重算，四站测试计数与独立 NPZ 审计一致。旧 JSON、报告、helper 和 SHA 均已归档，错误字段保留在更正记录；原始数据、预处理数组、标签、模型和知识库均未修改。", "",
-            f"[旧版归档及更正记录]({correction_path.as_posix()})；[独立 NPZ 时间连续性审计]({independent_path.as_posix()})。", ""]
-    lines += ["## 时间与多时间序列口径", "",
-        "原始_tidy忽略tz_cd，保留本地墙钟并删除重复值；CSV不能直接标为UTC。本次所有月份RDB均保留。每参数的候选列、实际选中的第一列、被忽略的替代列以及缺失值计数均写入JSON。遇到多个序列仍执行原始规则，没有私自合并列来改变结果。长缺口删除后的窗口跨时审计同样保留。", "",
-        "## 历史代码和标签差异", "",
-        "公开master只有三个提交；最早799df9eb至当前a844eeac间运行代码未变，只有README及PAPER_ALIGNMENT文档变化。最早配置已经使用03351000，并注释旧代码曾用03353200；可访问历史没有保留那份旧实现、原始逐窗口标签或归一化统计量。补充材料S4列出的逐异常CSV也不在可访问目录树或发布版本中。", "",
-        "补充材料已下载并以只读方式渲染。第5页确认03353200标题；第6页Table S5含DO=32.897 mg/L，高于论文所述25 mg/L物理过滤上限；第8页Table S7/S8温度29.33对应z=4.11，而较低温度25.773却对应更高z=4.27，不能同时来自同一固定均值和正标准差。这里只报告数值一致性问题，不能据此推断原始479个标签的确切生成方法。", "",
-        "Clackamas的只读切分顺序核算可得到4074/873/874窗口，但保留当前统计量及3σ规则后测试正类仍为27。该核算没有用于修改流水线或拟合论文计数。", "",
-        "## 尚未消除的限制", "",
-        "正文03351000的五参数数据不可获得；完整四站视图必须披露作者补充材料ID映射。原始论文逐窗口真值、分割索引和实验版本未恢复，因此标签差异仍应与所有模型分数一起披露。统计3σ标签不等于污染事件或根因真值；本次没有独立因果真值。", "",
-        f"[完整机器可读审计]({(ROOT/'DATA_REPRODUCTION_AUDIT.json').as_posix()})；[作者站号映射]({(EVIDENCE/'author_station_mapping.json').as_posix()})；[历史核验]({(EVIDENCE/'github_history_audit.json').as_posix()})；[补充材料原件]({(EVIDENCE/'supplement_mmc1_docx.docx').as_posix()})；[只读渲染]({(EVIDENCE/'supplement_mmc1_rendered.pdf').as_posix()})。", ""]
-    (ROOT / "DATA_REPRODUCTION_AUDIT.zh-CN.md").write_text("\n".join(lines), encoding="utf-8")
+    lines = ["# Station data audit", "", f"Monthly responses checked: {total_months}", ""]
+    for sid, row in entries.items():
+        lines.append(f"- {sid}: {row['clean_rows']} cleaned rows, window counts {row['window_counts']}")
+    lines.extend(["", "Site 03353200 is Eagle Creek, distinct from White River 03351000.",
+                  "Statistical labels do not establish a physical cause.",
+                  "[Full audit](DATA_REPRODUCTION_AUDIT.json)"])
+    (ROOT / "DATA_REPRODUCTION_AUDIT.md").write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps({"status":"verified","monthly_responses":total_months,"source_blobs":verified_source,
         "stations":{sid:{"response_rows":v["raw_response_rows"],"csv_rows":v["csv_rows_after_original_tidy"],"clean_rows":v["clean_rows"],"windows":v["window_counts"],"positives":v["positive_window_counts"]} for sid,v in entries.items()},
-        "audit_json":str(ROOT/"DATA_REPRODUCTION_AUDIT.json"),"report":str(ROOT/"DATA_REPRODUCTION_AUDIT.zh-CN.md")},ensure_ascii=False))
+        "audit_json":str(ROOT/"DATA_REPRODUCTION_AUDIT.json"),"report":str(ROOT/"DATA_REPRODUCTION_AUDIT.md")},ensure_ascii=False))
 
 
 if __name__ == "__main__":

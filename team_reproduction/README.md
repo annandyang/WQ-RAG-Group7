@@ -1,7 +1,9 @@
-# Local reproduction archive
+[Open the Group 7 Llama 3 8B project](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama) | [Evaluation and tests](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/release/) | [Window data](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/release/results/)
 
-The [runner snapshot](runner_snapshot/) preserves the study scripts. [Result tables](runs/full_reproduction_20261202/results/tables/) and [figures](runs/full_reproduction_20261202/results/figures/) record four stations and four detectors. See the [data audit](DATA_REPRODUCTION_AUDIT.json), [Eagle Creek series audit](EAGLE_TIMESERIES_AUDIT.json) and [source provenance](source_provenance.json).
+# Reproduction records
 
-USGS sites 01646500, 03353200, 11447650 and 14211010 were queried for 2021–2024. The second site is Eagle Creek in the supplement. Its identity differs from White River in the main article. The local sample yielded 154 generated explanations.
+[Local results](runs/full_reproduction_20261202/results/tables/) cover four monitoring stations and four detectors. The second station is Eagle Creek (03353200) as specified by the supplement. The main text names a different site. The local run generated 154 main explanations.
 
-The original scripts use machine-specific paths and include historical log messages. To regenerate inference, provision the upstream dependencies and station records, the source corpus, model weights and local Ollama. Review the environment paths and runner settings before execution. The snapshot does not distribute all original raw inputs or checkpoints. Use [the offline audit](../team_improvement/release/) to check the published counts without inference.
+[Data audit](DATA_REPRODUCTION_AUDIT.json) and [source provenance](source_provenance.json) document the inputs. Historical environment logs retain original path values. Use the [frozen version](https://github.com/annandyang/WQ-RAG-Group7/tree/9dbcbc51b16bc3988ad38cfae030caf3aa9cca87/team_reproduction/) for byte-level checks against historical manifests.
+
+The [complete runner](https://github.com/annandyang/WQ-RAG-Group7/tree/9dbcbc51b16bc3988ad38cfae030caf3aa9cca87/team_reproduction/runner_snapshot/) includes the original local-language output tools. For a full rerun, use that complete directory with the recorded dependencies, original corpus, data and weights. This copy uses compact English output summaries. Original scripts and logs are preserved in the frozen version. The archived paper comparison is distinct from the team's single-model evaluation.

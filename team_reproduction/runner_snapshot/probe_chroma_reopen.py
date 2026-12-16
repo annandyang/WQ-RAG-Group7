@@ -12,7 +12,7 @@ if len(sys.argv)>1:
  print(json.dumps({'mode':sys.argv[1],'count':col.count(),'query':col.query(query_embeddings=[[1.0]*16],n_results=1)['ids'],'bin_files':[str(x) for x in p.rglob('*.bin')]}))
 else:
  out=[]
- for label,p in [('unicode',root/'tmp'/'索引重开验证'),('ascii',Path('D:/WQRAG_Runtime/probes/chroma_reopen_20261202'))]:
+ for label,p in [('unicode',root/'tmp'/'réouverture'),('ascii',Path('D:/WQRAG_Runtime/probes/chroma_reopen_20261202'))]:
   if p.exists():raise RuntimeError('Preserve existing probe; choose a new path')
   for stage in ('write','read'):
    r=subprocess.run([sys.executable,__file__,stage,str(p)],capture_output=True,text=True,encoding='utf8')

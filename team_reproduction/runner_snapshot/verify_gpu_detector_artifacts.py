@@ -21,7 +21,7 @@ DEFAULT_RUN=ROOT/'runs/full_reproduction_20261202'
 COMMIT='a844eeac24de096ee065ec682b517ebb1e2cd82d'
 WORKER_CODE=r'''import hashlib,json,pathlib,sys
 sys.dont_write_bytecode=True
-root=pathlib.Path(r'D:/YXD/研究生/研一上/hrb/reproduction')
+root=pathlib.Path(sys.argv[3]).resolve().parents[1]
 run=pathlib.Path(sys.argv[3]).resolve()
 sys.path.insert(0,str(root/'source/WQ-RAG-master'))
 import numpy as np
