@@ -13,6 +13,12 @@ We chose this single-model scope after the earlier comparison. The [prior experi
     python -B -m unittest discover -s tests
     python -B -m release.policy release/example_case.json release/example_draft.json
 
+## Interpreting the checks
+
+All 144 alert windows and 32 controlled inputs passed after replay of the saved drafts. Earlier failures informed the policy. These figures measure software acceptance on familiar cases. In the [additional challenge](team_improvement/release/challenge.csv), four of twelve cautious sentences were still rejected under both labels with and without a reference. Those variations repeat the same sentences. They are not independent water events.
+
+The test suite also checks that windows remain paired across policies, every group has one representative, the change log matches the decisions, and contextual references remain separate from supported claims.
+
 ## Materials
 
 - [Original pipeline](https://github.com/gulzara3/WQ-RAG/tree/a844eeac24de096ee065ec682b517ebb1e2cd82d), [reproduction scripts](https://github.com/annandyang/WQ-RAG-Group7/tree/v2.2/team_reproduction/runner_snapshot) and [local detector data](https://github.com/annandyang/WQ-RAG-Group7/tree/v2.2/team_reproduction/runs/full_reproduction_20261202/results/tables). These remain separate from the reporting code. The upstream package is required for regeneration from raw time series.

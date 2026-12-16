@@ -18,20 +18,26 @@ LABELS = {
     "Turbidity_FNU": "turbidity",
 }
 
-# Match the whole statement. Unrecognized prose stays with the reviewer.
 TARGET = r"(?:event|monitoring event|anomaly|anomaly detection|water quality|cause|(?:water temperature|turbidity|specific conductance|dissolved oxygen|pH) measurement)"
-SCOPE = rf"(?: (?:of|in) (?:the |this )?{TARGET})?"
-OBJECT = rf"(?:(?:the )?confidence(?: level)?|the cause(?: and (?:impact|severity))?|a clear understanding of the event's significance){SCOPE}"
-DEFER = re.compile(
-    r"(?:further|more|additional) (?:evidence|observations|information|data) (?:is|are) (?:needed|required) "
-    rf"(?:to (?:determine|establish|assess|confirm) {OBJECT}"
-    r"|to establish confidence in the cause and severity of this event"
-    r"|before confidence can be (?:determined|assessed|established))"
-    rf"|(?:there is )?insufficient (?:event )?evidence to (?:establish|assess|determine) {OBJECT}"
-    r"|confidence (?:is (?:unknown|insufficient)|cannot be (?:established|determined|assessed))"
-    r"|the available (?:information|evidence) is inadequate for a reliable assessment",
-    re.I,
-)
+
+
+def confidence_pattern(target):
+    scope = rf"(?: (?:of|in) (?:the |this )?{target})?"
+    subject = rf"(?:(?:the )?confidence(?: level)?|the cause(?: and (?:impact|severity))?|a clear understanding of the event's significance){scope}"
+    return re.compile(
+        r"(?:further|more|additional) (?:evidence|observations|information|data) (?:is|are) (?:needed|required) "
+        rf"(?:to (?:determine|establish|assess|confirm) {subject}"
+        r"|to establish confidence in the cause and severity of this event"
+        r"|before confidence can be (?:determined|assessed|established))"
+        rf"|(?:there is )?insufficient (?:event )?evidence to (?:establish|assess|determine) {subject}"
+        r"|confidence (?:is (?:unknown|insufficient)|cannot be (?:established|determined|assessed))"
+        r"|the available (?:information|evidence) is inadequate for a reliable assessment",
+        re.I,
+    )
+
+
+DEFER = confidence_pattern(TARGET)
+MEASUREMENT_DEFER = confidence_pattern(rf"(?:{TARGET}|measurement|reading|observation)")
 
 
 def action(rows):
@@ -52,12 +58,20 @@ def action(rows):
     return "Compare " + " and ".join(sorted(targets)) + " with adjacent readings and instrument records."
 
 
+def blocking_issues(issues):
+    return [issue for issue in issues
+            if (issue["code"], issue["field"]) != ("UNCLEAR_ABSTENTION", "confidence")]
+
+
+def uncited_abstention(cause):
+    return (cause["mode"] == "insufficient" and not cause["citations"]
+            and " ".join(cause["text"].split()) == _V2_ABSTENTION)
+
+
 def abstention(sections):
     cause = sections["cause"]
     confidence = sections["confidence"]
-    if cause["mode"] != "insufficient" or cause["citations"] or confidence["citations"]:
-        return False
-    if " ".join(cause["text"].split()) != _V2_ABSTENTION:
+    if not uncited_abstention(cause) or confidence["citations"]:
         return False
     if confidence["mode"] not in {"uncertain", "insufficient"}:
         return False
@@ -67,7 +81,7 @@ def abstention(sections):
 
 def evaluate_v22(case, raw, policy):
     state, issues = assess_narrative(case, raw, policy)
-    blocking = [e for e in issues if (e["code"], e["field"]) != ("UNCLEAR_ABSTENTION", "confidence")]
+    blocking = blocking_issues(issues)
     if not state or blocking:
         return build_report(case), issues
     draft = parse(state["text"])
@@ -92,9 +106,6 @@ def finalize(case, draft, policy):
     return report, []
 
 
-MEASUREMENT_DEFER = re.compile(
-    DEFER.pattern.replace(TARGET, rf"(?:{TARGET}|measurement|reading|observation)"), re.I
-)
 EVIDENCE = r"(?:evidence|information|observations|data|records|measurements)"
 RATING = r"(?:(?:the |a |an )?(?:reliable )?(?:confidence(?: level| rating| estimate)?|assessment))"
 LIMIT = re.compile(
@@ -131,16 +142,15 @@ def assess(case, raw, policy):
         for key, section in (("cause", cause), ("confidence", confidence)):
             if isinstance(section["text"], str) and SCORE_DENIAL.search(section["text"]):
                 return hold("SCORE_CONTRADICTION", key)
-    blocking = [e for e in issues if (e["code"], e["field"]) != ("UNCLEAR_ABSTENTION", "confidence")]
+    blocking = blocking_issues(issues)
     if blocking:
         return build_report(case), blocking, []
-    if (cause["mode"] != "insufficient" or cause["citations"]
-            or " ".join(cause["text"].split()) != _V2_ABSTENTION):
+    if not uncited_abstention(cause):
         return hold("REVIEW_CAUSE", "cause")
     if confidence["mode"] not in {"uncertain", "insufficient"} or not cautious(confidence["text"]):
         return hold("REVIEW_WORDING", "confidence")
 
-    # A located passage is review context, never proof of the generated abstention.
+    # Keep traceable context separate from claim support.
     context = confidence["citations"]
     confidence["citations"] = []
     report, issues = finalize(case, draft, policy)

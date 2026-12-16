@@ -169,7 +169,8 @@ def summarize(folder):
             ok = relation(a, b)
             results["pairs"] += 1
             results["relations"] += ok
-            results["both"] += ok and a["released"] == b["released"] == "1"
+            both_released = a["released"] == b["released"] == "1"
+            results["both"] += int(ok and both_released)
             results["released"] += int(a["released"]) + int(b["released"])
         print(*key, dict(results))
     for key, records in groups(rows("windows.csv"), "model", "version"):
