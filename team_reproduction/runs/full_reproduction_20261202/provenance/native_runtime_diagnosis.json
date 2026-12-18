@@ -4,13 +4,13 @@
   "status": "complete",
   "scope": "Bounded isolated tiny original-model GPU training and teardown diagnostics; no checkpoints saved.",
   "source_commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
-  "python": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\.venv-gpu\\Scripts\\python.exe",
-  "child_script": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\tmp\\native-runtime-probe-63648941d62a4f1b928b73f1236e9373.py",
+  "python": "<PROJECT_ROOT>\\reproduction\\.venv-gpu\\Scripts\\python.exe",
+  "child_script": "<PROJECT_ROOT>\\reproduction\\tmp\\native-runtime-probe-63648941d62a4f1b928b73f1236e9373.py",
   "allocator_cap_MiB": 96,
   "device_memory_delta_guard_MiB": 480,
   "cpu_threads": 4,
   "epochs": 2,
-  "data_source": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\processed\\station_14211010.npz",
+  "data_source": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\data\\processed\\station_14211010.npz",
   "model_and_run_outputs_modified": false,
   "cases": [
     {

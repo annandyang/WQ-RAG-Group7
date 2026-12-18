@@ -1,6 +1,6 @@
 {
   "created_at_utc": "2026-12-01T19:52:49.447076+00:00",
-  "run_root": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+  "run_root": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202",
   "wrapper_sha256": "5ab54e65e07080d50daef8bcb3517ef785fae6883a948308bd7667b5b663faa7",
   "driver_sha256": "ae5fdbdd768e1948b4251ab2831620d116fc887efae3268d9119a5d03fd41db9",
   "source_manifest_sha256": "10a07c94db1a42bedb58151efb3f4cc8c71d229ad09d0a1511a968604a590c26",
@@ -674,19 +674,19 @@
     {
       "kind": "cpu_gpu_continuous_score_numerical_difference",
       "summary": "Original CPU rtol=1e-4/atol=1e-6 comparison did not pass. Same-GPU score replay and CPU classification decisions are independently checked; CPU score tolerance is not loosened.",
-      "evidence": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json"
+      "evidence": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json"
     },
     {
       "kind": "unresolved_native_trainer_shutdown",
       "hex_code": "0xC0000409",
       "summary": "GPU trainer persisted its artifacts then exited abnormally. CPU artifact validation does not establish or fix the native cause.",
       "native_cause_resolved": false,
-      "evidence": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\native_shutdown_warning.json"
+      "evidence": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\native_shutdown_warning.json"
     },
     {
       "kind": "source_windows_bridge_excluded_time_intervals",
       "summary": "Some source-defined 96-sample windows bridge excluded time intervals; nominal 24-hour wording does not imply contiguous 24-hour coverage. This is preserved original behavior, not a wrapper parameter change.",
-      "evidence": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
+      "evidence": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
       "selected_windows_crossing_non_15_minute_intervals": 12
     }
   ],
@@ -694,63 +694,63 @@
   "figures": [
     {
       "figure": "fig01_station_map",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig01_station_map.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig01_station_map.png",
       "sha256": "8b5096840d96f709f2d66cf4dea5c9aabe589d9078eed5ca20ba949aff152611",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig03_detection_performance",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig03_detection_performance.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig03_detection_performance.png",
       "sha256": "253a9f11fff3fa607fe74f035542a9b02ea92006fe93f50f3f7049fb4ea33eb9",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig04_training_curves",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig04_training_curves.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig04_training_curves.png",
       "sha256": "c8e73fd3246c0efe6fcb21fbaecd2b829a1dc7e85b7936eccc4bfcd19952eb92",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig05_reconstruction_error",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig05_reconstruction_error.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig05_reconstruction_error.png",
       "sha256": "2b0130b788aa7ba6e2ad1d85cffdb77dfecd8027437b94c8baa8dea301e8ca0e",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig06_timeseries",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig06_timeseries.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig06_timeseries.png",
       "sha256": "e168968a7f72d13cd983b1c6baf339cb679e74ba4ba5b27804814d193325c0d5",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig07_explanation_quality",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig07_explanation_quality.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig07_explanation_quality.png",
       "sha256": "9fd62037d7eafc700cd1644b1d7ee9162c7cda82ef22cee4a6dda73c28ef52dd",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig08_llm_comparison",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig08_llm_comparison.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig08_llm_comparison.png",
       "sha256": "cb80f743753df80e71f71b0759e42abe5c1b122d4f6b77e3e43dde5ea18ca33e",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig09_confusion_matrices",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig09_confusion_matrices.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig09_confusion_matrices.png",
       "sha256": "748f51463bef62e12cf49518f68ac683edfc1343545692ac03d44fb73bc4ede0",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
     },
     {
       "figure": "fig10_best_model",
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig10_best_model.png",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures\\fig10_best_model.png",
       "sha256": "19510345838957b08e784b911d04a40684c6a4bdf001b3daf0bbbb1a594f3194",
       "format": "PNG",
       "source": "original wqrag.figures function plus display-only annotation"
@@ -1289,7 +1289,7 @@
   "cpu_decision_forward_verified": true,
   "cpu_continuous_score_agreement_verified": false,
   "cpu_weight_forward_verification": {
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json",
+    "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json",
     "sha256": "93fabd4e6fc1aa5b5ba56611b81b10044637391c4d78ecbb69784b38c57cd331",
     "status": "completed_with_numerical_differences",
     "gate_passed": true,
@@ -1723,7 +1723,7 @@
     ]
   },
   "gpu_weight_forward_verification": {
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\gpu_weight_forward_verification.json",
+    "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\gpu_weight_forward_verification.json",
     "sha256": "8014330ed839cceb7d264d57944128b384f2bcaf0178aebd2aa31dd1d7932d19",
     "status": "verified",
     "gate_passed": true,
@@ -1848,7 +1848,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.005564498249441385,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_01646500.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_01646500.pt",
         "weight_sha256": "87d1c820edafa04b3180c11e8daadf8ba5583a9a57ab666d11903a30ada6cc26",
         "score_file_sha256": "0969c029922eda363cdc67dec472b6f22228a3d3013e2badf38e83cfd55fd3dc",
         "weight_hash_unchanged": true,
@@ -1897,7 +1897,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.5308676362037659,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_01646500.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_01646500.pt",
         "weight_sha256": "5672ac92183170d1ab28b869bb2c79a8de9f55806aa6e15ed429f0b2cc9a3e65",
         "score_file_sha256": "0969c029922eda363cdc67dec472b6f22228a3d3013e2badf38e83cfd55fd3dc",
         "weight_hash_unchanged": true,
@@ -1946,7 +1946,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.0069205439649522305,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_03353200.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_03353200.pt",
         "weight_sha256": "2033b84cafff277e19bcb207ae166e8dfb452349f19c2a16e7a2ba6283ef0d1a",
         "score_file_sha256": "6659fafc601c3850abfafc3bfd9598e544c037b09e49f5370f5277dafc8ecf41",
         "weight_hash_unchanged": true,
@@ -1995,7 +1995,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.660004734992981,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_03353200.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_03353200.pt",
         "weight_sha256": "ff61c5efd80c1153de27a40965c97a490df313fe6621a61ef5173bb5cb3fcdec",
         "score_file_sha256": "6659fafc601c3850abfafc3bfd9598e544c037b09e49f5370f5277dafc8ecf41",
         "weight_hash_unchanged": true,
@@ -2044,7 +2044,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.0065008774399757385,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_11447650.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_11447650.pt",
         "weight_sha256": "a8162730aed1899ca2cd6539439a7c7d4f9939e6ac0e511f56389b3173433884",
         "score_file_sha256": "497e2055813e66f4ac1e5031a2cb6baa663e4c3a581238933253953f891cd4f8",
         "weight_hash_unchanged": true,
@@ -2093,7 +2093,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.13287098705768585,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_11447650.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_11447650.pt",
         "weight_sha256": "ec3403b692cf510cead52cc01f8b178c553be55b93e18fa56c52e905cb88283b",
         "score_file_sha256": "497e2055813e66f4ac1e5031a2cb6baa663e4c3a581238933253953f891cd4f8",
         "weight_hash_unchanged": true,
@@ -2142,7 +2142,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.010908344760537148,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_14211010.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\PatchTST_14211010.pt",
         "weight_sha256": "487a2e5549e1cd998d4a9e1ec4fcd4c304573ebf53f67c9a6207f222e0e5d997",
         "score_file_sha256": "8ed5b2f5b5a04a097b5bf6222b05e170a37546a2aacea02f2d178861f7f4e099",
         "weight_hash_unchanged": true,
@@ -2191,7 +2191,7 @@
         "test_labels_match_processed": true,
         "finite_forward_scores": true,
         "threshold": 0.136068657040596,
-        "weight_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_14211010.pt",
+        "weight_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models\\LSTM-AE_14211010.pt",
         "weight_sha256": "b6fd29398b6ec072505d99796973824539c937e30a2a703bb0ec0fbe84682a7b",
         "score_file_sha256": "8ed5b2f5b5a04a097b5bf6222b05e170a37546a2aacea02f2d178861f7f4e099",
         "weight_hash_unchanged": true,
@@ -2228,7 +2228,7 @@
   },
   "initial_failed_cpu_evidence": [
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.initial_strict_failed_7a5e3e597b00.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.initial_strict_failed_7a5e3e597b00.json",
       "sha256": "7a5e3e597b001f3af99719f08d9fc9255377d9f6978bf2c8c1509b337869fda4",
       "status": "failed",
       "preserved": true,
@@ -2240,11 +2240,11 @@
   ],
   "cpu_gpu_proofs_same_24_current_inputs": true,
   "verification_rule_provenance": {
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\weight_verification_rule_v2.json",
+    "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\weight_verification_rule_v2.json",
     "sha256": "a7560a86bc6465b9ad0fe50e4b51535fa05f7ba07f0714514019359c40302e7b"
   },
   "native_shutdown_warning": {
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\native_shutdown_warning.json",
+    "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\native_shutdown_warning.json",
     "sha256": "1d6f7491c9963e0759bbc84175142ecd251266f1040b307d280fcaed6af66c10",
     "initial_training_exit_code": -1073740791,
     "hex_code": "0xC0000409",
@@ -2322,7 +2322,7 @@
     }
   },
   "retrieval_audit": {
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\retrieval_traces.jsonl",
+    "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\retrieval_traces.jsonl",
     "sha256": "8cf1e99a55402fb8951269c42925c5141dce553f91b38a53432cae866655c379",
     "calls": 206,
     "expected_calls": {
@@ -2553,7 +2553,7 @@
     "vector_store_path": "D:\\WQRAG_Runtime\\chroma\\2fad2c1fadda1a76",
     "windows_ascii_path_workaround": true,
     "path_workaround_evidence": {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\chroma_unicode_probe.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\chroma_unicode_probe.json",
       "sha256": "2f2722e33fa7bd214d61b6b02ce99a96f45d96a440ca73a0ab92879a6365c210"
     },
     "author_original_source_bytes_verified": false
@@ -2591,7 +2591,7 @@
     }
   ],
   "timestamp_continuity": {
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
+    "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
     "sha256": "3be652dfed4b8f4e69cb012ed315c14a58a34b65de69da64bdae9f46f6643d38",
     "criterion": {
       "expected_sampling_seconds": 900,
@@ -2820,7 +2820,7 @@
     "original panel-a error clipping at 0.2 disclosed"
   ],
   "station_map_eagle_coordinate_evidence": {
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\station_metadata_03353200.json",
+    "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\station_metadata_03353200.json",
     "sha256": "5b6d97c8aee60727558015de91b11698cda7cd45b4f51940a5b3ddddcf047a40",
     "station_id": "03353200",
     "official_name": "EAGLE CREEK AT ZIONSVILLE, IN",

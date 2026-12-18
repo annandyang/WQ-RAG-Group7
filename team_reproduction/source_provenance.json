@@ -5,8 +5,8 @@
   "ref": "master",
   "commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
   "git_commit_tree_sha": "6981e86a5a83f52f278d48141458116eb72b5c3d",
-  "source_folder": "D:/YXD/\u7814\u7a76\u751f/\u7814\u4e00\u4e0a/hrb/reproduction/source/WQ-RAG-master",
-  "archive": "D:/YXD/\u7814\u7a76\u751f/\u7814\u4e00\u4e0a/hrb/reproduction/upstream-master.zip",
+  "source_folder": "<PROJECT_ROOT>/reproduction/source/WQ-RAG-master",
+  "archive": "<PROJECT_ROOT>/reproduction/upstream-master.zip",
   "verification": {
     "method": "GitHub connector recursive git-tree comparison",
     "private_and_canonical_all_entries_equal": true,

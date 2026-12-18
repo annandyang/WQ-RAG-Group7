@@ -42,7 +42,7 @@
     "strict_initial_cpu_proof_preserved": true,
     "strict_initial_cpu_proof_evidence": [
       {
-        "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.initial_strict_failed_7a5e3e597b00.json",
+        "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.initial_strict_failed_7a5e3e597b00.json",
         "sha256": "7a5e3e597b001f3af99719f08d9fc9255377d9f6978bf2c8c1509b337869fda4",
         "failure_record_verified": true,
         "status": "failed",

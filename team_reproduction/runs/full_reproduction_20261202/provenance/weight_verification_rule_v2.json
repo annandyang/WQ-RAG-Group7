@@ -17,7 +17,7 @@
     "strict_continuous_score_agreement": false
   },
   "gpu_observed": {
-    "proof": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\gpu_weight_forward_verification.json",
+    "proof": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\gpu_weight_forward_verification.json",
     "sha256": "8014330ed839cceb7d264d57944128b384f2bcaf0178aebd2aa31dd1d7932d19",
     "models_verified": 8,
     "all_arrays_bitwise_equal": true,
@@ -25,7 +25,7 @@
     "observed_worker_exit_code": 0
   },
   "cpu_observed": {
-    "proof": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json",
+    "proof": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json",
     "sha256": "93fabd4e6fc1aa5b5ba56611b81b10044637391c4d78ecbb69784b38c57cd331",
     "status": "completed_with_numerical_differences",
     "models_tested": 8,
@@ -35,7 +35,7 @@
   },
   "initial_failed_cpu_evidence": [
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.initial_strict_failed_7a5e3e597b00.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.initial_strict_failed_7a5e3e597b00.json",
       "sha256": "7a5e3e597b001f3af99719f08d9fc9255377d9f6978bf2c8c1509b337869fda4",
       "status": "failed",
       "preserved": true,
@@ -47,7 +47,7 @@
   ],
   "previous_gate_code": [
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\finalize_full_reproduction.v1_cpu_strict_gate_f204f90ccc28.py",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\finalize_full_reproduction.v1_cpu_strict_gate_f204f90ccc28.py",
       "sha256": "f204f90ccc280a27312ffd27e148656736e345068dc04d2f8db0880304ef5db2"
     }
   ],

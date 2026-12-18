@@ -9,7 +9,7 @@
   ],
   "source_commit_sha": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
   "source_blob_count_verified": 61,
-  "run_root": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100",
+  "run_root": "<PROJECT_ROOT>\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100",
   "counts": {
     "raw_rows": 139851,
     "clean_rows": 139793,
@@ -110,13 +110,13 @@
     "loss_curves_use_only_recorded_train_and_validation_losses": true
   },
   "paper_comparison": {
-    "reference_file": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\source\\WQ-RAG-master\\paper_results\\table3_detection_performance.csv",
+    "reference_file": "<PROJECT_ROOT>\\reproduction\\source\\WQ-RAG-master\\paper_results\\table3_detection_performance.csv",
     "labels_not_aligned": true,
     "performance_improvement_claim_permitted": false,
     "interpretation": "Different test-label counts; metrics are descriptive, not evidence of improvement."
   },
   "artifacts": {
-    "comparison_csv": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\results\\tables\\comparison_with_paper.csv",
-    "training_curves_png": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\results\\figures\\training_curves_14211010.png"
+    "comparison_csv": "<PROJECT_ROOT>\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\results\\tables\\comparison_with_paper.csv",
+    "training_curves_png": "<PROJECT_ROOT>\\reproduction\\runs\\baseline_14211010_2021-01-01_2024-12-31_e100\\results\\figures\\training_curves_14211010.png"
   }
 }
