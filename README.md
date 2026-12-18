@@ -1,20 +1,3 @@
-# WQ-RAG | Group 7
-
-**[Course project and results, V2.2.1](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama)**
-
-We reproduced the paper's pipeline at four stations, then studied the reliability of alert reports with Llama 3 8B. We kept the detector fixed. The final policy accepted 144 of 144 previously inspected windows, all with insufficient evidence to identify a cause. The [language challenge](https://github.com/annandyang/WQ-RAG-Group7/blob/submission-llama/team_improvement/release/README.md) also documents missed cases.
-
-| Material | Location |
-|---|---|
-| Paper reproduction | [Runner scripts](https://github.com/annandyang/WQ-RAG-Group7/tree/reproduction-baseline/team_reproduction/runner_snapshot) and [local result tables](https://github.com/annandyang/WQ-RAG-Group7/tree/reproduction-baseline/team_reproduction/runs/full_reproduction_20261202/results/tables) |
-| Window selection | [Group membership and split](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/dev_study/real_split) |
-| Reporting changes | [V1 through V2.2.1](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama) and [policy code](https://github.com/annandyang/WQ-RAG-Group7/blob/submission-llama/team_improvement/release/policy.py) |
-| Evaluation | [Window, pair and review records](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/release/results) |
-
-For the course experiments, switch to the `submission-llama` branch. The default `master` branch contains the authors' implementation and its original documentation below.
-
----
-
 # WQ-RAG: AI-enabled root-cause diagnosis of water quality anomalies in continuous monitoring networks using a retrieval-augmented generation (RAG) approach
 
 Reference implementation for
