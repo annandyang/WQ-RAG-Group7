@@ -1,4 +1,4 @@
-[Open the Group 7 Llama 3 8B project](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama) | [Evaluation and tests](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/release/) | [Window data](https://github.com/annandyang/WQ-RAG-Group7/tree/submission-llama/team_improvement/release/results/)
+[Open the Group 7 Llama 3 8B project](https://github.com/annandyang/WQ-RAG-Group7/tree/main) | [Evaluation and tests](https://github.com/annandyang/WQ-RAG-Group7/tree/main/team_improvement/release/) | [Window data](https://github.com/annandyang/WQ-RAG-Group7/tree/main/team_improvement/release/results/)
 
 # Reproduction records
 
