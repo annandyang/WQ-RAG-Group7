@@ -2,7 +2,7 @@
   {
     "path_type": "unicode",
     "stage": "write",
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\tmp\\\u7d22\u5f15\u91cd\u5f00\u9a8c\u8bc1",
+    "path": "<PROJECT_ROOT>\\reproduction\\tmp\\unicode_reopen_test",
     "exit_code": 0,
     "stdout": "{\"mode\": \"write\", \"count\": 1200, \"query\": [[\"402\"]], \"bin_files\": []}\n",
     "stderr": ""
@@ -10,10 +10,10 @@
   {
     "path_type": "unicode",
     "stage": "read",
-    "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\tmp\\\u7d22\u5f15\u91cd\u5f00\u9a8c\u8bc1",
+    "path": "<PROJECT_ROOT>\\reproduction\\tmp\\unicode_reopen_test",
     "exit_code": 1,
     "stdout": "",
-    "stderr": "Traceback (most recent call last):\n  File \"D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\probe_chroma_reopen.py\", line 12, in <module>\n    print(json.dumps({'mode':sys.argv[1],'count':col.count(),'query':col.query(query_embeddings=[[1.0]*16],n_results=1)['ids'],'bin_files':[str(x) for x in p.rglob('*.bin')]}))\n                                                 ~~~~~~~~~^^\n  File \"D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\.venv\\Lib\\site-packages\\chromadb\\api\\models\\Collection.py\", line 55, in count\n    return self._client._count(\n           ~~~~~~~~~~~~~~~~~~~^\n        collection_id=self.id,\n        ^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        read_level=read_level,\n        ^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\.venv\\Lib\\site-packages\\chromadb\\api\\rust.py\", line 397, in _count\n    return self.bindings.count(str(collection_id), tenant, database)\n           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nchromadb.errors.InternalError: Error executing plan: Error sending backfill request to compactor: Error constructing hnsw segment reader: Error creating hnsw segment reader: Error loading hnsw index\n"
+    "stderr": "Traceback (most recent call last):\n  File \"<PROJECT_ROOT>\\reproduction\\probe_chroma_reopen.py\", line 12, in <module>\n    print(json.dumps({'mode':sys.argv[1],'count':col.count(),'query':col.query(query_embeddings=[[1.0]*16],n_results=1)['ids'],'bin_files':[str(x) for x in p.rglob('*.bin')]}))\n                                                 ~~~~~~~~~^^\n  File \"<PROJECT_ROOT>\\reproduction\\.venv\\Lib\\site-packages\\chromadb\\api\\models\\Collection.py\", line 55, in count\n    return self._client._count(\n           ~~~~~~~~~~~~~~~~~~~^\n        collection_id=self.id,\n        ^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        read_level=read_level,\n        ^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<PROJECT_ROOT>\\reproduction\\.venv\\Lib\\site-packages\\chromadb\\api\\rust.py\", line 397, in _count\n    return self.bindings.count(str(collection_id), tenant, database)\n           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nchromadb.errors.InternalError: Error executing plan: Error sending backfill request to compactor: Error constructing hnsw segment reader: Error creating hnsw segment reader: Error loading hnsw index\n"
   },
   {
     "path_type": "ascii",

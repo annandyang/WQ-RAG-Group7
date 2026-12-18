@@ -1,8 +1,8 @@
 {
   "status": "completed_with_numerical_differences",
-  "run_root": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+  "run_root": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202",
   "device": "cpu",
-  "python": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+  "python": "<PROJECT_ROOT>\\reproduction\\.venv\\Scripts\\python.exe",
   "torch": "2.15.0+cpu",
   "cuda_version": null,
   "rtol": 0.0001,
@@ -742,15 +742,15 @@
   "numerical_equivalence_claim": "Original strict np.allclose tolerance results reported; no bitwise or cross-device equality claim",
   "finished_at_utc": "2026-12-01T19:07:22.263486+00:00",
   "command": [
-    "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
-    "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\verify_detector_artifacts.py",
+    "<PROJECT_ROOT>\\reproduction\\.venv\\Scripts\\python.exe",
+    "<PROJECT_ROOT>\\reproduction\\verify_detector_artifacts.py",
     "--run-root",
-    "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202",
+    "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202",
     "--worker",
-    "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.worker.json"
+    "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.worker.json"
   ],
   "outer_command": [
-    "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\.venv\\Scripts\\python.exe",
+    "<PROJECT_ROOT>\\reproduction\\.venv\\Scripts\\python.exe",
     ".\\verify_detector_artifacts.py"
   ],
   "started_at_utc": "2026-12-01T19:07:10.200863+00:00",
@@ -759,7 +759,7 @@
   "observed_worker_exit_code": 0,
   "observed_worker_exit_hex": "0x00000000",
   "process_exit_observed_by": "stdlib-only parent after subprocess.run returned",
-  "worker_evidence": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.worker.json",
-  "stdout_log": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.stdout.log",
-  "stderr_log": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.stderr.log"
+  "worker_evidence": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.worker.json",
+  "stdout_log": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.stdout.log",
+  "stderr_log": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_20261201T190710Z-47448.stderr.log"
 }

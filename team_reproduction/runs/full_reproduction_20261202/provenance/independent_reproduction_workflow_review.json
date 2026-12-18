@@ -8,47 +8,47 @@
   "source_blobs_all_match": true,
   "reviewed_file_sha256": [
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\full_reproduction.py",
+      "path": "<PROJECT_ROOT>\\reproduction\\full_reproduction.py",
       "sha256": "ae5fdbdd768e1948b4251ab2831620d116fc887efae3268d9119a5d03fd41db9"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\run_full_reproduction.ps1",
+      "path": "<PROJECT_ROOT>\\reproduction\\run_full_reproduction.ps1",
       "sha256": "b433697092d20d4708a921e6e781db7badfac0aca6fe6e438cfc285e49baa957"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\verify_detector_artifacts.py",
+      "path": "<PROJECT_ROOT>\\reproduction\\verify_detector_artifacts.py",
       "sha256": "1ac6d43fea8b58b065e1965203cac8661c3e5077b7f34432b2d36cbd9da94a75"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\verify_gpu_detector_artifacts.py",
+      "path": "<PROJECT_ROOT>\\reproduction\\verify_gpu_detector_artifacts.py",
       "sha256": "1c900e2633827570f8ef90090a8636ba5e35aa24a5b33dfa135e9cb874400e82"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\finalize_full_reproduction.py",
+      "path": "<PROJECT_ROOT>\\reproduction\\finalize_full_reproduction.py",
       "sha256": "b67e1dc80241aaa993bacff8d16f399ee77963c6c7fffba9d496ce4cb4d5e654"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\audit_data_reproduction.py",
+      "path": "<PROJECT_ROOT>\\reproduction\\audit_data_reproduction.py",
       "sha256": "82d9fb1f1b1d7205d8cacb48f74432fbb30c33f3932a1c78b9fb64f73ca8bcce"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\DATA_REPRODUCTION_AUDIT.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\DATA_REPRODUCTION_AUDIT.json",
       "sha256": "f2922bdd866cdb08261f766d16bbbb5e182035d5f852a937b61830901ceb8ad3"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\cpu_weight_forward_verification.json",
       "sha256": "93fabd4e6fc1aa5b5ba56611b81b10044637391c4d78ecbb69784b38c57cd331"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\gpu_weight_forward_verification.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\gpu_weight_forward_verification.json",
       "sha256": "8014330ed839cceb7d264d57944128b384f2bcaf0178aebd2aa31dd1d7932d19"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
       "sha256": "3be652dfed4b8f4e69cb012ed315c14a58a34b65de69da64bdae9f46f6643d38"
     },
     {
-      "path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_datetime_correction_verification.json",
+      "path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_datetime_correction_verification.json",
       "sha256": "9dad71f3be3b0c5eec614bfc38d6d687d3eb653fed16007341de0def4522f825"
     }
   ],
