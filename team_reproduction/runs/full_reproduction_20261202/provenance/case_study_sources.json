@@ -42,7 +42,7 @@
         "Exact author original KB file and chunk equivalence not verifiable"
       ],
       "path": "knowledge_base\\case_studies\\Bonet_2026.pdf",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Bonet_2026.pdf",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Bonet_2026.pdf",
       "doi_url": "https://doi.org/10.3390/w18030403",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "d657385aab7bcb2867da6ec289f51b3d48f6bd810f7599153f91f327b991182f",
@@ -78,7 +78,7 @@
         "Exact author original KB file and chunk equivalence not verifiable"
       ],
       "path": "knowledge_base\\case_studies\\El-Shafeiy_2023.pdf",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\El-Shafeiy_2023.pdf",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\El-Shafeiy_2023.pdf",
       "doi_url": "https://doi.org/10.3390/s23208613",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "4784451982789c28e32380885f44600f4f31bad2c14d1d173bfc4c0c5d32ee59",
@@ -243,7 +243,7 @@
         "Exact author original KB file and chunk equivalence not verifiable"
       ],
       "path": "knowledge_base\\case_studies\\Hou_2013.pdf",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Hou_2013.pdf",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Hou_2013.pdf",
       "doi_url": "https://doi.org/10.1088/0957-0233/24/5/055801",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "67a5287f5c89a137dbecae85f6a517b88aa35b3cf3075b444043c0e0180cc2c6",
@@ -427,7 +427,7 @@
         "Author preprint, not the final publisher PDF; wording/layout and chunk boundaries may differ"
       ],
       "path": "knowledge_base\\case_studies\\Leigh_2019_preprint.pdf",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Leigh_2019_preprint.pdf",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Leigh_2019_preprint.pdf",
       "doi_url": "https://doi.org/10.1016/j.scitotenv.2019.02.085",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "cbb6c4795befbaf8121da63939ca8300380d14c813369ef603ec1dafbeb33657",
@@ -685,7 +685,7 @@
         "Does not reconstruct the author exact case-study PDF or chunks"
       ],
       "path": "knowledge_base\\case_studies\\Liao_2024.summary_proxy.txt",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Liao_2024.summary_proxy.txt",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Liao_2024.summary_proxy.txt",
       "doi_url": "https://doi.org/10.1016/j.jenvman.2024.120496",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "fa169dd23106f6b84f3d0781cbbb8859cdb4b436281431ccb2f45bced3da5a90",
@@ -941,7 +941,7 @@
         "Does not reconstruct the author exact case-study PDF or chunks"
       ],
       "path": "knowledge_base\\case_studies\\Liu_2020.summary_proxy.txt",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Liu_2020.summary_proxy.txt",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Liu_2020.summary_proxy.txt",
       "doi_url": "https://doi.org/10.1016/j.jclepro.2019.119145",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "1f6f3ebafff31402d0435b1c5402b6c9ba981d4db72ce30d8b76c4afea1f4043",
@@ -1105,7 +1105,7 @@
         "Exact author original KB file and chunk equivalence not verifiable"
       ],
       "path": "knowledge_base\\case_studies\\Mao_2017.pdf",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Mao_2017.pdf",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Mao_2017.pdf",
       "doi_url": "https://doi.org/10.3390/s17122806",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "f7f683214f91a293feb76ae34f45eae060325310150c2463d44616bf2b58be80",
@@ -1153,7 +1153,7 @@
         "indexed": false
       },
       "path": "knowledge_base\\case_studies\\Perelman_2012.summary_proxy.txt",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Perelman_2012.summary_proxy.txt",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Perelman_2012.summary_proxy.txt",
       "doi_url": "https://doi.org/10.1021/es3014024",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "c75f6e69c502c0b2c184bb6904fe7fceb896215fa80717bef0a46fa989d87b5b",
@@ -1304,7 +1304,7 @@
         "Exact author original KB file and chunk equivalence not verifiable"
       ],
       "path": "knowledge_base\\case_studies\\Santos-Fernandez_2024.pdf",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Santos-Fernandez_2024.pdf",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Santos-Fernandez_2024.pdf",
       "doi_url": "https://doi.org/10.1029/2023WR035707",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "a2878d284440b0952eb66add000aa51d25e08b7c9f47d5c8b3e7620d5420e9b2",
@@ -1346,7 +1346,7 @@
         "Does not reconstruct the author exact case-study PDF or chunks"
       ],
       "path": "knowledge_base\\case_studies\\Wang_2023.summary_proxy.txt",
-      "absolute_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Wang_2023.summary_proxy.txt",
+      "absolute_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies\\Wang_2023.summary_proxy.txt",
       "doi_url": "https://doi.org/10.2166/hydro.2023.127",
       "retrieved_at_utc": "2026-12-01T18:37:13.657774+00:00",
       "sha256": "13e4f17b84e10d75626119e53dd7faba4163f36b2036036f158bca20ee8d5e6e",

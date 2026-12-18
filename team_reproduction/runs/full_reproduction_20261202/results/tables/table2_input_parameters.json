@@ -2,7 +2,7 @@
   "title": "Input water quality parameters",
   "paper_reference": "Table 2, manuscript PDF page 4",
   "not_hyperparameter_table": true,
-  "config_source": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\source\\WQ-RAG-master\\wqrag\\config.py",
+  "config_source": "<PROJECT_ROOT>\\reproduction\\source\\WQ-RAG-master\\wqrag\\config.py",
   "config_source_sha256": "8f35060de05ffd03f64343826e19331826785ca8956238c9354d1e569d8d9bca",
   "source_commit": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
   "rows": [

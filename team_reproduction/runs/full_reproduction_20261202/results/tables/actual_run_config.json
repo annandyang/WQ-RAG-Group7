@@ -3,23 +3,23 @@
   "source_commit": "a844eeac24de096ee065ec682b517ebb1e2cd82d",
   "config_source_sha256": "8f35060de05ffd03f64343826e19331826785ca8956238c9354d1e569d8d9bca",
   "configuration": {
-    "REPO_ROOT": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\source\\WQ-RAG-master",
-    "PROJECT_ROOT": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202",
-    "DATA_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data",
-    "RAW_DATA_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\raw",
-    "PROCESSED_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\data\\processed",
-    "KB_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base",
-    "KB_REGULATIONS_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\regulations",
-    "KB_TECHNICAL_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\technical_guides",
-    "KB_CASE_STUDIES_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies",
-    "KB_METADATA_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\station_metadata",
+    "REPO_ROOT": "<PROJECT_ROOT>\\reproduction\\source\\WQ-RAG-master",
+    "PROJECT_ROOT": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202",
+    "DATA_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\data",
+    "RAW_DATA_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\data\\raw",
+    "PROCESSED_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\data\\processed",
+    "KB_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base",
+    "KB_REGULATIONS_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\regulations",
+    "KB_TECHNICAL_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\technical_guides",
+    "KB_CASE_STUDIES_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies",
+    "KB_METADATA_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\station_metadata",
     "CHROMA_DB_DIR": "D:\\WQRAG_Runtime\\chroma\\2fad2c1fadda1a76",
-    "RESULTS_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results",
-    "MODELS_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\models",
-    "EXPLANATIONS_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\explanations",
-    "TABLES_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\tables",
-    "FIGURES_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\results\\figures",
-    "PAPER_RESULTS_DIR": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\source\\WQ-RAG-master\\paper_results",
+    "RESULTS_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results",
+    "MODELS_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\models",
+    "EXPLANATIONS_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\explanations",
+    "TABLES_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\tables",
+    "FIGURES_DIR": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\results\\figures",
+    "PAPER_RESULTS_DIR": "<PROJECT_ROOT>\\reproduction\\source\\WQ-RAG-master\\paper_results",
     "START_DATE": "2021-01-01",
     "END_DATE": "2024-12-31",
     "STATIONS": {
@@ -210,19 +210,19 @@
     "KB_CATEGORIES": {
       "regulations": [
         "Regulatory Standards",
-        "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\regulations"
+        "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\regulations"
       ],
       "technical_guides": [
         "Technical Guides",
-        "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\technical_guides"
+        "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\technical_guides"
       ],
       "case_studies": [
         "Case Studies",
-        "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies"
+        "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\case_studies"
       ],
       "station_metadata": [
         "Station Metadata",
-        "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\station_metadata"
+        "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\knowledge_base\\station_metadata"
       ]
     },
     "OLLAMA_BASE_URL": "http://127.0.0.1:11434",

@@ -5,20 +5,20 @@
   "archived_files": [
     {
       "name": "DATA_REPRODUCTION_AUDIT.json",
-      "original_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\DATA_REPRODUCTION_AUDIT.json",
-      "archive_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_history\\20261201T1932209232466Z\\DATA_REPRODUCTION_AUDIT.json",
+      "original_path": "<PROJECT_ROOT>\\reproduction\\DATA_REPRODUCTION_AUDIT.json",
+      "archive_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_history\\20261201T1932209232466Z\\DATA_REPRODUCTION_AUDIT.json",
       "sha256": "f345687c4c94ad0efb721f9154c0de5d03695c2d51165a525ac1264c92e91250"
     },
     {
       "name": "DATA_REPRODUCTION_AUDIT.zh-CN.md",
-      "original_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\DATA_REPRODUCTION_AUDIT.zh-CN.md",
-      "archive_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_history\\20261201T1932209232466Z\\DATA_REPRODUCTION_AUDIT.zh-CN.md",
+      "original_path": "<PROJECT_ROOT>\\reproduction\\DATA_REPRODUCTION_AUDIT.zh-CN.md",
+      "archive_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_history\\20261201T1932209232466Z\\DATA_REPRODUCTION_AUDIT.zh-CN.md",
       "sha256": "c37882982ad5c19c1bc7e6fcfe62879596d276b81f1a572996f9500078d07feb"
     },
     {
       "name": "audit_data_reproduction.py",
-      "original_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\audit_data_reproduction.py",
-      "archive_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_history\\20261201T1932209232466Z\\audit_data_reproduction.py",
+      "original_path": "<PROJECT_ROOT>\\reproduction\\audit_data_reproduction.py",
+      "archive_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\data_audit_history\\20261201T1932209232466Z\\audit_data_reproduction.py",
       "sha256": "bf22be918f31fbf38b37b02930b0a77c79a78bce5f6e2e76385d12b75b3a8d1f"
     }
   ],
@@ -49,7 +49,7 @@
   "observed_15minute_asi8_difference": 900000000,
   "expected_15minute_nanoseconds": 900000000000,
   "correction": "Cast index to datetime64[ns] before integer differences; compare each interval with 900000000000 ns",
-  "independent_npz_audit_path": "D:\\YXD\\\u7814\u7a76\u751f\\\u7814\u4e00\u4e0a\\hrb\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
+  "independent_npz_audit_path": "<PROJECT_ROOT>\\reproduction\\runs\\full_reproduction_20261202\\provenance\\test_window_timestamp_continuity_audit.json",
   "independent_npz_audit_sha256": "3be652dfed4b8f4e69cb012ed315c14a58a34b65de69da64bdae9f46f6643d38",
   "old_count_field_superseded": true,
   "unaffected_fields": "Monthly response hashes and row counts, raw/clean counts, window counts, class labels, normalization statistics, original source checks"
