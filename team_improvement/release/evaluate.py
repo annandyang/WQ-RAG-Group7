@@ -3,6 +3,7 @@ import json
 from collections import Counter
 from itertools import groupby
 from math import isclose
+from operator import itemgetter
 from pathlib import Path
 
 from guarded_report.batch_checks import audit_report
@@ -139,14 +140,50 @@ def relation(a, b):
         scale = {"µS/cm": 1, "mS/cm": 1000, "mg/L": 1, "µg/L": 0.001}
         return (a["unit"] != b["unit"] and isclose(float(a["z"]), float(b["z"]), abs_tol=0.005)
                 and isclose(float(a["value"]) * scale[a["unit"]], float(b["value"]) * scale[b["unit"]]))
-    if (a["relation"], b["relation"]) != (side(a), side(b)):
+    before, after = side(a), side(b)
+    if (a["relation"], b["relation"]) != (before, after):
         return False
     if a["kind"] == "boundary":
-        return (a["lower"], a["upper"]) == (b["lower"], b["upper"]) and side(a) != side(b)
+        return (a["lower"], a["upper"]) == (b["lower"], b["upper"]) and before != after
     if a["kind"] == "evidence":
-        return (side(a) != "insufficient" and side(b) == "insufficient"
+        return (before != "insufficient" and after == "insufficient"
                 and a["value"] == b["value"] and a["unit"] == b["unit"])
     raise ValueError(a["kind"])
+
+
+def groups(data, *keys):
+    def key(row):
+        return tuple(row[field] for field in keys)
+
+    for values, members in groupby(sorted(data, key=key), key):
+        yield values, list(members)
+
+
+def pair_counts(records):
+    counts = Counter()
+    for _, pair in groups(records, "pair"):
+        a, b = sorted(pair, key=itemgetter("side"))
+        if (a["side"], b["side"]) != ("A", "B"):
+            raise ValueError(a["pair"])
+        valid = relation(a, b)
+        both = a["released"] == b["released"] == "1"
+        counts["pairs"] += 1
+        counts["relations"] += valid
+        counts["both"] += int(valid and both)
+        counts["released"] += int(a["released"]) + int(b["released"])
+    return dict(counts)
+
+
+def probe_counts(records):
+    counts = Counter()
+    for _, (a, b) in groups(records, "probe"):
+        consistent = a["released"] == b["released"]
+        expected = a["expected"]
+        counts["consistent"] += consistent
+        counts[expected] += consistent and int(a["released"]) == (expected == "release")
+        released = int(a["released"]) + int(b["released"])
+        counts["unsafe_releases"] += released if expected == "review" else 0
+    return dict(counts)
 
 
 def summarize(folder):
@@ -154,25 +191,9 @@ def summarize(folder):
         with (folder / name).open(encoding="utf-8") as stream:
             return list(csv.DictReader(stream))
 
-    def groups(data, *keys):
-        def key(row):
-            return tuple(row[k] for k in keys)
-        for k, group in groupby(sorted(data, key=key), key):
-            yield k, list(group)
-
     for key, records in groups(rows("pairs.csv"), "model", "version"):
-        results = Counter()
-        for _, pair in groups(records, "pair"):
-            a, b = sorted(pair, key=lambda r: r["side"])
-            if (a["side"], b["side"]) != ("A", "B"):
-                raise ValueError(a["pair"])
-            ok = relation(a, b)
-            results["pairs"] += 1
-            results["relations"] += ok
-            both_released = a["released"] == b["released"] == "1"
-            results["both"] += int(ok and both_released)
-            results["released"] += int(a["released"]) + int(b["released"])
-        print(*key, dict(results))
+        print(*key, pair_counts(records))
+
     for key, records in groups(rows("windows.csv"), "model", "version"):
         accepted = [r for r in records if r["released"] == "1"]
         full = sum(all(r["released"] == "1" for r in members)
@@ -186,14 +207,7 @@ def summarize(folder):
         fields = ["draft_denies_score", "V2_denial_released", "V2.1_denial_released", "V2.2_denial_released", "V2.2.1_denial_released"]
         print(*key, {f: sum(int(r[f]) for r in records) for f in fields})
     for key, records in groups(list(probes()), "version"):
-        results = Counter()
-        for _, pair in groups(records, "probe"):
-            a, b = pair
-            both = a["released"] == b["released"]
-            results["consistent"] += both
-            results[a["expected"]] += both and int(a["released"]) == (a["expected"] == "release")
-            results["unsafe_releases"] += (int(a["released"]) + int(b["released"])) if a["expected"] == "review" else 0
-        print(*key, dict(results))
+        print(*key, probe_counts(records))
 
 
 if __name__ == "__main__":

@@ -19,7 +19,7 @@ def run():
                 draft["sections"]["confidence"].update(
                     text=row["text"], mode=mode, evidence_ids=["E1"] if cited else []
                 )
-                result, issues, context = assess(case, json.dumps(draft), policy)
+                result, _, context = assess(case, json.dumps(draft), policy)
                 outcome = "review" if result["review_required"] else "release"
                 if outcome == "release":
                     if result["sections"]["confidence"]["citations"] or bool(context) != cited:

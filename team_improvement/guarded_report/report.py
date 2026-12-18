@@ -13,7 +13,7 @@ _DETECTOR_FIELDS = ("score", "threshold", "severity")
 
 
 def _reference_result(row, rule):
-    # Preserve supplied decimal precision at open and closed interval boundaries.
+    # Keep interval endpoints exact.
     source_factor = Fraction(str(UNIT[row["unit"]][1]))
     reference_factor = Fraction(str(UNIT[rule["unit"]][1]))
     value = Fraction(str(row["value"])) * source_factor / reference_factor

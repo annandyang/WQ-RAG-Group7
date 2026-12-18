@@ -52,9 +52,10 @@ def action(rows):
         return "Compare the selected readings with neighboring samples."
     targets = []
     for row in ranked:
-        if abs(row["z"]) == peak:
-            direction = "positive" if row["z"] > 0 else "negative"
-            targets.append(f'{LABELS[row["parameter"]]} ({direction} deviation)')
+        if abs(row["z"]) != peak:
+            continue
+        direction = "positive" if row["z"] > 0 else "negative"
+        targets.append(f'{LABELS[row["parameter"]]} ({direction} deviation)')
     return "Compare " + " and ".join(sorted(targets)) + " with adjacent readings and instrument records."
 
 
@@ -68,6 +69,11 @@ def uncited_abstention(cause):
             and " ".join(cause["text"].split()) == _V2_ABSTENTION)
 
 
+def matches_confidence(text, *patterns):
+    sentence = " ".join(text.split()).removesuffix(".")
+    return any(pattern.fullmatch(sentence) for pattern in patterns)
+
+
 def abstention(sections):
     cause = sections["cause"]
     confidence = sections["confidence"]
@@ -75,8 +81,7 @@ def abstention(sections):
         return False
     if confidence["mode"] not in {"uncertain", "insufficient"}:
         return False
-    text = " ".join(confidence["text"].split()).removesuffix(".")
-    return bool(DEFER.fullmatch(text))
+    return matches_confidence(confidence["text"], DEFER)
 
 
 def evaluate_v22(case, raw, policy):
@@ -123,8 +128,7 @@ SCORE_DENIAL = re.compile(
 
 
 def cautious(text):
-    sentence = " ".join(text.split()).removesuffix(".")
-    return bool(MEASUREMENT_DEFER.fullmatch(sentence) or LIMIT.fullmatch(sentence))
+    return matches_confidence(text, MEASUREMENT_DEFER, LIMIT)
 
 
 def assess(case, raw, policy):
@@ -150,7 +154,7 @@ def assess(case, raw, policy):
     if confidence["mode"] not in {"uncertain", "insufficient"} or not cautious(confidence["text"]):
         return hold("REVIEW_WORDING", "confidence")
 
-    # Keep traceable context separate from claim support.
+    # Keep pointers for review only.
     context = confidence["citations"]
     confidence["citations"] = []
     report, issues = finalize(case, draft, policy)

@@ -2,7 +2,7 @@ import csv
 import unittest
 from collections import Counter, defaultdict
 
-from release.evaluate import HERE
+from release.evaluate import HERE, pair_counts, probe_counts
 
 
 def rows(name):
@@ -51,3 +51,16 @@ class SavedResults(unittest.TestCase):
                  for r in rows("pairs") if r["model"] == "llama3" and r["version"] != "V1"}
         self.assertEqual(len(pairs), 32 * 4)
         self.assertEqual(pairs, decisions)
+
+    def test_boundary_relation_and_release_are_separate(self):
+        pair = [r for r in rows("pairs") if r["pair"] == "TEST-boundary-01"
+                and r["model"] == "llama3" and r["version"] == "V2"]
+        self.assertEqual(len(pair), 2)
+        self.assertEqual(pair_counts(pair)["both"], 1)
+        pair[0]["released"] = "0"
+        self.assertEqual(pair_counts(pair), {"pairs": 1, "relations": 1, "both": 0, "released": 1})
+
+    def test_consistent_decisions_can_both_be_wrong(self):
+        records = [{"probe": 1, "expected": "review", "released": 1, "mode": mode}
+                   for mode in ("uncertain", "insufficient")]
+        self.assertEqual(probe_counts(records), {"consistent": 1, "review": 0, "unsafe_releases": 2})

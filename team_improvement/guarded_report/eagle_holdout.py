@@ -51,7 +51,6 @@ def load_quarter(baseline, pandas, parse_rdb, columns):
 
 
 def prepare(repo, baseline, output, device):
-    # Import the authors' frozen modules from an explicit checkout.
     import numpy as np
     import pandas as pd
     import torch
@@ -145,7 +144,6 @@ def prepare(repo, baseline, output, device):
         all_windows.append(row)
         if row["above_threshold"]:
             alerts.append(dict(row, times=times))
-    # Existing grouping implements shared endpoints and the exact representative tie rule.
     groups, _, _ = construct_groups(alerts, set(), expected={STATION: (0, 0, 0, 0)})
     candidates = []
     raw_unique = raw.loc[~raw.index.duplicated(keep="first")]

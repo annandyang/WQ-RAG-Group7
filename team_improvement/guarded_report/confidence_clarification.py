@@ -10,7 +10,6 @@ from .prompt_probe import probe_one
 from .report import build_report
 
 
-# Limit this correction to the no-cause sentence explicitly prescribed by the V2 prompt.
 _V2_ABSTENTION = (
     "Insufficient event evidence to identify a cause. "
     "Look for field observations and instrument records."
@@ -26,7 +25,7 @@ _EVENT_CONFIDENCE = (
 
 
 def assess_with_clarification(case, raw, policy):
-    """Keep V2 decisions unless the only issue is the wording of an abstention."""
+    """Clarify only ambiguous confidence wording."""
     state, issues = assess_narrative(case, raw, policy)
     if (len(issues) != 1 or issues[0]["code"] != "UNCLEAR_ABSTENTION"
             or issues[0]["field"] != "confidence"):

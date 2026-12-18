@@ -43,8 +43,7 @@ def _interval_side(observation, rule):
     if dimension != reference_dimension:
         raise ValueError("incompatible reference dimension")
 
-    # Compare values in the canonical unit rather than reusing the report's
-    # rational conversion of the observation into the reference unit.
+    # Audit independently in canonical units.
     with localcontext() as context:
         context.prec = 80
         value = Decimal(str(observation["value"])) * Decimal(str(observation_factor))

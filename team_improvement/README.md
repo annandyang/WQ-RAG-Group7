@@ -8,4 +8,4 @@ The [project index](../README.md) links to the original pipeline. Run Python com
 - [V2.2.1](release/) evaluates selective release, confidence stability and review targets.
 - [V2.1 field audit](report_audit/) contains the original 144 records and retrieval overlap checks.
 
-The earlier [implementation snapshot](https://github.com/annandyang/WQ-RAG-Group7/tree/80ad122/team_improvement) retains the contributor's initial bundle. Later changes are recorded in the commit history.
+The V1 run locks include the hashes of [wqverify](wqverify/) source files. Replaying that experiment requires the same source bytes. Later reporting policies live in [guarded_report](guarded_report/) and [release](release/).

@@ -63,7 +63,6 @@ def evaluate_case(case, old, policy):
     try:
         packet = probe_one(case, policy)
     except (URLError, TimeoutError, json.JSONDecodeError, KeyError, TypeError) as error:
-        # No unrecorded second call. The facts report remains available.
         failure = type(error).__name__
     elapsed = perf_counter() - started
     state, issues = assess_narrative(case, packet["raw"], policy) if packet else (None, [])
